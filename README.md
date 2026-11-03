@@ -177,3 +177,15 @@ Evidence-first SEO research, not a new Google ranking implementation:
 - `RESEARCH_ATLAS_v2.2.md` — current high-level atlas with 013B correction appendix.
 
 Research 013B performed **no Google ranking-weight estimation, no field experiment, no link purchase and no changes to legacy Python code**. The previous count of **187 passing tests** is historical; tests were not rerun for this documentation-only update.
+
+
+## Research 014 — Content Warehouse & Hidden Ranking Signals (2026-11-03)
+
+- `RESEARCH_NOTE_014_CONTENT_WAREHOUSE_AUDIT.md`: **65-entry source audit** of archived 2024 API modules, 2025 court P* evidence, disputed inferences and SEO implications.
+- `CONTENT_WAREHOUSE_FIELD_REGISTER_014.csv`: per-field original direct source URL, grade, description, evidence limit and research priority.
+- `EVIDENCE_CROSSWALK_014.md`: API/court/Google statement triangulation and an explicit negative-evidence log.
+- `PUBLIC_SEO_TESTS_014.md`: falsifiable public-data hypotheses with alternatives and safety boundaries.
+- `ROADMAP_SEO_v8.md`: updated evidence-first research plan.
+- `RESEARCH_ATLAS_v2.3.md`: current systems atlas with R014 appendix.
+
+This is a document-only audit. No private Google scoring weights, any client's data or site changes were obtained; earlier 187 unit tests were not rerun.
