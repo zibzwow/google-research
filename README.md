@@ -238,3 +238,15 @@ Four user-supplied October 2026 Ahrefs desktop SERP Overview exports of the head
 - ROADMAP_SEO_v12.md — controlled follow-up study.
 
 Original licensed raw Ahrefs exports are not committed. Search-device ratios in exported metadata represent keyword search shares, **not device rank**. Owner and source authenticity remain unverified. No current Google ranking factor weights or code changes are claimed; legacy 187 test count historical.
+
+
+## Research 019 — KR/ID competitor site and multilingual SERP deep dive (2026-11-03)
+
+- `RESEARCH_NOTE_019_KR_ID_COMPETITORS.md`: 20 actual Ahrefs desktop organic rank observations, public page audit (later date), multilingual templates, cross-region ccTLD pages, site diversity, and honest canonical/HTTP limits.
+- `KR_ID_RANKING_COMPARISON_019.csv`: rank, Ahrefs DR/UR/URL RD/Backlinks/Words and live readability/locale metadata, derived **only** from R018 source rows.
+- `KR_ID_PUBLIC_SITE_AUDIT_019.csv`: 16 external/public page checks including redirects but **not invented status codes or Google-selected canonicals**.
+- `RANKING_HYPOTHESES_019.csv`: 9 falsifiable hypotheses and needed evidence.
+- `ROADMAP_SEO_v13.md`: focus on coherent same-query/geo/device snapshots and real canonical metadata.
+- `RESEARCH_ATLAS_v2.7.md`: current source-evidence atlas.
+
+No production site changes, Google coefficients or new proprietary data; previous 187 local tests were not rerun.

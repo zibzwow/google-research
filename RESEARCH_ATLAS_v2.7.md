@@ -465,13 +465,20 @@ Files: `RESEARCH_NOTE_016_PUBLIC_UPDATE_NATURAL_EXPERIMENTS.md`, `OFFICIAL_UPDAT
 - Not established: any ranking bonus for brand or forum, 2026 P*/Q*/T* coefficients, causal query-dependent domain-selection mechanism, actual localized 1win top10.
 - Files: `RESEARCH_NOTE_017_BRAND_INTENT_SOURCE_TYPE.md`, `SOURCE_TYPE_BY_NICHE_017.csv`, `BRAND_INTENT_EVIDENCE_REGISTER_017.csv`, `ILLUSTRATIVE_ASIA_INTENT_QUERIES_017.csv`, `SERP_SOURCE_TYPE_STUDY_PROTOCOL_017.md`, `ROADMAP_SEO_v11.md`.
 
+
 ---
-## Research 018 — First observed KR/ID/PH/BD brand SERPs (2026-11-03)
 
-Source is four user-supplied Ahrefs Desktop SERP Overview exports of a SINGLE query 1win, stored October 26–31, 2026; not independently captured live or mobile Google results.
+## Research 019 — KR/ID competitor site deep dive (2026-11-03)
 
-Forty organic URL rows + four PH People Also Ask question records were normalized. KR #1 Instagram with Wikipedia/Facebook next; ID #1 1win.fyi/indonesia, #2 Tanzania ccTLD 1win.co.tz; PH #1 1win-bet.ph/ph at Ahrefs DR13 and URL-RD86; BD #1 Nigeria-domain 1win.ng. KR 1win.fyi has four non-Korean folder URLs at #7–#10 and 1win.io has two slots.
+**Rank observations:** 10 KR organic results from 2026-10-28, 10 ID organic results from 2026-10-31 in user-provided Ahrefs desktop exports. **Site/content observations:** public fetches 2026-11-03, which must not be read backward to the SERP dates.
 
-Across the 40 URLs: 17 brand-themed but OWNER UNVERIFIED; 7 social; 8 app/download; 3 encyclopedia; 4 third-party branded info; 1 unrelated same-name esports entity. Mobile share shown by Ahrefs is **search volume distribution**, NOT mobile ranking (KR89%, ID96%, PH82%, BD93%). First seen in the exports is keyword-level metadata, not document age.
+- KR has **6 distinct hosts** in the top 10, including **4 different `1win.fyi` language URLs** `/pt/`, `/fr/`, `/es/`, `/ru/`, plus two `1win.io` URLs. Google documents site diversity usually limiting two but allowing exceptions; exact cause unobserved.
+- `1win.fyi/ko/` has Korean main content yet is absent in the KR top10 snapshot. This does not mean it is not indexed. Check URL/Google-selected canonical and other ranks before claiming a penalty.
+- ID `1win.fyi/indonesia/` is #1 (Ahrefs URL RD 1,528 and Words 662); `1win.co.tz/` #2 (URL RD 1,889 and Words 3,599). Neither URL RD nor word count establishes deterministic order.
+- Current `1win.fyi/id/` visibly resolves to `/indonesia/` while current `1win.kr/` visibly resolves to `1winko.co.kr/`; **HTTP code and historic timing are unknown**.
+- Multilingual `1win.fyi` pages repeat topical sections and publisher claims, but translations of main content aren't necessarily Google canonical duplicates.
+- `1win.co.tz` has English Tanzania-specific content and **15 geo-looking links**, but their influence/ownership and backlink acceptance are unknown.
+- Spearman rank~Ahrefs DR: KR −0.397 n10, ID −0.219 n10, not significant or causal; mixed SERP source types and ties invalidate a universal interpretation.
+- Independent live HTML head canonical and exact hreflang **could not be inspected**, and no verified dated domain history was obtained.
 
-Empirical conclusion: source type and apparent geo alignment differ by market, and the highest Ahrefs DR does not always lead. No actual Google T*/Q*/PageRank/Navboost coefficients recovered. Four normalized datasets and full research note in R018 files. Full reproducibility package is a local conversation artifact; raw licensed Ahrefs exports not committed.
+Artifacts: `RESEARCH_NOTE_019_KR_ID_COMPETITORS.md`, `KR_ID_RANKING_COMPARISON_019.csv`, `KR_ID_PUBLIC_SITE_AUDIT_019.csv`, `RANKING_HYPOTHESES_019.csv`, `ROADMAP_SEO_v13.md`.
