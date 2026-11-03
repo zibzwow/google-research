@@ -1,6 +1,6 @@
 # Google Search Reconstruction — Wiki
 
-**3 ноября 2026 · R001–R035, продолжаем теорию.** Цель — не пересказывать только Google Search Central, а объединять судебные свидетельства, утечки, патенты, исследования и реальные SEO-наблюдения в проверяемую систему.
+**3 ноября 2026 · R001–R036, продолжаем теорию.** Цель — не пересказывать только Google Search Central, а объединять судебные свидетельства, утечки, патенты, исследования и реальные SEO-наблюдения в проверяемую систему.
 
 ## С чего начать
 
@@ -21,8 +21,8 @@
 
 ## Research archive и таблицы
 
-- [Research Atlas v4.2](../RESEARCH_ATLAS_v4.2.md) — текущая сводная версия
-- [Roadmap v28](../ROADMAP_SEO_v28.md) — следующая программа
+- [Research Atlas v4.3](../RESEARCH_ATLAS_v4.3.md) — текущая сводная версия
+- [Roadmap v29](../ROADMAP_SEO_v29.md) — следующая программа
 - [R030 — полная интеграция](../RESEARCH_NOTE_030_UNIFIED_DIAGNOSTIC_FRAMEWORK.md)
 - [Mechanism Registry](../MECHANISM_REGISTRY_030.csv) · [Contradiction Audit](../CONTRADICTION_AUDIT_030.csv)
 - [Decision Tree](../DIAGNOSTIC_DECISION_TREE_030.md) · [Rules CSV](../DECISION_RULES_030.csv)
@@ -64,3 +64,10 @@
 - [Почему сайт может терять позиции без дополнительного штрафа](LINK_NEUTRALIZATION_PENALTIES_035.md)
 - [Полная forensic-заметка](../RESEARCH_NOTE_035_LINK_NEUTRALIZATION_ENFORCEMENT.md) · [реестр 32 доказательств](../EVIDENCE_REGISTER_035.csv) · [12 гипотез](../HYPOTHESIS_MATRIX_035.csv)
 - Следующий R036: **брендовый и навигационный интент**, связь сущностей/сайтов и типы результатов. Новые данные не запрашиваем.
+
+
+## R036 — Брендовый и навигационный интент
+
+- [Как Google различает бренд, сайт, задачу и тип источника](BRAND_NAVIGATIONAL_INTENT_036.md)
+- [R036 полный разбор](../RESEARCH_NOTE_036_BRAND_NAVIGATIONAL_SITE_IDENTITY.md) · [35 доказательств](../EVIDENCE_REGISTER_036.csv) · [матрица 10 классов запросов](../QUERY_INTENT_SOURCE_MATRIX_036.csv)
+- Следующий R037: язык, регион и URL-идентичность. Новые фактические данные не запрашиваем.

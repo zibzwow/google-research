@@ -2,7 +2,7 @@
 
 A source-grounded research archive for reconstructing publicly described and observable Google Search mechanisms. **Not Google's proprietary source code or an exact reconstruction of active 2026 ranking weights.**
 
-**Current entrypoints (2026-11-03):** [Wiki](wiki/README.md) · [Atlas v4.2](RESEARCH_ATLAS_v4.2.md) · [Roadmap v28](ROADMAP_SEO_v28.md) · [R035 link neutralization](RESEARCH_NOTE_035_LINK_NEUTRALIZATION_ENFORCEMENT.md). Older sections referring to a current Atlas are retained as historical release notes.
+**Current entrypoints (2026-11-03):** [Wiki](wiki/README.md) · [Atlas v4.3](RESEARCH_ATLAS_v4.3.md) · [Roadmap v29](ROADMAP_SEO_v29.md) · [R036 brand/navigation](RESEARCH_NOTE_036_BRAND_NAVIGATIONAL_SITE_IDENTITY.md). Older sections referring to a current Atlas are retained as historical release notes.
 
 ## Documentation
 
@@ -434,3 +434,11 @@ No private user-owned Search Console, Ahrefs, Topvisor, conversion data or logs 
 - [32 graded claims](EVIDENCE_REGISTER_035.csv) and [12 hypotheses](HYPOTHESIS_MATRIX_035.csv): historical Google Penguin 2016, 2022 link spam source/target detection, disavow precautions, 2024 API link metadata, independent Ahrefs and SISTRIX limitations.
 - [Russian Wiki](wiki/LINK_NEUTRALIZATION_PENALTIES_035.md) · [Atlas v4.2](RESEARCH_ATLAS_v4.2.md) · [Roadmap v28](ROADMAP_SEO_v28.md).
 - No private data or user production SEO changes.
+
+
+## R036 — brand/entity, navigational site-seeking and SERP source intent (2026-11-03)
+
+- [R036 full theory](RESEARCH_NOTE_036_BRAND_NAVIGATIONAL_SITE_IDENTITY.md): Google US9760641B1 site-seeking **unique-query ratio** proposed mechanism, GSC branded filter (no ranking effect), Google exact match domain over-credit system, entity/site/ownership differences, sitelinks/site names/Knowledge Graph display separation.
+- [Evidence register: 35 claims](EVIDENCE_REGISTER_036.csv) · [10 query-intent classes](QUERY_INTENT_SOURCE_MATRIX_036.csv) · [14 hypotheses](HYPOTHESIS_MATRIX_036.csv).
+- [Russian wiki](wiki/BRAND_NAVIGATIONAL_INTENT_036.md) · [Atlas v4.3](RESEARCH_ATLAS_v4.3.md) · [Roadmap v29](ROADMAP_SEO_v29.md).
+- No new private data acquired, no actual SERP 2026 ranking formula or website changed.

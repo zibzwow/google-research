@@ -104,3 +104,17 @@ See [R029](../RESEARCH_NOTE_029_QUERY_CONDITIONED_SIGNAL_INTERACTIONS.md), [mode
 - **Q35-07 P1:** Why does a historical 2016 Penguin per-page granularity statement not map directly to all 2026 SpamBrain and manual action cases?
 
 [Research R035](../RESEARCH_NOTE_035_LINK_NEUTRALIZATION_ENFORCEMENT.md) · [Roadmap v28](../ROADMAP_SEO_v28.md).
+
+
+## R036 — Brand/site/intent questions (2026-11-03)
+
+- **Q36-01 (P0)** Is a given brand-headed query genuinely site-seeking, informational or mixed? The GSC branded label is **not** navigational ground truth.
+- **Q36-02 (P0)** What historic/independent evidence can distinguish real first-party brand ownership from self-asserted "official" titles and brand-matching EMD domains?
+- **Q36-03 (P0)** Is US9760641B1's site-seeking unique-query ratio active in any 2026 Google Web feature? Currently no production confirmation.
+- **Q36-04 (P0)** How much of source-type mix is due to query intent, document quality, candidate retrieval and serving rather than any brand bonus?
+- **Q36-05 (P0)** Can site name, knowledge panel and sitelinks be causally shown to alter organic rank, rather than appearance and CTR? The official docs do not claim direct rank bonuses.
+- **Q36-06 (P1)** Are aliases and cross-script query variants associated with one entity in current 2026 search? No exact query→entity trace public.
+- **Q36-07 (P1)** How does user history from prior DOJ documents interact with local navigational tasks without conflating raw GSC CTR and Navboost?
+- **Q36-08 (P0)** What distinguishes a country brand request from requests for brand service in that country, language and regulatory context (to be researched R037)?
+
+[R036 full theory](../RESEARCH_NOTE_036_BRAND_NAVIGATIONAL_SITE_IDENTITY.md) · [Roadmap v29](../ROADMAP_SEO_v29.md).
