@@ -326,3 +326,18 @@ No user-connected files/SEO data read, no real-time Google rank proxy measured, 
 - `ROADMAP_SEO_v19.md`, `RESEARCH_ATLAS_v3.3.md` — updated program.
 
 This phase is documentary Google Web/Voice/Search research only. It did not consume user private metrics, deploy code or rerun historical 187 synthetic tests.
+
+
+## Ranking Research 2.0 pilot PH-001 — 1win-bet.ph (2026-11-03)
+
+A **blank-template and protocol-only** case study. Data collection and retrospective diagnosis are scoped to PH Google Web Search for 2026-04-01–2026-10-31, with historical rank device and URL stratification. The plan explicitly disambiguates a historical 2026-10-29 Ahrefs desktop #1 row on `/ph/` from any other head-query decline and treats a planned/actual host migration as confounding, not an SEO test. Public site pages identified; declared/selected canonicals unverified.
+
+- `pilots/PH_001/README.md`: complete phased design, GSC/Topvisor export instructions, retrospective and future paired experiments.
+- `pilots/PH_001/EXPORT_GUIDE.md`: user-facing exact steps with no API requirement.
+- `pilots/PH_001/DATA_REQUEST_CHECKLIST.csv`: minimum P0 and optional next-wave files.
+- `pilots/PH_001/QUERY_PANEL.csv`: 14 pre-specified PH keyword variants and intent labels.
+- `pilots/PH_001/URL_INVENTORY_PUBLIC.csv`: 10 public/legacy/unknown URL entries and canonical verification needs.
+- `pilots/PH_001/CHANGE_LOG_TEMPLATE.csv`: blank event log (remove example row).
+- `pilots/PH_001/HYPOTHESES.csv`: 7 falsifiable pilot hypotheses.
+
+**Private company GSC, Topvisor, link, conversion and migration metrics must never be committed here.** No production changes or experiments executed by creating this plan.

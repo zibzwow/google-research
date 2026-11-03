@@ -1,0 +1,2 @@
+"event_id","event_date","event_timezone","event_type","affected_host_or_url","old_url","new_url","planned_or_executed","exact_change","evidence_source","rollback_or_followup","confounders"
+"EXAMPLE_REMOVE","2026-10-DD","Asia/Manila","content/canonical/301/links/hosting/security","https://1win-bet.ph/","","","UNKNOWN","Enter only known facts","screenshot or task log","",""
