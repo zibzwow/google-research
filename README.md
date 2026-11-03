@@ -118,4 +118,26 @@ Run from root: `python -m unittest discover -s tests -v` or demo `python -m impl
 - BENCHMARK_DESIGN_011.md — multilingual/semantic candidate recall and hard-negative evaluation protocol.
 - ROADMAP_v3.md — Research 011 implementation gate and Research 012–014 work.
 
-**Status:** R011 analysis and proposed tests only; R010 remains the latest implemented retrieval module. Existing baseline: 138 unit tests. No Google proprietary weights or embedding models recovered.
+**Status:** R011 analysis and proposed tests only; R011-B implemented as a local interface (187 passing tests). No Google proprietary weights or embedding models recovered.
+
+
+## Research 011-B — Hybrid Candidate Retrieval (2026-11-03)
+
+- `RESEARCH_ATLAS_v2.0.md` — **CURRENT** source-grounded systems atlas.
+- `RESEARCH_NOTE_011_HYBRID_CANDIDATES_IMPLEMENTATION.md` — technical implementation, source evidence, benchmark caveats and results.
+- `EVIDENCE_REGISTER_011_IMPLEMENTATION.csv` — claims, provenance and limitations.
+- `implementations/semantic_retrieval_011.py` — explicit QueryPlan; one-hop, provenance-labeled rewrites; injected vector source; exact brand-ID matching; candidate source traces and optional filters.
+- `tests/test_semantic_retrieval_011.py` — 45 new unit tests.
+- `benchmarks/semantic_011_fixture.json`, `benchmarks/run_semantic_011.py`, `tests/test_semantic_benchmark_011.py`, `BENCHMARK_RESULTS_011.json` — synthetic 15-case benchmark and 4 integrity tests.
+- `ROADMAP_v4.md` — updated priorities, including independent human annotation and actual public embedding baseline.
+- `TEST_RESULTS_011.txt` — 187 passing local unit tests, 49 new in R011.
+
+Run:
+
+```bash
+python -m unittest discover -s tests -v
+python -m benchmarks.run_semantic_011
+python -m implementations.semantic_retrieval_011
+```
+
+**Important:** This is an auditable experimental candidate-source framework, NOT Google's BERT, RankBrain or Neural Matching. No pretrained embedding model is bundled. Synthetic rules, labels and metadata derive from one fixture, making its numerical results unsuitable as real-world or Google accuracy estimates.

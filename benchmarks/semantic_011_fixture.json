@@ -1,0 +1,47 @@
+{
+  "version": "synthetic-011-v1",
+  "warning": "Manufactured query/doc alignments; NOT independent human judgments or Google data. Never report as Google effectiveness.",
+  "documents": [
+    {"id":"D01","url":"https://fixture.test/301","language":"en","title":"Nginx HTTP 301 permanent redirect configuration","body":"How to permanently move an Nginx page using a 301 redirect.","tags":["permanent","technical"]},
+    {"id":"D02","url":"https://fixture.test/302","language":"en","title":"Temporary HTTP 302 redirect tutorial","body":"A temporary website redirect in Nginx.","tags":["temporary","technical"]},
+    {"id":"D03","url":"https://fixture.test/ko","language":"ko","title":"Nginx 301 영구 리디렉션 설정 방법","body":"한국어로 영구 페이지 이동 방법을 설명합니다.","tags":["permanent","technical","korean"]},
+    {"id":"D04","url":"https://fixture.test/id","language":"id","title":"Panduan pengalihan permanen HTTP 301 menggunakan Nginx","body":"Cara mengatur pengalihan halaman di server.","tags":["permanent","technical","indonesian"]},
+    {"id":"D05","url":"https://fixture.test/vi","language":"vi","title":"Hướng dẫn chuyển hướng vĩnh viễn 301 với Nginx","body":"Cách thay đổi địa chỉ trang web.","tags":["permanent","technical","vietnamese"]},
+    {"id":"D06","url":"https://fixture.test/canonical","language":"en","title":"How search chooses canonical URLs","body":"Selecting canonical URLs from near duplicate documents.","tags":["canonical"]},
+    {"id":"D07","url":"https://fixture.test/javascript","language":"en","title":"JavaScript memory leak and garbage collection","body":"Programming tips for tracing memory leaks in browser JavaScript applications.","tags":["programming"]},
+    {"id":"D08","url":"https://fixture.test/java-island","language":"en","title":"Hiking on Java island","body":"Travel destinations and mountain trails on the island of Java.","tags":["geography"]},
+    {"id":"D09","url":"https://fixture.test/other-person","language":"en","title":"Collecting prescription medicine for another person","body":"A pharmacy guide for picking up medication on someone else's behalf.","tags":["for-other"]},
+    {"id":"D10","url":"https://fixture.test/own-refill","language":"en","title":"Refilling your own prescription","body":"How to pick up my own medication at a pharmacy.","tags":["for-self"]},
+    {"id":"D11","url":"https://fixture.test/alpha-1","language":"en","title":"ALPHA-1 login instructions","body":"Fictional ALPHA-1 account access guide.","tags":["brand-1"]},
+    {"id":"D12","url":"https://fixture.test/alpha-11","language":"en","title":"ALPHA-11 login instructions","body":"Fictional ALPHA-11 account access guide.","tags":["brand-11"]},
+    {"id":"D13","url":"https://fixture.test/noindex","language":"en","title":"Noindex versus robots.txt disallow","body":"Differences between crawl blocking and preventing indexing.","tags":["robots"]},
+    {"id":"D14","url":"https://fixture.test/ko-index","language":"ko","title":"구글 검색 페이지 색인 생성과 크롤링 차이","body":"검색 크롤링과 색인 생성의 차이.","tags":["indexing","korean"]},
+    {"id":"D15","url":"https://fixture.test/coffee","language":"en","title":"How to improve coffee flavor","body":"Recipes for better coffee aroma and brewing.","tags":["coffee"]}
+  ],
+  "rewrites": [
+    ["rw-01","permanent move","301 permanent redirect"],
+    ["rw-02","mengalihkan halaman secara permanen","pengalihan permanen http 301"],
+    ["rw-03","chuyển hướng trang web vĩnh viễn","chuyển hướng vĩnh viễn 301"],
+    ["rw-04","nginx 영구 리디렉션","nginx 301 영구 리디렉션"],
+    ["rw-05","how to configure a permanent redirect in Korean","nginx 301 영구 리디렉션"],
+    ["rw-06","java memory","javascript memory leak"],
+    ["rw-07","search indexing and crawling differences","색인 생성과 크롤링"]
+  ],
+  "queries": [
+    {"id":"LEX-01","text":"nginx 301 redirect","positive":["D01"],"hard_negative":["D02"]},
+    {"id":"PARA-01","text":"nginx permanent move configuration","positive":["D01"],"hard_negative":["D02"]},
+    {"id":"KO-01","text":"nginx 영구 리디렉션","positive":["D03"],"hard_negative":["D02"],"language":"ko"},
+    {"id":"ID-01","text":"cara mengalihkan halaman secara permanen nginx","positive":["D04"],"hard_negative":["D02"],"language":"id"},
+    {"id":"VN-01","text":"chuyển hướng trang web vĩnh viễn nginx","positive":["D05"],"hard_negative":["D02"],"language":"vi"},
+    {"id":"CROSS-01","text":"how to configure a permanent redirect in Korean","positive":["D03"],"hard_negative":["D01"],"language":"ko"},
+    {"id":"AMBIG-01","text":"java memory","positive":["D07"],"hard_negative":["D08"],"required_tags":["programming"]},
+    {"id":"AMBIG-02","text":"hiking on Java island","positive":["D08"],"hard_negative":["D07"],"required_tags":["geography"]},
+    {"id":"ROLE-01","text":"can I collect medicine for another person","positive":["D09"],"hard_negative":["D10"],"required_tags":["for-other"]},
+    {"id":"ROLE-02","text":"picking up my own refill","positive":["D10"],"hard_negative":["D09"],"required_tags":["for-self"]},
+    {"id":"ENTITY-01","text":"ALPHA-1 login","positive":["D11"],"hard_negative":["D12"]},
+    {"id":"ENTITY-02","text":"ALPHA-11 login","positive":["D12"],"hard_negative":["D11"]},
+    {"id":"QUERY-01","text":"stop Google from indexing but still allow crawling","positive":["D13"],"hard_negative":["D06"],"required_tags":["robots"]},
+    {"id":"KO-02","text":"search indexing and crawling differences","positive":["D14"],"hard_negative":["D13"],"language":"ko"},
+    {"id":"NEG-01","text":"temporary not permanent redirect","positive":["D02"],"hard_negative":["D01"],"forbidden_tags":["permanent"],"block_negated_terms":true}
+  ]
+}

@@ -1,0 +1,12 @@
+id,claim,evidence_grade,source,limitation
+R011-IMP-01,"Google neural matching concept matching",A,https://developers.google.com/search/docs/appearance/ranking-systems-guide,"No publicly disclosed embedding architecture or coefficients"
+R011-IMP-02,"Google BERT supports context and intent",A,https://developers.google.com/search/docs/appearance/ranking-systems-guide,"Live checkpoint and current model mix unknown"
+R011-IMP-03,"2022 roles of RankBrain/Neural Matching/BERT",A,https://blog.google/products-and-platforms/products/search/how-ai-powers-great-search-results/,"Historical statement; no 2026 execution trace"
+R011-IMP-04,"LaBSE published for 109 languages",B-academic,https://research.google/blog/language-agnostic-bert-sentence-embedding/,"Not evidence Google Search uses LaBSE"
+R011-IMP-05,"R011 manually curated query rewrite and provenance trace",D-local,implementations/semantic_retrieval_011.py,"Our code only; no model-generated rewrites"
+R011-IMP-06,"R011 injected cosine candidate sourcing",D-local,implementations/semantic_retrieval_011.py,"No trained embedding model included"
+R011-IMP-07,"R011 exact-ID language and tag filters",D-local,tests/test_semantic_retrieval_011.py,"Manual metadata and simple heuristic not natural-language semantics"
+R011-IMP-08,"Local unittest 187/187",D-local,TEST_RESULTS_011.txt,"Internal consistency not Google search ranking equivalence"
+R011-IMP-09,"Constructed benchmark 13/15 to 15/15 recall with manual rules",D-synthetic,BENCHMARK_RESULTS_011.json,"Labels and rewrites originate from same synthetic fixture; leakage"
+R011-IMP-10,"Constructed hard negatives 11 to 2 after manual constraints",D-synthetic,BENCHMARK_RESULTS_011.json,"Not independently validated; no generalization"
+R011-IMP-11,"Combining lexical and semantic sources resembles possible retrieval ensembles",E-hypothesis,RESEARCH_NOTE_011_HYBRID_CANDIDATES_IMPLEMENTATION.md,"This source fusion and priority is ours and not Google internal design"

@@ -1,0 +1,358 @@
+{
+  "warning": "Manufactured query/doc alignments; NOT independent human judgments or Google data. Never report as Google effectiveness.",
+  "important_limit": "No C/vector mode in measured benchmark: no independently trained or validated embeddings present.",
+  "n_documents": 15,
+  "n_queries": 15,
+  "modes": {
+    "A_lexical": {
+      "constructed_recall_at_10": 0.8666666666666667,
+      "constructed_positive_hits": 13,
+      "constructed_positive_total": 15,
+      "hard_negative_inclusions": 11
+    },
+    "B_curated_rewrite": {
+      "constructed_recall_at_10": 1.0,
+      "constructed_positive_hits": 15,
+      "constructed_positive_total": 15,
+      "hard_negative_inclusions": 11
+    },
+    "D_rewrite_constraints": {
+      "constructed_recall_at_10": 1.0,
+      "constructed_positive_hits": 15,
+      "constructed_positive_total": 15,
+      "hard_negative_inclusions": 2
+    }
+  },
+  "cases": [
+    {
+      "case_id": "LEX-01",
+      "query": "nginx 301 redirect",
+      "A_lexical": {
+        "positive_recalled": 1,
+        "positive_total": 1,
+        "hard_negatives_returned": 1,
+        "candidate_count": 5
+      },
+      "B_curated_rewrite": {
+        "positive_recalled": 1,
+        "positive_total": 1,
+        "hard_negatives_returned": 1,
+        "candidate_count": 5
+      },
+      "D_rewrite_constraints": {
+        "positive_recalled": 1,
+        "positive_total": 1,
+        "hard_negatives_returned": 1,
+        "candidate_count": 5
+      }
+    },
+    {
+      "case_id": "PARA-01",
+      "query": "nginx permanent move configuration",
+      "A_lexical": {
+        "positive_recalled": 1,
+        "positive_total": 1,
+        "hard_negatives_returned": 1,
+        "candidate_count": 5
+      },
+      "B_curated_rewrite": {
+        "positive_recalled": 1,
+        "positive_total": 1,
+        "hard_negatives_returned": 1,
+        "candidate_count": 5
+      },
+      "D_rewrite_constraints": {
+        "positive_recalled": 1,
+        "positive_total": 1,
+        "hard_negatives_returned": 1,
+        "candidate_count": 5
+      }
+    },
+    {
+      "case_id": "KO-01",
+      "query": "nginx 영구 리디렉션",
+      "A_lexical": {
+        "positive_recalled": 1,
+        "positive_total": 1,
+        "hard_negatives_returned": 1,
+        "candidate_count": 5
+      },
+      "B_curated_rewrite": {
+        "positive_recalled": 1,
+        "positive_total": 1,
+        "hard_negatives_returned": 1,
+        "candidate_count": 5
+      },
+      "D_rewrite_constraints": {
+        "positive_recalled": 1,
+        "positive_total": 1,
+        "hard_negatives_returned": 0,
+        "candidate_count": 1
+      }
+    },
+    {
+      "case_id": "ID-01",
+      "query": "cara mengalihkan halaman secara permanen nginx",
+      "A_lexical": {
+        "positive_recalled": 1,
+        "positive_total": 1,
+        "hard_negatives_returned": 1,
+        "candidate_count": 5
+      },
+      "B_curated_rewrite": {
+        "positive_recalled": 1,
+        "positive_total": 1,
+        "hard_negatives_returned": 1,
+        "candidate_count": 5
+      },
+      "D_rewrite_constraints": {
+        "positive_recalled": 1,
+        "positive_total": 1,
+        "hard_negatives_returned": 0,
+        "candidate_count": 1
+      }
+    },
+    {
+      "case_id": "VN-01",
+      "query": "chuyển hướng trang web vĩnh viễn nginx",
+      "A_lexical": {
+        "positive_recalled": 1,
+        "positive_total": 1,
+        "hard_negatives_returned": 1,
+        "candidate_count": 5
+      },
+      "B_curated_rewrite": {
+        "positive_recalled": 1,
+        "positive_total": 1,
+        "hard_negatives_returned": 1,
+        "candidate_count": 5
+      },
+      "D_rewrite_constraints": {
+        "positive_recalled": 1,
+        "positive_total": 1,
+        "hard_negatives_returned": 0,
+        "candidate_count": 1
+      }
+    },
+    {
+      "case_id": "CROSS-01",
+      "query": "how to configure a permanent redirect in Korean",
+      "A_lexical": {
+        "positive_recalled": 0,
+        "positive_total": 1,
+        "hard_negatives_returned": 1,
+        "candidate_count": 7
+      },
+      "B_curated_rewrite": {
+        "positive_recalled": 1,
+        "positive_total": 1,
+        "hard_negatives_returned": 1,
+        "candidate_count": 10
+      },
+      "D_rewrite_constraints": {
+        "positive_recalled": 1,
+        "positive_total": 1,
+        "hard_negatives_returned": 0,
+        "candidate_count": 1
+      }
+    },
+    {
+      "case_id": "AMBIG-01",
+      "query": "java memory",
+      "A_lexical": {
+        "positive_recalled": 1,
+        "positive_total": 1,
+        "hard_negatives_returned": 1,
+        "candidate_count": 2
+      },
+      "B_curated_rewrite": {
+        "positive_recalled": 1,
+        "positive_total": 1,
+        "hard_negatives_returned": 1,
+        "candidate_count": 2
+      },
+      "D_rewrite_constraints": {
+        "positive_recalled": 1,
+        "positive_total": 1,
+        "hard_negatives_returned": 0,
+        "candidate_count": 1
+      }
+    },
+    {
+      "case_id": "AMBIG-02",
+      "query": "hiking on Java island",
+      "A_lexical": {
+        "positive_recalled": 1,
+        "positive_total": 1,
+        "hard_negatives_returned": 0,
+        "candidate_count": 2
+      },
+      "B_curated_rewrite": {
+        "positive_recalled": 1,
+        "positive_total": 1,
+        "hard_negatives_returned": 0,
+        "candidate_count": 2
+      },
+      "D_rewrite_constraints": {
+        "positive_recalled": 1,
+        "positive_total": 1,
+        "hard_negatives_returned": 0,
+        "candidate_count": 1
+      }
+    },
+    {
+      "case_id": "ROLE-01",
+      "query": "can I collect medicine for another person",
+      "A_lexical": {
+        "positive_recalled": 1,
+        "positive_total": 1,
+        "hard_negatives_returned": 0,
+        "candidate_count": 3
+      },
+      "B_curated_rewrite": {
+        "positive_recalled": 1,
+        "positive_total": 1,
+        "hard_negatives_returned": 0,
+        "candidate_count": 3
+      },
+      "D_rewrite_constraints": {
+        "positive_recalled": 1,
+        "positive_total": 1,
+        "hard_negatives_returned": 0,
+        "candidate_count": 1
+      }
+    },
+    {
+      "case_id": "ROLE-02",
+      "query": "picking up my own refill",
+      "A_lexical": {
+        "positive_recalled": 1,
+        "positive_total": 1,
+        "hard_negatives_returned": 1,
+        "candidate_count": 2
+      },
+      "B_curated_rewrite": {
+        "positive_recalled": 1,
+        "positive_total": 1,
+        "hard_negatives_returned": 1,
+        "candidate_count": 2
+      },
+      "D_rewrite_constraints": {
+        "positive_recalled": 1,
+        "positive_total": 1,
+        "hard_negatives_returned": 0,
+        "candidate_count": 1
+      }
+    },
+    {
+      "case_id": "ENTITY-01",
+      "query": "ALPHA-1 login",
+      "A_lexical": {
+        "positive_recalled": 1,
+        "positive_total": 1,
+        "hard_negatives_returned": 0,
+        "candidate_count": 1
+      },
+      "B_curated_rewrite": {
+        "positive_recalled": 1,
+        "positive_total": 1,
+        "hard_negatives_returned": 0,
+        "candidate_count": 1
+      },
+      "D_rewrite_constraints": {
+        "positive_recalled": 1,
+        "positive_total": 1,
+        "hard_negatives_returned": 0,
+        "candidate_count": 1
+      }
+    },
+    {
+      "case_id": "ENTITY-02",
+      "query": "ALPHA-11 login",
+      "A_lexical": {
+        "positive_recalled": 1,
+        "positive_total": 1,
+        "hard_negatives_returned": 0,
+        "candidate_count": 1
+      },
+      "B_curated_rewrite": {
+        "positive_recalled": 1,
+        "positive_total": 1,
+        "hard_negatives_returned": 0,
+        "candidate_count": 1
+      },
+      "D_rewrite_constraints": {
+        "positive_recalled": 1,
+        "positive_total": 1,
+        "hard_negatives_returned": 0,
+        "candidate_count": 1
+      }
+    },
+    {
+      "case_id": "QUERY-01",
+      "query": "stop Google from indexing but still allow crawling",
+      "A_lexical": {
+        "positive_recalled": 1,
+        "positive_total": 1,
+        "hard_negatives_returned": 1,
+        "candidate_count": 2
+      },
+      "B_curated_rewrite": {
+        "positive_recalled": 1,
+        "positive_total": 1,
+        "hard_negatives_returned": 1,
+        "candidate_count": 2
+      },
+      "D_rewrite_constraints": {
+        "positive_recalled": 1,
+        "positive_total": 1,
+        "hard_negatives_returned": 0,
+        "candidate_count": 1
+      }
+    },
+    {
+      "case_id": "KO-02",
+      "query": "search indexing and crawling differences",
+      "A_lexical": {
+        "positive_recalled": 0,
+        "positive_total": 1,
+        "hard_negatives_returned": 1,
+        "candidate_count": 5
+      },
+      "B_curated_rewrite": {
+        "positive_recalled": 1,
+        "positive_total": 1,
+        "hard_negatives_returned": 1,
+        "candidate_count": 6
+      },
+      "D_rewrite_constraints": {
+        "positive_recalled": 1,
+        "positive_total": 1,
+        "hard_negatives_returned": 0,
+        "candidate_count": 1
+      }
+    },
+    {
+      "case_id": "NEG-01",
+      "query": "temporary not permanent redirect",
+      "A_lexical": {
+        "positive_recalled": 1,
+        "positive_total": 1,
+        "hard_negatives_returned": 1,
+        "candidate_count": 2
+      },
+      "B_curated_rewrite": {
+        "positive_recalled": 1,
+        "positive_total": 1,
+        "hard_negatives_returned": 1,
+        "candidate_count": 2
+      },
+      "D_rewrite_constraints": {
+        "positive_recalled": 1,
+        "positive_total": 1,
+        "hard_negatives_returned": 0,
+        "candidate_count": 1
+      }
+    }
+  ]
+}
