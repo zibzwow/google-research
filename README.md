@@ -262,3 +262,17 @@ No production site changes, Google coefficients or new proprietary data; previou
 - ROADMAP_SEO_v14.md and RESEARCH_ATLAS_v2.8.md — evidence-first continuation.
 
 Private GSC owner-only performance metrics and raw licensed Ahrefs CSVs were NOT published to GitHub. No new tests of original code or SEO site interventions.
+
+
+## Research 021 — Google Mathematical Ranking Architecture (2026-11-03)
+
+**Independent primary-source research; no user SEO files/metrics analyzed.**
+
+- `RESEARCH_NOTE_021_GOOGLE_SCORING_ARCHITECTURE.md`: PXR0357 first-hand 2025 debugger details, `Final IR`, top-level log-linear aggregation, monotonic feature influences, RankEmbed dual-encoder dot product, T*/Q*/Navboost/Chrome and SERP composition limits.
+- `SCORING_EVIDENCE_REGISTER_021.csv`: **44** individually sourced architectural/identifiability assertions with evidence class, primary exhibit locator and caveats.
+- `SCORING_PIPELINE_MODEL_021.md`: visually readable, evidence-graded conceptual pipeline, **not** a verified production call graph.
+- `SCORING_IDENTIFIABILITY_021.md`: proof that rank-only SERPs cannot identify original score scale or exact hidden factor weights.
+- `FORMULA_MYTH_AUDIT_021.md`: falsifies unsupported claims around a published 'full Google ranking formula', toy pipeline multipliers and Google Cloud formulas from another product.
+- `ROADMAP_SEO_v15.md`, `RESEARCH_ATLAS_v2.9.md`: updated source-first research atlas.
+
+No actual 2026 score coefficients recovered, no user private Search Console screenshots/publication, no code modifications and no rerunning of the earlier synthetic 187 tests.
