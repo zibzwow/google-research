@@ -1,0 +1,25 @@
+# Google Search Reconstruction — Knowledge Wiki
+
+**Status:** starter wiki (2026-11-03), built on research notes, not a claim to know Google's secret 2026 weights.
+
+## Start here
+
+1. [How to read evidence and assign confidence](EVIDENCE_POLICY.md)
+2. [Search pipeline and retrieval economics](SEARCH_PIPELINE.md)
+3. [Canonical, alternate URL and SERP diversity](CANONICAL_AND_SERVING.md)
+4. [Open questions and experimental backlog](OPEN_QUESTIONS.md)
+
+## Research archive links
+
+- [Latest cumulative Atlas v3.4](../RESEARCH_ATLAS_v3.4.md)
+- [Current Roadmap v20](../ROADMAP_SEO_v20.md)
+- [R026 detailed source note](../RESEARCH_NOTE_026_STAGE_ECONOMICS_USER_DATA.md)
+- [R027 detailed source note](../RESEARCH_NOTE_027_CANONICAL_SERVING_IDENTITY.md)
+- [R026/R027 evidence register](../EVIDENCE_REGISTER_026_027.csv)
+- [Junior training materials](../training/README.md)
+
+## Editorial model for future wiki
+
+Each page states **mechanism → evidence → what remains unknown → competing explanations → observable diagnostics → practical implications → source URLs and dates**. Every precise claim is traceable to an evidence record. Separate Google Web from Voice, Ads, YouTube, local features and general IR research. Sources may be public Google statements, internal material/leaks, lawsuits, patents, independent studies; **confidence is not determined by whether a source is official**.
+
+Never present correlations as Google’s causal algorithm. Never publish private company metrics, raw GSC/Ahrefs, server logs or security-sensitive details. Wiki is for shared explanations and reusable findings, while hypothesis tests and dated observations retain their own source notebooks.

@@ -351,3 +351,14 @@ A new **team-readable, sourced introductory guide** is available in [`training/`
 - [Knowledge check](./training/GOOGLE_SEARCH_JUNIOR_QUIZ_v1.md): 12 theory questions + 2 mentoring cases with key.
 
 Official Google sources are linked inline; internal T*/Q*/Navboost references are explicitly labeled historical and non-measurable. No user proprietary metrics or screenshots are published. This is a training artifact and not a measured ranking experiment.
+
+
+## Research 026 and 027 — stage economics and serving identity (2026-11-03)
+
+- [R026](RESEARCH_NOTE_026_STAGE_ECONOMICS_USER_DATA.md): source-graded cascade economics, Jeff Dean's February 2026 interview, research on retrieval-conditioned reranking, and CMA 2025 evidence of data use across crawl/index/query processing.
+- [R027](RESEARCH_NOTE_027_CANONICAL_SERVING_IDENTITY.md): separate canonical clustering, alternate names, serving-time duplicate clusters and site diversity. Leaked Content Warehouse schema fields are **not** proof of current deployed Google Web usage.
+- [Evidence register 026/027](EVIDENCE_REGISTER_026_027.csv): individually scoped claims, source types, dates and explicit limitations.
+- [Atlas v3.4](RESEARCH_ATLAS_v3.4.md), [Roadmap v20](ROADMAP_SEO_v20.md): current cumulative references.
+- [Knowledge Wiki starter](wiki/README.md): readable conceptual entrypoints, evidence standards and open questions.
+
+No private user-owned Search Console, Ahrefs, Topvisor, conversion data or logs were added; no production sites were changed. These are **documentation and source-forensic updates** (not new measured Google ranking experiments).
