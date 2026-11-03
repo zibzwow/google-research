@@ -55,3 +55,14 @@ See [R029](../RESEARCH_NOTE_029_QUERY_CONDITIONED_SIGNAL_INTERACTIONS.md), [mode
 5. Assess rule robustness and calibrated abstention under noisy or contradictory evidence.
 
 [Research R031](../RESEARCH_NOTE_031_DIAGNOSTIC_VALIDATION.md) · [Roadmap v24](../ROADMAP_SEO_v24.md).
+
+
+## R032 open issues after historical SERP audit (2026-11-03)
+
+- Need explicit SERP device, query language, mode and source measurement timestamps for true cross-geo comparisons.
+- Need owned-site GSC selected canonical and dated index status; vendor CSVs cannot reveal these.
+- Should organic rank be normalized from feature-mixed SERP positions? Preserve vendor ordinal and separately score top-N organic counting.
+- Can a multi-label diagnosis report observed host diversity while abstaining from unverified cause attribution?
+- What is the observed false-positive and abstention rate on independently labeled real incidents? **Not yet measured**.
+
+[R032 Phase A report](../RESEARCH_NOTE_032_VENDOR_OBSERVATIONAL_AUDIT.md).

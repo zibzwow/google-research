@@ -1,6 +1,6 @@
 # Google Search Reconstruction — Wiki
 
-**3 ноября 2026 · R001–R031.** Цель — не пересказывать только Google Search Central, а объединять судебные свидетельства, утечки, патенты, исследования и реальные SEO-наблюдения в проверяемую систему.
+**3 ноября 2026 · R001–R032 Phase A.** Цель — не пересказывать только Google Search Central, а объединять судебные свидетельства, утечки, патенты, исследования и реальные SEO-наблюдения в проверяемую систему.
 
 ## С чего начать
 
@@ -21,8 +21,8 @@
 
 ## Research archive и таблицы
 
-- [Research Atlas v3.8](../RESEARCH_ATLAS_v3.8.md) — текущая сводная версия
-- [Roadmap v24](../ROADMAP_SEO_v24.md) — следующая программа
+- [Research Atlas v3.9](../RESEARCH_ATLAS_v3.9.md) — текущая сводная версия
+- [Roadmap v25](../ROADMAP_SEO_v25.md) — следующая программа
 - [R030 — полная интеграция](../RESEARCH_NOTE_030_UNIFIED_DIAGNOSTIC_FRAMEWORK.md)
 - [Mechanism Registry](../MECHANISM_REGISTRY_030.csv) · [Contradiction Audit](../CONTRADICTION_AUDIT_030.csv)
 - [Decision Tree](../DIAGNOSTIC_DECISION_TREE_030.md) · [Rules CSV](../DECISION_RULES_030.csv)
@@ -36,3 +36,9 @@
 - [Валидация на 32 вымышленных сценариях](DIAGNOSTIC_VALIDATION_031.md)
 - [Воспроизводимые тесты](../tests/test_serp_triage_031.mjs) · [Исходные сценарии](../fixtures/triage_scenarios_031.json)
 - Результат тестов **не** является проверкой точности скрытых систем Google.
+
+## R032 — Первые реальные данные SERP
+
+- [Анализ четырёх исторических GEO-снимков](REAL_SERP_OBSERVATIONS_032.md)
+- [Обезличенные агрегаты](../R032_VENDOR_SNAPSHOT_SUMMARY.json) и [парсер](../implementations/ahrefs_serp_observation_032.py)
+- **Причины позиций Google пока не подтверждены:** на этапе Phase A проверены только измерения.

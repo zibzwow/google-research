@@ -2,7 +2,7 @@
 
 A source-grounded research archive for reconstructing publicly described and observable Google Search mechanisms. **Not Google's proprietary source code or an exact reconstruction of active 2026 ranking weights.**
 
-**Current entrypoints (2026-11-03):** [Wiki](wiki/README.md) · [Atlas v3.8](RESEARCH_ATLAS_v3.8.md) · [Roadmap v24](ROADMAP_SEO_v24.md) · [R031 validation](RESEARCH_NOTE_031_DIAGNOSTIC_VALIDATION.md). Older sections referring to a current Atlas are retained as historical release notes.
+**Current entrypoints (2026-11-03):** [Wiki](wiki/README.md) · [Atlas v3.9](RESEARCH_ATLAS_v3.9.md) · [Roadmap v25](ROADMAP_SEO_v25.md) · [R032 observational audit](RESEARCH_NOTE_032_VENDOR_OBSERVATIONAL_AUDIT.md). Older sections referring to a current Atlas are retained as historical release notes.
 
 ## Documentation
 
@@ -401,3 +401,12 @@ No private user-owned Search Console, Ahrefs, Topvisor, conversion data or logs 
 - [Deterministic JavaScript implementation](implementations/serp_triage_031.mjs) and [Node test suite](tests/test_serp_triage_031.mjs). Run: `node --test tests/test_serp_triage_031.mjs`.
 - All 32 cases passed an in-process V8 consistency check; Node test runner includes further safety invariants. No new actual Google rank prediction or hidden scoring recovery.
 - [Atlas v3.8](RESEARCH_ATLAS_v3.8.md) · [Roadmap v24](ROADMAP_SEO_v24.md) · [R031 wiki](wiki/DIAGNOSTIC_VALIDATION_031.md).
+
+
+## R032 Phase A — real historical Ahrefs SERP quality audit (2026-11-03)
+
+- [R032 audit](RESEARCH_NOTE_032_VENDOR_OBSERVATIONAL_AUDIT.md) and [aggregate-only observations](R032_VENDOR_SNAPSHOT_SUMMARY.json) from four **historical** privately provided GEO exports; no raw rows, URLs, keyword volume or business data committed.
+- [Parser](implementations/ahrefs_serp_observation_032.py) handles UTF-16 tab-separated snapshots and mixed organic/feature rows, preserves `Last Update` date separate from file export date.
+- [10 unit tests](tests/test_ahrefs_serp_observation_032.py) **passed locally**, source and test included in repo.
+- [Wiki findings](wiki/REAL_SERP_OBSERVATIONS_032.md) · [Atlas v3.9](RESEARCH_ATLAS_v3.9.md) · [Roadmap v25](ROADMAP_SEO_v25.md).
+- Strict phase B remains open: 4/4 snapshots lack controlled device/language/search mode and owned-site GSC ground truth. This phase validates ingestion and abstention only, **not Google ranking causes**.

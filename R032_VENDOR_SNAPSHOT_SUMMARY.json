@@ -1,0 +1,122 @@
+[
+  {
+    "geo": "BD",
+    "query_count": 1,
+    "export_date": "2026-11-03",
+    "vendor_measurement_date": "2026-10-26",
+    "lag_export_calendar_days": 8,
+    "total_rows": 10,
+    "organic_rows": 10,
+    "nonorganic_rows": 0,
+    "organic_rows_position_le_10": 10,
+    "duplicate_exact_host_multiplicities": [
+      2
+    ],
+    "coarse_host_categories": {
+      "app_listing": 1,
+      "other_web": 6,
+      "social": 2,
+      "wiki": 1
+    },
+    "missing_device_context": true,
+    "missing_language_context": true,
+    "measurement_timezone_known": false,
+    "hidden_stage": "unknown",
+    "google_score": null,
+    "causal_claim": false,
+    "measurement_gate": "D00_incomplete_device_language_mode"
+  },
+  {
+    "geo": "ID",
+    "query_count": 1,
+    "export_date": "2026-11-03",
+    "vendor_measurement_date": "2026-10-31",
+    "lag_export_calendar_days": 3,
+    "total_rows": 10,
+    "organic_rows": 10,
+    "nonorganic_rows": 0,
+    "organic_rows_position_le_10": 10,
+    "duplicate_exact_host_multiplicities": [],
+    "coarse_host_categories": {
+      "app_listing": 3,
+      "other_web": 6,
+      "social": 1
+    },
+    "missing_device_context": true,
+    "missing_language_context": true,
+    "measurement_timezone_known": false,
+    "hidden_stage": "unknown",
+    "google_score": null,
+    "causal_claim": false,
+    "measurement_gate": "D00_incomplete_device_language_mode"
+  },
+  {
+    "geo": "KR",
+    "query_count": 1,
+    "export_date": "2026-11-03",
+    "vendor_measurement_date": "2026-10-28",
+    "lag_export_calendar_days": 6,
+    "total_rows": 10,
+    "organic_rows": 10,
+    "nonorganic_rows": 0,
+    "organic_rows_position_le_10": 10,
+    "duplicate_exact_host_multiplicities": [
+      4,
+      2
+    ],
+    "coarse_host_categories": {
+      "other_web": 7,
+      "social": 2,
+      "wiki": 1
+    },
+    "missing_device_context": true,
+    "missing_language_context": true,
+    "measurement_timezone_known": false,
+    "hidden_stage": "unknown",
+    "google_score": null,
+    "causal_claim": false,
+    "measurement_gate": "D00_incomplete_device_language_mode"
+  },
+  {
+    "geo": "PH",
+    "query_count": 1,
+    "export_date": "2026-11-03",
+    "vendor_measurement_date": "2026-10-29",
+    "lag_export_calendar_days": 5,
+    "total_rows": 14,
+    "organic_rows": 10,
+    "nonorganic_rows": 4,
+    "nonorganic_types": {
+      "People also ask": 4
+    },
+    "organic_positions": [
+      1,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "organic_rows_position_le_10": 9,
+    "duplicate_exact_host_multiplicities": [
+      2
+    ],
+    "coarse_host_categories": {
+      "app_listing": 3,
+      "other_web": 4,
+      "social": 2,
+      "wiki": 1
+    },
+    "missing_device_context": true,
+    "missing_language_context": true,
+    "measurement_timezone_known": false,
+    "hidden_stage": "unknown",
+    "google_score": null,
+    "causal_claim": false,
+    "measurement_gate": "D00_incomplete_device_language_mode"
+  }
+]
