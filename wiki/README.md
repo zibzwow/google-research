@@ -1,6 +1,6 @@
 # Google Search Reconstruction — Wiki
 
-**3 ноября 2026 · R001–R040, продолжаем теорию.** Цель — не пересказывать только Google Search Central, а объединять судебные свидетельства, утечки, патенты, исследования и реальные SEO-наблюдения в проверяемую систему.
+**3 ноября 2026 · R001–R041, продолжаем теорию.** Цель — не пересказывать только Google Search Central, а объединять судебные свидетельства, утечки, патенты, исследования и реальные SEO-наблюдения в проверяемую систему.
 
 ## С чего начать
 
@@ -21,8 +21,8 @@
 
 ## Research archive и таблицы
 
-- [Research Atlas v4.7](../RESEARCH_ATLAS_v4.7.md) — текущая сводная версия
-- [Roadmap v33](../ROADMAP_SEO_v33.md) — следующая программа
+- [Research Atlas v4.8](../RESEARCH_ATLAS_v4.8.md) — текущая сводная версия
+- [Roadmap v34](../ROADMAP_SEO_v34.md) — следующая программа
 - [R030 — полная интеграция](../RESEARCH_NOTE_030_UNIFIED_DIAGNOSTIC_FRAMEWORK.md)
 - [Mechanism Registry](../MECHANISM_REGISTRY_030.csv) · [Contradiction Audit](../CONTRADICTION_AUDIT_030.csv)
 - [Decision Tree](../DIAGNOSTIC_DECISION_TREE_030.md) · [Rules CSV](../DECISION_RULES_030.csv)
@@ -102,3 +102,11 @@
 - [Полный R040](../RESEARCH_NOTE_040_ASYNCHRONOUS_SIGNAL_CLOCKS.md) · [43 доказательства](../EVIDENCE_REGISTER_040.csv) · [14 различных «часов»](../TEMPORAL_CLOCKS_040.csv)
 - [25 ошибок интерпретации задержек](../TEMPORAL_MYTHS_040.csv) · [16 сценариев](../TEMPORAL_CASES_040.csv) · [16 гипотез](../HYPOTHESIS_MATRIX_040.csv).
 - Следующий R041 — применимость Google Reviews System. Новых приватных данных не запрашиваем.
+
+
+## R041 — Авторские обзоры, языки и звёзды в Google
+
+- [Как работает Reviews System и чем она отличается от пользовательских отзывов](REVIEWS_SYSTEM_041.md).
+- [Полное исследование](../RESEARCH_NOTE_041_REVIEWS_SYSTEM_SCOPE_AND_RICH_RESULTS.md) · [34 доказательства](../EVIDENCE_REGISTER_041.csv) · [14 GEO-языков](../ASIA_REVIEWS_LANGUAGE_SCOPE_041.csv).
+- [12 классов контента](../REVIEW_SYSTEM_BOUNDARY_041.csv) · [18 ситуаций](../REVIEW_CASE_MATRIX_041.csv) · [16 гипотез](../HYPOTHESIS_MATRIX_041.csv).
+- Следующий R042: AI Overviews/AI Mode. Новые приватные данные не требуются.

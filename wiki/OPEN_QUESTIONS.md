@@ -180,3 +180,19 @@ See [R029](../RESEARCH_NOTE_029_QUERY_CONDITIONED_SIGNAL_INTERACTIONS.md), [mode
 - **Q40-12 P0:** Can any authentic production source identify time to re-evaluate a live 2026 per-URL Q*, T*, or link contribution? No, still unknown.
 
 [R040 research](../RESEARCH_NOTE_040_ASYNCHRONOUS_SIGNAL_CLOCKS.md) · [Roadmap v33](../ROADMAP_SEO_v33.md). All user-owned empirical work paused.
+
+
+## R041 — Unresolved Reviews System questions (2026-11-03)
+
+- **Q41-01:** What exact classifier distinguishes publisher-authored editorial reviews from publisher promotion, sales pages and third-party UGC? Not publicly given.
+- **Q41-02:** What is the real substantial-review-share threshold for sitewide evaluation? No published numeric boundary.
+- **Q41-03:** Does an English review about KR get the same treatment as reviews in English-native GEOs? Language support yes, rank effect not proven.
+- **Q41-04:** How do named Reviews System and general page/site quality combine on unsupported local-language sites?
+- **Q41-05:** Why does Japanese editorial Product pros/cons visual support not match Japanese absence in named Reviews System? Different product scopes confirmed, pipeline unknown.
+- **Q41-06:** Can Review/AggregateRating markup influence identification only, without a rank boost? Google says Product markup may aid detection, not necessarily current scoring.
+- **Q41-07:** When are rich-result formatting violations merely ineligible, when enforced by separate structured-data manual action? Self-serving alone not automatic 2019.
+- **Q41-08:** How do gambling-related Product rich-result exclusions interact with other organic informational ranking formats? Not blanket Web ban.
+- **Q41-09:** Can 2023 review rollout effects be isolated from simultaneous core changes? Historical SISTRIX panel cannot.
+- **Q41-10:** Can any 2026 current rank traces identify a Reviews System quality weight or recovery schedule? No private/Google instrumentation available now.
+
+[R041](../RESEARCH_NOTE_041_REVIEWS_SYSTEM_SCOPE_AND_RICH_RESULTS.md) · [Roadmap v34](../ROADMAP_SEO_v34.md).

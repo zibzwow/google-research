@@ -2,7 +2,7 @@
 
 A source-grounded research archive for reconstructing publicly described and observable Google Search mechanisms. **Not Google's proprietary source code or an exact reconstruction of active 2026 ranking weights.**
 
-**Current entrypoints (2026-11-03):** [Wiki](wiki/README.md) · [Atlas v4.7](RESEARCH_ATLAS_v4.7.md) · [Roadmap v33](ROADMAP_SEO_v33.md) · [R040 temporal clocks](RESEARCH_NOTE_040_ASYNCHRONOUS_SIGNAL_CLOCKS.md). Older sections referring to a current Atlas are retained as historical release notes.
+**Current entrypoints (2026-11-03):** [Wiki](wiki/README.md) · [Atlas v4.8](RESEARCH_ATLAS_v4.8.md) · [Roadmap v34](ROADMAP_SEO_v34.md) · [R041 reviews](RESEARCH_NOTE_041_REVIEWS_SYSTEM_SCOPE_AND_RICH_RESULTS.md). Older sections referring to a current Atlas are retained as historical release notes.
 
 ## Documentation
 
@@ -474,3 +474,10 @@ No private user-owned Search Console, Ahrefs, Topvisor, conversion data or logs 
 - [43 evidence entries](EVIDENCE_REGISTER_040.csv), [14 clocks](TEMPORAL_CLOCKS_040.csv), [25 misconceptions](TEMPORAL_MYTHS_040.csv), [16 case examples](TEMPORAL_CASES_040.csv) and [16 hypotheses](HYPOTHESIS_MATRIX_040.csv).
 - [Russian wiki](wiki/TEMPORAL_GOOGLE_CLOCKS_040.md) · [Atlas v4.7](RESEARCH_ATLAS_v4.7.md) · [Roadmap v33](ROADMAP_SEO_v33.md).
 - No new private site reports, actual Google 2026 feature vectors, live experiments or site changes.
+
+
+## R041 — Google Reviews System scope and review feature differences (2026-11-03)
+
+- [R041 source analysis](RESEARCH_NOTE_041_REVIEWS_SYSTEM_SCOPE_AND_RICH_RESULTS.md): editorial standalone vs third-party UGC, 11 supported languages, mostly URL-level review assessment with possible broader site scope.
+- [34 evidence items](EVIDENCE_REGISTER_041.csv) · [14 Asia language rows](ASIA_REVIEWS_LANGUAGE_SCOPE_041.csv) · [12 content classes](REVIEW_SYSTEM_BOUNDARY_041.csv) · [18 cases](REVIEW_CASE_MATRIX_041.csv) · [16 hypotheses](HYPOTHESIS_MATRIX_041.csv).
+- [Wiki R041](wiki/REVIEWS_SYSTEM_041.md) · [Atlas v4.8](RESEARCH_ATLAS_v4.8.md) · [Roadmap v34](ROADMAP_SEO_v34.md). No new private data.
