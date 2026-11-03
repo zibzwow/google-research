@@ -21,3 +21,15 @@ See [Roadmap v20](../ROADMAP_SEO_v20.md). Avoid testing several changes simultan
 - **Q28-06 (P0):** What can be observed about migration propagation time without inventing universal signal-transfer windows?
 
 See [R028 source note](../RESEARCH_NOTE_028_TEMPORAL_HISTORY_SIGNALS.md) and [matrix](../TEMPORAL_IDENTITY_DIAGNOSTIC_028.csv).
+
+
+## R029 — Signal interactions (added 2026-11-03)
+
+- **Q29-01 (P0):** Can rank changes across brand/navigation/review query classes be explained by observed relevance and URL identity rather than assumed changing Google weights?
+- **Q29-02 (P0):** Do topical internal-link improvements have measurably different effects for recipient pages with different baseline coverage while excluding donor/recipient network spillovers?
+- **Q29-03 (P0):** Can a 2×2 content × link intervention establish a joint *organic outcome* effect beyond the sum of individual interventions? Requires power and network-safe allocation.
+- **Q29-04 (P1):** Can a title/snippet improvement lift clicks with stable query rank, with exposures correctly matched?
+- **Q29-05 (P1):** How does query intent change the observed relevance of specialized vs general quality without asserting a live Q* coefficient?
+- **Q29-06 (P0):** What non-CTR measurement can assess user satisfaction without claiming observable Navboost? Position bias remains a hard confounder.
+
+See [R029](../RESEARCH_NOTE_029_QUERY_CONDITIONED_SIGNAL_INTERACTIONS.md), [model limits](../MODEL_IDENTIFIABILITY_029.md), [factorial protocol](../EXPERIMENT_PROTOCOL_029_FACTORIAL.md).

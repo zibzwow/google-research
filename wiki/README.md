@@ -29,3 +29,9 @@ Never present correlations as Google’s causal algorithm. Never publish private
 
 - [История домена, ссылок и изменение тематики](TEMPORAL_SIGNAL_LIFECYCLE.md) — практическое русскоязычное введение и ограничения доказательств.
 - [R028 source dossier](../RESEARCH_NOTE_028_TEMPORAL_HISTORY_SIGNALS.md) · [evidence register](../EVIDENCE_REGISTER_028.csv) · [temporal diagnostic matrix](../TEMPORAL_IDENTITY_DIAGNOSTIC_028.csv) · [study protocol](../EXPERIMENT_PROTOCOL_028_TEMPORAL.md).
+
+
+## New: R029 — Взаимодействие сигналов Google
+
+- [Как взаимодействуют сигналы Google: запрос, ссылки, контент, качество и клики](QUERY_DEPENDENT_SIGNALS.md)
+- [Подробное R029](../RESEARCH_NOTE_029_QUERY_CONDITIONED_SIGNAL_INTERACTIONS.md) · [Доказательства](../EVIDENCE_REGISTER_029.csv) · [Матрица гипотез](../HYPOTHESIS_MATRIX_029.csv) · [Математические ограничения](../MODEL_IDENTIFIABILITY_029.md).

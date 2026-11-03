@@ -371,3 +371,12 @@ No private user-owned Search Console, Ahrefs, Topvisor, conversion data or logs 
 - [Atlas v3.5](RESEARCH_ATLAS_v3.5.md), [Roadmap v21](ROADMAP_SEO_v21.md), [Wiki guide (RU)](wiki/TEMPORAL_SIGNAL_LIFECYCLE.md).
 
 **Evidence qualification:** patents are not 2026 running Google code; leaked fields have unknown production usage/weights; third-party vendor authority scores are not Google's PageRank. No SEO experiments, private exports or working-site changes in this phase.
+
+
+## Research 029 — Query-conditioned signal interactions (2026-11-03)
+
+- [R029 source study](RESEARCH_NOTE_029_QUERY_CONDITIONED_SIGNAL_INTERACTIONS.md): 2025 DOJ T*/Q*/Navboost/RankEmbed testimony, cross-signal dependencies, query-conditioned quality, patent examples, position bias and independent SEO intervention results.
+- [Evidence register 029](EVIDENCE_REGISTER_029.csv) (**29** scoped claims), [hypothesis matrix](HYPOTHESIS_MATRIX_029.csv), [model identifiability](MODEL_IDENTIFIABILITY_029.md), [factorial experiment protocol](EXPERIMENT_PROTOCOL_029_FACTORIAL.md).
+- [Atlas v3.6](RESEARCH_ATLAS_v3.6.md), [Roadmap v22](ROADMAP_SEO_v22.md), [Wiki: query-dependent signals](wiki/QUERY_DEPENDENT_SIGNALS.md).
+
+**Caution:** engineering notes are dated historical evidence; patents are not deployment; self-published SEO A/B tests measure local outcomes, not hidden Google weights. No real site interventions or private metrics.
