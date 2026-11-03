@@ -33,3 +33,14 @@ See [R028 source note](../RESEARCH_NOTE_028_TEMPORAL_HISTORY_SIGNALS.md) and [ma
 - **Q29-06 (P0):** What non-CTR measurement can assess user satisfaction without claiming observable Navboost? Position bias remains a hard confounder.
 
 See [R029](../RESEARCH_NOTE_029_QUERY_CONDITIONED_SIGNAL_INTERACTIONS.md), [model limits](../MODEL_IDENTIFIABILITY_029.md), [factorial protocol](../EXPERIMENT_PROTOCOL_029_FACTORIAL.md).
+
+
+## R030 / R031 validation backlog (2026-11-03)
+
+- Can the same diagnostic tree distinguish traffic decline from exact-keyword ranking decline and URL substitution?
+- Do it and the observation schema **abstain** from attributing indexed-but-not-topN results to a hidden candidate/score stage?
+- Does it handle missing/anonymous GSC query rows and stale Ahrefs measurements without inventing zeros or current ranks?
+- Can a structured report keep a permanent-redirect case distinct from off-topic expired-domain reuse and an update-date confound?
+- Are all future wiki pages source-graded, dated, product-scoped and reviewed against conflicting evidence?
+
+[Tree](../DIAGNOSTIC_DECISION_TREE_030.md) · [Rules](../DECISION_RULES_030.csv) · [Roadmap v23](../ROADMAP_SEO_v23.md).

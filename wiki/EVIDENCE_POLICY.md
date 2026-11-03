@@ -32,3 +32,14 @@ Assign *separately*: (1) quality of the source, (2) product scope, (3) date/curr
 - If measuring SERP, log exact query, GEO, device, language, account/mode, time and clicked URL.
 - If testing a site, separate own GSC selected canonical from declared canonical and SERP displayed URL.
 - New theories do not overwrite evidence; add a new record with revision and downgrade/supersede tags.
+
+
+## R030: separate five dimensions for every claim
+
+1. **Source provenance** — official product, historical sworn testimony, leaked schema, patent, paper, experiment.
+2. **Date and product scope** — typed Google Web vs Voice/Ads/YouTube, historic vs contemporary.
+3. **Claim type** — field existence, proposed method, deployed behavior, observed outcome, causal effect.
+4. **Observability** — measurable via authorized HTTP/GSC/SERP or internal-only.
+5. **Uncertainty** — strongest alternative explanation and falsifying observation.
+
+A vendor-reported SEO test is not automatically independently replicated evidence. An authentic Google patent is not evidence of 2026 deployment. A Search Central rule can be correct about user-facing behavior without exposing the scoring equation. See [R030 audit](../CONTRADICTION_AUDIT_030.csv).

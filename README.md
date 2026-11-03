@@ -2,6 +2,8 @@
 
 A source-grounded research archive for reconstructing publicly described and observable Google Search mechanisms. **Not Google's proprietary source code or an exact reconstruction of active 2026 ranking weights.**
 
+**Current entrypoints (2026-11-03):** [Wiki](wiki/README.md) · [Atlas v3.7](RESEARCH_ATLAS_v3.7.md) · [Roadmap v23](ROADMAP_SEO_v23.md) · [R030 diagnostic system](RESEARCH_NOTE_030_UNIFIED_DIAGNOSTIC_FRAMEWORK.md). Older sections referring to a current Atlas are retained as historical release notes.
+
 ## Documentation
 
 - `RESEARCH_ATLAS_v1.md` — initial atlas, preserved.
@@ -380,3 +382,14 @@ No private user-owned Search Console, Ahrefs, Topvisor, conversion data or logs 
 - [Atlas v3.6](RESEARCH_ATLAS_v3.6.md), [Roadmap v22](ROADMAP_SEO_v22.md), [Wiki: query-dependent signals](wiki/QUERY_DEPENDENT_SIGNALS.md).
 
 **Caution:** engineering notes are dated historical evidence; patents are not deployment; self-published SEO A/B tests measure local outcomes, not hidden Google weights. No real site interventions or private metrics.
+
+
+## Research 030 — integrated SERP diagnostics and wiki v1 (2026-11-03)
+
+- [R030](RESEARCH_NOTE_030_UNIFIED_DIAGNOSTIC_FRAMEWORK.md) consolidates the R001–R029 archive into a five-layer **diagnostic**, not a secret Google ranking formula.
+- [25 mechanisms](MECHANISM_REGISTRY_030.csv), [28 reconciled apparent contradictions](CONTRADICTION_AUDIT_030.csv), [16 diagnostic rules](DECISION_RULES_030.csv), [decision tree](DIAGNOSTIC_DECISION_TREE_030.md).
+- [30-field observation dictionary](OBSERVATION_DICTIONARY_030.csv) and [blank template](OBSERVATION_TEMPLATE_030.csv), without user data.
+- [Russian Wiki](wiki/README.md) with practical triage, measurement limitations, mechanism index, glossary and private case template.
+- [Atlas v3.7](RESEARCH_ATLAS_v3.7.md) · [Roadmap v23](ROADMAP_SEO_v23.md).
+
+**Source and deployment uncertainty preserved; no new SEO website interventions or private files imported.**
