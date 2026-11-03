@@ -2,7 +2,7 @@
 
 A source-grounded research archive for reconstructing publicly described and observable Google Search mechanisms. **Not Google's proprietary source code or an exact reconstruction of active 2026 ranking weights.**
 
-**Current entrypoints (2026-11-03):** [Wiki](wiki/README.md) · [Atlas v4.4](RESEARCH_ATLAS_v4.4.md) · [Roadmap v30](ROADMAP_SEO_v30.md) · [R037 international/language](RESEARCH_NOTE_037_MULTILINGUAL_GEO_SERVING.md). Older sections referring to a current Atlas are retained as historical release notes.
+**Current entrypoints (2026-11-03):** [Wiki](wiki/README.md) · [Atlas v4.5](RESEARCH_ATLAS_v4.5.md) · [Roadmap v31](ROADMAP_SEO_v31.md) · [R038 content value](RESEARCH_NOTE_038_CONTENT_ORIGINALITY_VALUE.md). Older sections referring to a current Atlas are retained as historical release notes.
 
 ## Documentation
 
@@ -449,3 +449,12 @@ No private user-owned Search Console, Ahrefs, Topvisor, conversion data or logs 
 - [Research R037](RESEARCH_NOTE_037_MULTILINGUAL_GEO_SERVING.md): content-language detection, hreflang, canonical, ccTLD/gTLD, Googlebot regional crawling, machine-translated Search results and independent MLIR evidence.
 - [32 evidence records](EVIDENCE_REGISTER_037.csv), [14 Asia GEO code examples](ASIA_LOCALE_CODE_MATRIX_037.csv), [12 scenarios](LANGUAGE_GEO_SCENARIO_MATRIX_037.csv), [12 hypotheses](HYPOTHESIS_MATRIX_037.csv).
 - [Wiki](wiki/LANGUAGE_GEO_SEARCH_037.md) · [Atlas v4.4](RESEARCH_ATLAS_v4.4.md) · [Roadmap v30](ROADMAP_SEO_v30.md). No new private data or site modifications.
+
+
+## R038 — original content, effort, main-content usefulness and "Information Gain" (2026-11-03)
+
+- [Detailed R038 source analysis](RESEARCH_NOTE_038_CONTENT_ORIGINALITY_VALUE.md): 2026-10-05 Google quality guidance; no preferred word count; non-text main content; rater dimensions and E-E-A-T boundaries.
+- [36 source-graded findings](EVIDENCE_REGISTER_038.csv), [12 quality dimensions](CONTENT_VALUE_DIMENSIONS_038.csv), [14 theoretical page scenarios](CONTENT_CASE_MATRIX_038.csv), [14 hypotheses](HYPOTHESIS_MATRIX_038.csv).
+- [Google archived Content Warehouse contentEffort](https://google-api-content-warehouse.hexdocs.pm/0.4.0/GoogleApi.ContentWarehouse.V1.Model.QualityNsrPQData.html) is **schema only**, patent US11354342B2 info gain is **session-relative and proposed**, neither a known 2026 Google score.
+- [Russian wiki guide](wiki/CONTENT_VALUE_ORIGINALITY_038.md) · [Atlas v4.5](RESEARCH_ATLAS_v4.5.md) · [Roadmap v31](ROADMAP_SEO_v31.md).
+- No new owned-site metrics or site changes.

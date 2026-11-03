@@ -131,3 +131,18 @@ See [R029](../RESEARCH_NOTE_029_QUERY_CONDITIONED_SIGNAL_INTERACTIONS.md), [mode
 - Can content served via IP-based adaptation hide local pages from Googlebot despite geo-distributed crawling? Supported risk but not known individual effect.
 
 [R037](../RESEARCH_NOTE_037_MULTILINGUAL_GEO_SERVING.md) · [Roadmap v30](../ROADMAP_SEO_v30.md).
+
+
+## R038 — Value/Originality unanswered questions (2026-11-03)
+
+- Can any authentic deployed 2026 Google Web source connect archival `contentEffort` to quality factor Q*, beyond the semantic resemblance to rater Effort? Not yet.
+- Is contextual US11354342B2 Information Gain used in classic organic SERP or only some assistant/search interfaces? Patent alone cannot establish use.
+- How do original-reporting and canonical duplicate systems distinguish genuine reporting from licensed syndicated copies with legitimate content?
+- Under what circumstances can useful **non-text main content** satisfy queries with minimal prose; which page types and user needs matter?
+- Where is boundary between legitimate scaled content and scaled abuse when technology and templates are identical but real user value differs?
+- Can query-specific incremental value be assessed without inventing a universal originality score or a preferred word count?
+- How does the Reviews System interact with general quality for first-party standalone review pages in languages outside its listed scope?
+- What do SEO controlled outcomes measure — organic traffic, fixed-query rank or CTR — and why can't they be equated to Q*?
+- What real-world evidence would distinguish content improvement re-evaluation from index/canonical, competitor, rank mix and core update changes? User empirical phase remains paused.
+
+[R038 theory](../RESEARCH_NOTE_038_CONTENT_ORIGINALITY_VALUE.md) · [Roadmap v31](../ROADMAP_SEO_v31.md).

@@ -1,6 +1,6 @@
 # Google Search Reconstruction — Wiki
 
-**3 ноября 2026 · R001–R037, продолжаем теорию.** Цель — не пересказывать только Google Search Central, а объединять судебные свидетельства, утечки, патенты, исследования и реальные SEO-наблюдения в проверяемую систему.
+**3 ноября 2026 · R001–R038, продолжаем теорию.** Цель — не пересказывать только Google Search Central, а объединять судебные свидетельства, утечки, патенты, исследования и реальные SEO-наблюдения в проверяемую систему.
 
 ## С чего начать
 
@@ -21,8 +21,8 @@
 
 ## Research archive и таблицы
 
-- [Research Atlas v4.4](../RESEARCH_ATLAS_v4.4.md) — текущая сводная версия
-- [Roadmap v30](../ROADMAP_SEO_v30.md) — следующая программа
+- [Research Atlas v4.5](../RESEARCH_ATLAS_v4.5.md) — текущая сводная версия
+- [Roadmap v31](../ROADMAP_SEO_v31.md) — следующая программа
 - [R030 — полная интеграция](../RESEARCH_NOTE_030_UNIFIED_DIAGNOSTIC_FRAMEWORK.md)
 - [Mechanism Registry](../MECHANISM_REGISTRY_030.csv) · [Contradiction Audit](../CONTRADICTION_AUDIT_030.csv)
 - [Decision Tree](../DIAGNOSTIC_DECISION_TREE_030.md) · [Rules CSV](../DECISION_RULES_030.csv)
@@ -78,3 +78,11 @@
 - [Как Google соотносит язык, GEO, canonical и перевод результатов](LANGUAGE_GEO_SEARCH_037.md)
 - [R037 полная теория](../RESEARCH_NOTE_037_MULTILINGUAL_GEO_SERVING.md) · [коды 14 GEO](../ASIA_LOCALE_CODE_MATRIX_037.csv) · [32 утверждения](../EVIDENCE_REGISTER_037.csv)
 - Следующее исследование R038: **оригинальность и полезность контента**. Новые рабочие данные не запрашиваем.
+
+
+## R038 — полезность и оригинальность контента
+
+- [Почему длина текста не равна качеству страницы в Google](CONTENT_VALUE_ORIGINALITY_038.md)
+- [Полный R038](../RESEARCH_NOTE_038_CONTENT_ORIGINALITY_VALUE.md) · [36 доказательств](../EVIDENCE_REGISTER_038.csv) · [12 измерений полезности](../CONTENT_VALUE_DIMENSIONS_038.csv)
+- [14 мысленных кейсов](../CONTENT_CASE_MATRIX_038.csv) и [14 гипотез](../HYPOTHESIS_MATRIX_038.csv).
+- R039 далее: **типы результатов и формирование SERP**, без новых рабочих данных.
