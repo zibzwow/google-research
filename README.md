@@ -141,3 +141,15 @@ python -m implementations.semantic_retrieval_011
 ```
 
 **Important:** This is an auditable experimental candidate-source framework, NOT Google's BERT, RankBrain or Neural Matching. No pretrained embedding model is bundled. Synthetic rules, labels and metadata derive from one fixture, making its numerical results unsuitable as real-world or Google accuracy estimates.
+
+
+## Research 012 — Ranking Factors Reverse Engineering (2026-11-03)
+
+**Project focus revised:** forensic analysis of publicly evidenced ranking factors and SEO experiments, NOT implementing a clone of Google Search.
+
+- `RESEARCH_NOTE_012_RANKING_FACTOR_ATLAS.md`: primary-source synthesis of T*, Q*, ABC, Navboost, PageRank, semantics, spam/demotion, site-wide vs page-level and observed confounders.
+- `RANKING_FACTOR_REGISTER_012.csv`: **37** factor/system/unsupported-proxy entries with grades, roles, source URLs, testability, SEO priorities and limitations.
+- `EXPERIMENT_PROTOCOL_012_SEO.md`: pre-registered controlled SEO experiment designs, metrics and safeguards against causal overclaiming.
+- `ROADMAP_SEO_v5.md`: revised evidence-first SEO research program.
+
+R012 introduces no new code. The earlier R011 baseline remains **187 previously reported local tests**, not measurements of real Google factors. Research priority P0/P1/P2 is NOT a Google ranking weight.
