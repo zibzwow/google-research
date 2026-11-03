@@ -313,3 +313,16 @@ This project update uses only public primary documents, no user-specific SEO dat
 - `ROADMAP_SEO_v18.md`, `RESEARCH_ATLAS_v3.2.md` — next research roadmap and updated atlas.
 
 No user-connected files/SEO data read, no real-time Google rank proxy measured, and no simulated search-engine code changed. Previously reported 187 synthetic checks not rerun.
+
+
+## Research 025 — Candidate Filtering, Semantic Retrieval and RankBrain Stage Cost (2026-11-03)
+
+- `RESEARCH_NOTE_025_CANDIDATE_FILTERING_SEMANTIC_RETRIEVAL.md` — DOJ 2024 RankBrain late 20–30 candidates, Google Voice S2R 2025 deployed embedding retrieval, TREC lexical+semantic and MUVERA scope audit.
+- `CANDIDATE_EVIDENCE_REGISTER_025.csv` — **59** individually graded claims with source URL, product/mode scope, uncertainty.
+- `CANDIDATE_SOURCE_PROVENANCE_025.csv` — **12** authoritative source descriptor records.
+- `RETRIEVAL_STAGE_MODEL_025.csv` — **11** evidence-graded stages and unknown placements.
+- `CANDIDATE_RECALL_MATH_025.md` — union recall proof, fixed-k fusion counterexample and latency rationale.
+- `INDEX_ELIGIBILITY_DIAGNOSTIC_025.md` — index vs query-candidate vs ranking differences, robots/noindex diagnostic.
+- `ROADMAP_SEO_v19.md`, `RESEARCH_ATLAS_v3.3.md` — updated program.
+
+This phase is documentary Google Web/Voice/Search research only. It did not consume user private metrics, deploy code or rerun historical 187 synthetic tests.
