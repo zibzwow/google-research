@@ -146,3 +146,19 @@ See [R029](../RESEARCH_NOTE_029_QUERY_CONDITIONED_SIGNAL_INTERACTIONS.md), [mode
 - What real-world evidence would distinguish content improvement re-evaluation from index/canonical, competitor, rank mix and core update changes? User empirical phase remains paused.
 
 [R038 theory](../RESEARCH_NOTE_038_CONTENT_ORIGINALITY_VALUE.md) · [Roadmap v31](../ROADMAP_SEO_v31.md).
+
+
+## R039 — SERP source mix, features, measurement 2026-11-03
+
+- **Q39-01 P0:** Do Google Web and AI surfaces use fixed source quotas or dynamically choose among candidates through relevance/intent/diversity? Public docs do not reveal execution order.
+- **Q39-02 P0:** Which subset of social/video/forum/app URLs appears as ordinary text results versus specialized feature cards, and can one source appear in both?
+- **Q39-03 P0:** Are SERP child links, parent-position measurement and ordinary organic ordinals correctly separated in analytic tools? Need time-anchored source-specific instrument provenance.
+- **Q39-04 P0:** How many rank/CTR changes follow appearance changes alone, e.g. retiring rich-result enhancements, without any page-score change?
+- **Q39-05 P0:** How does site diversity interact with localized URL alternate names, canonical, site-name and source-type grouping?
+- **Q39-06 P1:** Do Preferred Sources personalize only Top Stories and AI presentation, or do they lead to any additional measurable downstream content discovery effects?
+- **Q39-07 P1:** Can 2026 separate AI performance/impression reports truly isolate feature CTR vs regular Web totals for a particular owner? Do not infer fields not announced.
+- **Q39-08 P1:** Which parts of a different source-type distribution are query-intent composition versus actual ranking score changes? Observations alone underidentify.
+- **Q39-09 P1:** Do multimodal input and video-mode eligibility have independent recall constraints from typed classic Web? Product rules support scope difference, pipeline unknown.
+- **Q39-10 P1:** How could one evaluate diversity across source topics without falsely assuming Google uses academic xQuAD?
+
+[R039 full](../RESEARCH_NOTE_039_SERP_COMPOSITION_SOURCE_TYPES.md) · [Roadmap v32](../ROADMAP_SEO_v32.md).

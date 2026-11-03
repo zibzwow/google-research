@@ -2,7 +2,7 @@
 
 A source-grounded research archive for reconstructing publicly described and observable Google Search mechanisms. **Not Google's proprietary source code or an exact reconstruction of active 2026 ranking weights.**
 
-**Current entrypoints (2026-11-03):** [Wiki](wiki/README.md) · [Atlas v4.5](RESEARCH_ATLAS_v4.5.md) · [Roadmap v31](ROADMAP_SEO_v31.md) · [R038 content value](RESEARCH_NOTE_038_CONTENT_ORIGINALITY_VALUE.md). Older sections referring to a current Atlas are retained as historical release notes.
+**Current entrypoints (2026-11-03):** [Wiki](wiki/README.md) · [Atlas v4.6](RESEARCH_ATLAS_v4.6.md) · [Roadmap v32](ROADMAP_SEO_v32.md) · [R039 SERP composition](RESEARCH_NOTE_039_SERP_COMPOSITION_SOURCE_TYPES.md). Older sections referring to a current Atlas are retained as historical release notes.
 
 ## Documentation
 
@@ -458,3 +458,11 @@ No private user-owned Search Console, Ahrefs, Topvisor, conversion data or logs 
 - [Google archived Content Warehouse contentEffort](https://google-api-content-warehouse.hexdocs.pm/0.4.0/GoogleApi.ContentWarehouse.V1.Model.QualityNsrPQData.html) is **schema only**, patent US11354342B2 info gain is **session-relative and proposed**, neither a known 2026 Google score.
 - [Russian wiki guide](wiki/CONTENT_VALUE_ORIGINALITY_038.md) · [Atlas v4.5](RESEARCH_ATLAS_v4.5.md) · [Roadmap v31](ROADMAP_SEO_v31.md).
 - No new owned-site metrics or site changes.
+
+
+## R039 — SERP structure, source types and measurement of mixed results (2026-11-03)
+
+- [Research R039](RESEARCH_NOTE_039_SERP_COMPOSITION_SOURCE_TYPES.md): GSC parent/child links and position semantics; Site Diversity and featured snippet dedup; authentic UGC/video eligibility; 2026 AI, social platform, preferred source, multimodal Search reporting.
+- [38 evidence records](EVIDENCE_REGISTER_039.csv), [18 result/surface classes](SERP_SURFACE_TAXONOMY_039.csv), [22 measurement traps](SERP_MEASUREMENT_TRAPS_039.csv), [16 hypotheses](HYPOTHESIS_MATRIX_039.csv).
+- [Russian Wiki](wiki/SERP_SOURCE_MIX_039.md) · [Atlas v4.6](RESEARCH_ATLAS_v4.6.md) · [Roadmap v32](ROADMAP_SEO_v32.md).
+- No live Google rendering scores, no new owned-site data and no website modifications.
