@@ -23,3 +23,9 @@
 Each page states **mechanism → evidence → what remains unknown → competing explanations → observable diagnostics → practical implications → source URLs and dates**. Every precise claim is traceable to an evidence record. Separate Google Web from Voice, Ads, YouTube, local features and general IR research. Sources may be public Google statements, internal material/leaks, lawsuits, patents, independent studies; **confidence is not determined by whether a source is official**.
 
 Never present correlations as Google’s causal algorithm. Never publish private company metrics, raw GSC/Ahrefs, server logs or security-sensitive details. Wiki is for shared explanations and reusable findings, while hypothesis tests and dated observations retain their own source notebooks.
+
+
+## New: Temporal signal lifecycle (R028)
+
+- [История домена, ссылок и изменение тематики](TEMPORAL_SIGNAL_LIFECYCLE.md) — практическое русскоязычное введение и ограничения доказательств.
+- [R028 source dossier](../RESEARCH_NOTE_028_TEMPORAL_HISTORY_SIGNALS.md) · [evidence register](../EVIDENCE_REGISTER_028.csv) · [temporal diagnostic matrix](../TEMPORAL_IDENTITY_DIAGNOSTIC_028.csv) · [study protocol](../EXPERIMENT_PROTOCOL_028_TEMPORAL.md).

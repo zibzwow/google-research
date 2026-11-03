@@ -362,3 +362,12 @@ Official Google sources are linked inline; internal T*/Q*/Navboost references ar
 - [Knowledge Wiki starter](wiki/README.md): readable conceptual entrypoints, evidence standards and open questions.
 
 No private user-owned Search Console, Ahrefs, Topvisor, conversion data or logs were added; no production sites were changed. These are **documentation and source-forensic updates** (not new measured Google ranking experiments).
+
+
+## Research 028 — Temporal document identity and historical signals (2026-11-03)
+
+- [R028 temporal-history research](RESEARCH_NOTE_028_TEMPORAL_HISTORY_SIGNALS.md): Google-owned 2003 history patent explicitly addresses changed-topic expired domains and potential discounting of pre-shift links; related freshness patents, directly inspected leaked Content Warehouse chronology attributes, Google migration/expired-domain policies, observational evidence.
+- [25 evidence records](EVIDENCE_REGISTER_028.csv), [diagnostic matrix](TEMPORAL_IDENTITY_DIAGNOSTIC_028.csv) and [protocol](EXPERIMENT_PROTOCOL_028_TEMPORAL.md).
+- [Atlas v3.5](RESEARCH_ATLAS_v3.5.md), [Roadmap v21](ROADMAP_SEO_v21.md), [Wiki guide (RU)](wiki/TEMPORAL_SIGNAL_LIFECYCLE.md).
+
+**Evidence qualification:** patents are not 2026 running Google code; leaked fields have unknown production usage/weights; third-party vendor authority scores are not Google's PageRank. No SEO experiments, private exports or working-site changes in this phase.
