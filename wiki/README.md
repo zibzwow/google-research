@@ -1,6 +1,6 @@
 # Google Search Reconstruction — Wiki
 
-**3 ноября 2026 · R001–R039, продолжаем теорию.** Цель — не пересказывать только Google Search Central, а объединять судебные свидетельства, утечки, патенты, исследования и реальные SEO-наблюдения в проверяемую систему.
+**3 ноября 2026 · R001–R040, продолжаем теорию.** Цель — не пересказывать только Google Search Central, а объединять судебные свидетельства, утечки, патенты, исследования и реальные SEO-наблюдения в проверяемую систему.
 
 ## С чего начать
 
@@ -21,8 +21,8 @@
 
 ## Research archive и таблицы
 
-- [Research Atlas v4.6](../RESEARCH_ATLAS_v4.6.md) — текущая сводная версия
-- [Roadmap v32](../ROADMAP_SEO_v32.md) — следующая программа
+- [Research Atlas v4.7](../RESEARCH_ATLAS_v4.7.md) — текущая сводная версия
+- [Roadmap v33](../ROADMAP_SEO_v33.md) — следующая программа
 - [R030 — полная интеграция](../RESEARCH_NOTE_030_UNIFIED_DIAGNOSTIC_FRAMEWORK.md)
 - [Mechanism Registry](../MECHANISM_REGISTRY_030.csv) · [Contradiction Audit](../CONTRADICTION_AUDIT_030.csv)
 - [Decision Tree](../DIAGNOSTIC_DECISION_TREE_030.md) · [Rules CSV](../DECISION_RULES_030.csv)
@@ -94,3 +94,11 @@
 - [Полное исследование](../RESEARCH_NOTE_039_SERP_COMPOSITION_SOURCE_TYPES.md) · [38 подтверждённых/размеченных утверждений](../EVIDENCE_REGISTER_039.csv) · [18 типов отображения](../SERP_SURFACE_TAXONOMY_039.csv)
 - [22 диагностические ловушки](../SERP_MEASUREMENT_TRAPS_039.csv) · [16 гипотез](../HYPOTHESIS_MATRIX_039.csv).
 - Следующий R040 — время пересчёта и восстановления сигналов. Без новых приватных данных.
+
+
+## R040 — Время пересчёта и восстановление позиций
+
+- [Почему изменения сайта не сразу отражаются в Google](TEMPORAL_GOOGLE_CLOCKS_040.md)
+- [Полный R040](../RESEARCH_NOTE_040_ASYNCHRONOUS_SIGNAL_CLOCKS.md) · [43 доказательства](../EVIDENCE_REGISTER_040.csv) · [14 различных «часов»](../TEMPORAL_CLOCKS_040.csv)
+- [25 ошибок интерпретации задержек](../TEMPORAL_MYTHS_040.csv) · [16 сценариев](../TEMPORAL_CASES_040.csv) · [16 гипотез](../HYPOTHESIS_MATRIX_040.csv).
+- Следующий R041 — применимость Google Reviews System. Новых приватных данных не запрашиваем.

@@ -2,7 +2,7 @@
 
 A source-grounded research archive for reconstructing publicly described and observable Google Search mechanisms. **Not Google's proprietary source code or an exact reconstruction of active 2026 ranking weights.**
 
-**Current entrypoints (2026-11-03):** [Wiki](wiki/README.md) · [Atlas v4.6](RESEARCH_ATLAS_v4.6.md) · [Roadmap v32](ROADMAP_SEO_v32.md) · [R039 SERP composition](RESEARCH_NOTE_039_SERP_COMPOSITION_SOURCE_TYPES.md). Older sections referring to a current Atlas are retained as historical release notes.
+**Current entrypoints (2026-11-03):** [Wiki](wiki/README.md) · [Atlas v4.7](RESEARCH_ATLAS_v4.7.md) · [Roadmap v33](ROADMAP_SEO_v33.md) · [R040 temporal clocks](RESEARCH_NOTE_040_ASYNCHRONOUS_SIGNAL_CLOCKS.md). Older sections referring to a current Atlas are retained as historical release notes.
 
 ## Documentation
 
@@ -466,3 +466,11 @@ No private user-owned Search Console, Ahrefs, Topvisor, conversion data or logs 
 - [38 evidence records](EVIDENCE_REGISTER_039.csv), [18 result/surface classes](SERP_SURFACE_TAXONOMY_039.csv), [22 measurement traps](SERP_MEASUREMENT_TRAPS_039.csv), [16 hypotheses](HYPOTHESIS_MATRIX_039.csv).
 - [Russian Wiki](wiki/SERP_SOURCE_MIX_039.md) · [Atlas v4.6](RESEARCH_ATLAS_v4.6.md) · [Roadmap v32](ROADMAP_SEO_v32.md).
 - No live Google rendering scores, no new owned-site data and no website modifications.
+
+
+## R040 — Google crawl/index/link/quality/serving/reporting have distinct clocks (2026-11-03)
+
+- [Research R040](RESEARCH_NOTE_040_ASYNCHRONOUS_SIGNAL_CLOCKS.md): 304 content cache reuse vs optional signal recalculation, live vs indexed GSC canonical, URL processing and recrawl, redirect migration and external link clocks, core/spam recovery versus deployment, reporting latency.
+- [43 evidence entries](EVIDENCE_REGISTER_040.csv), [14 clocks](TEMPORAL_CLOCKS_040.csv), [25 misconceptions](TEMPORAL_MYTHS_040.csv), [16 case examples](TEMPORAL_CASES_040.csv) and [16 hypotheses](HYPOTHESIS_MATRIX_040.csv).
+- [Russian wiki](wiki/TEMPORAL_GOOGLE_CLOCKS_040.md) · [Atlas v4.7](RESEARCH_ATLAS_v4.7.md) · [Roadmap v33](ROADMAP_SEO_v33.md).
+- No new private site reports, actual Google 2026 feature vectors, live experiments or site changes.

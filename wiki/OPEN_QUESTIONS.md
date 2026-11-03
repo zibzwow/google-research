@@ -162,3 +162,21 @@ See [R029](../RESEARCH_NOTE_029_QUERY_CONDITIONED_SIGNAL_INTERACTIONS.md), [mode
 - **Q39-10 P1:** How could one evaluate diversity across source topics without falsely assuming Google uses academic xQuAD?
 
 [R039 full](../RESEARCH_NOTE_039_SERP_COMPOSITION_SOURCE_TYPES.md) · [Roadmap v32](../ROADMAP_SEO_v32.md).
+
+
+## R040 — Asynchronous clocks and recovery, theoretical gaps (2026-11-03)
+
+- **Q40-01 P0:** Which signals does the current Google Search indexing pipeline actually recalculate after a 304 response? Documentation confirms possibility, not field set or coefficients.
+- **Q40-02 P0:** How do URL indexed content, canonical representative, link source recrawl and accepted link credit propagate asynchronously? No public current trace.
+- **Q40-03 P0:** Can a content edit influence outcome via query-dependent signals only after new render/index state, while other ranking changes occur earlier? Separate causal channel.
+- **Q40-04 P0:** Do sitewide quality systems require epochs or background retraining and how are they timestamped (not inferred from March/May core rollout)?
+- **Q40-05 P0:** How can two matched SERP observations bound visible event time without falsely identifying the time or cause of an internal ranking signal?
+- **Q40-06 P0:** Are status dashboard rollout boundaries per system deployment or per-query effects? No site-specific attribution.
+- **Q40-07 P1:** What part of migrations recrawls outside source linking documents, and when do redirect alternate names fade?
+- **Q40-08 P1:** What is the minimum source-consistent event schema for public update analysis, separating official rollout, source fetch, indexed state, SERP and GSC finalization?
+- **Q40-09 P1:** How much delay can appear in title/snippet/site-name updates independent of core scoring?
+- **Q40-10 P1:** Which events are irreversible as old credited benefits (spam link nullification), versus merely delayed (canonical, recrawl)?
+- **Q40-11 P1:** How should missing/zero GSC exports and preliminary data be handled before outcome comparisons?
+- **Q40-12 P0:** Can any authentic production source identify time to re-evaluate a live 2026 per-URL Q*, T*, or link contribution? No, still unknown.
+
+[R040 research](../RESEARCH_NOTE_040_ASYNCHRONOUS_SIGNAL_CLOCKS.md) · [Roadmap v33](../ROADMAP_SEO_v33.md). All user-owned empirical work paused.
