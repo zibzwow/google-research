@@ -1,0 +1,13 @@
+id,component,claim,evidence_grade,source_url,implementation_status,uncertainty
+R009-01,robots-parser,Google user agent precedence and rule matching,A,https://developers.google.com/crawling/docs/robots-txt/robots-txt-spec,implemented_subset,Not full RFC 9309
+R009-02,robots-limit,Google robots file is limited to 500 KiB,A,https://developers.google.com/crawling/docs/robots-txt/robots-txt-spec,implemented,UTF-8 boundary handling simplified
+R009-03,robots-cache,Typically up to 24h cache,A,https://developers.google.com/crawling/docs/robots-txt/robots-txt-spec,modeled,TTL is fixture supplied
+R009-04,robots-failure,First 12 hours stop then cached fallback for next 30d,A,https://developers.google.com/crawling/docs/robots-txt/robots-txt-spec,modeled,Full error/retry state not implemented
+R009-05,robots-4xx,All 4xx but 429 treated as no restrictions,A,https://developers.google.com/crawling/docs/robots-txt/robots-txt-spec,implemented,429 modeled as server error
+R009-06,googlebot-size,2MB for ordinary and 64MB for PDFs,A,https://developers.google.com/search/blog/2026/03/crawler-blog-post,modeled,Decimal MB and header accounting are assumptions
+R009-07,etag,Conditional ETag and Last-Modified supported,A,https://developers.google.com/search/docs/crawling-indexing/troubleshoot-crawling-errors,modeled,Not every request conditional
+R009-08,304,Google may recalculate signals on 304,A,https://developers.google.com/crawling/docs/troubleshooting/http-status-codes,modeled_flag,Signals not recalculated
+R009-09,wrs,Chromium renders queued 200 results,A,https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics,contract_only,No JavaScript execution
+R009-10,mobile-first,Mobile content primary for ranking and indexing,A,https://developers.google.com/search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing,modeled,No real mobile browser
+R009-11,bot-verification,Googlebot identity requires DNS/IP verification,A,https://developers.google.com/crawling/docs/crawlers-fetchers/verify-google-requests,fixture_only,No live DNS requests
+R009-12,r008-adapter,Existing R008 consumes provided HTTP/render fixtures,D-local,https://github.com/zibzwow/google-research/blob/main/implementations/crawl_render_008.py,implemented,Not live Google crawler

@@ -82,3 +82,15 @@ IMPORTANT: fixtures only; no actual HTTP or JavaScript, no claim to reproduce Go
 - `ROADMAP_v2.md`: R009 then serving-side R010–R014 priorities.
 
 Research 008 remains the latest implemented/tested module (78 unit tests). No R009 tests or code are claimed complete.
+
+## Research 009 — Googlebot protocol contract (2026-11-03)
+
+- `RESEARCH_ATLAS_v1.8.md` — **current** atlas; v1.7 preserved.
+- `RESEARCH_NOTE_009_GOOGLEBOT_PROTOCOL.md` — verified public behavior, code boundaries and limitations.
+- `EVIDENCE_REGISTER_009_IMPLEMENTATION.csv` — implementation-to-evidence crosswalk, alongside the earlier scoping register.
+- `implementations/googlebot_contract_009.py` — robots policy/cache, HTTP validator cache, fetch limits, mobile/WRS fixture contract, DNS evidence helper and R008 adapter.
+- `tests/test_googlebot_contract_009.py` — 29 additional deterministic unit tests.
+- `TEST_RESULTS_009.md` — concise test verification record.
+
+The code does **not** perform HTTP, JavaScript/Chromium execution, live DNS, or reconstruct Google's undisclosed crawl scheduling. 107 local tests passed (78 previous + 29 new). Run `python -m unittest discover -s tests -v`.
+Next: Research 010, query-time retrieval.
