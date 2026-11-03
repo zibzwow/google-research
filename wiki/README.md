@@ -1,6 +1,6 @@
 # Google Search Reconstruction — Wiki
 
-**3 ноября 2026 · R001–R033, далее только теория.** Цель — не пересказывать только Google Search Central, а объединять судебные свидетельства, утечки, патенты, исследования и реальные SEO-наблюдения в проверяемую систему.
+**3 ноября 2026 · R001–R034, далее только теория.** Цель — не пересказывать только Google Search Central, а объединять судебные свидетельства, утечки, патенты, исследования и реальные SEO-наблюдения в проверяемую систему.
 
 ## С чего начать
 
@@ -21,8 +21,8 @@
 
 ## Research archive и таблицы
 
-- [Research Atlas v4.0](../RESEARCH_ATLAS_v4.0.md) — текущая сводная версия
-- [Roadmap v26](../ROADMAP_SEO_v26.md) — следующая программа
+- [Research Atlas v4.1](../RESEARCH_ATLAS_v4.1.md) — текущая сводная версия
+- [Roadmap v27](../ROADMAP_SEO_v27.md) — следующая программа
 - [R030 — полная интеграция](../RESEARCH_NOTE_030_UNIFIED_DIAGNOSTIC_FRAMEWORK.md)
 - [Mechanism Registry](../MECHANISM_REGISTRY_030.csv) · [Contradiction Audit](../CONTRADICTION_AUDIT_030.csv)
 - [Decision Tree](../DIAGNOSTIC_DECISION_TREE_030.md) · [Rules CSV](../DECISION_RULES_030.csv)
@@ -49,3 +49,11 @@
 - [Research R033: источники и границы выводов](../RESEARCH_NOTE_033_THEORY_GAP_AUDIT.md)
 - Следующий R034: **как Google определяет самостоятельность разделов и наследование site-level качества**.
 - R032 Phase B с новыми фактическими данными приостановлен по желанию пользователя.
+
+
+## Новое исследование R034 — границы сайта и наследование качества
+
+- [Когда Google считает раздел самостоятельным сайтом](SITE_SECTION_QUALITY_034.md)
+- [24 источниковедческих утверждения](../EVIDENCE_REGISTER_034.csv) · [10 гипотез](../HYPOTHESIS_MATRIX_034.csv)
+- [Полный R034](../RESEARCH_NOTE_034_SITE_SECTION_IDENTITY_INHERITANCE.md).
+- R035 будет посвящён нейтрализации ссылок и отличию от санкций. Новые приватные данные по-прежнему не запрашиваем.

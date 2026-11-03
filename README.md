@@ -2,7 +2,7 @@
 
 A source-grounded research archive for reconstructing publicly described and observable Google Search mechanisms. **Not Google's proprietary source code or an exact reconstruction of active 2026 ranking weights.**
 
-**Current entrypoints (2026-11-03):** [Wiki](wiki/README.md) · [Atlas v4.0](RESEARCH_ATLAS_v4.0.md) · [Roadmap v26](ROADMAP_SEO_v26.md) · [R033 theory gap audit](RESEARCH_NOTE_033_THEORY_GAP_AUDIT.md). Older sections referring to a current Atlas are retained as historical release notes.
+**Current entrypoints (2026-11-03):** [Wiki](wiki/README.md) · [Atlas v4.1](RESEARCH_ATLAS_v4.1.md) · [Roadmap v27](ROADMAP_SEO_v27.md) · [R034 site/section quality](RESEARCH_NOTE_034_SITE_SECTION_IDENTITY_INHERITANCE.md). Older sections referring to a current Atlas are retained as historical release notes.
 
 ## Documentation
 
@@ -418,3 +418,11 @@ No private user-owned Search Console, Ahrefs, Topvisor, conversion data or logs 
 - [Gap backlog CSV](THEORY_GAP_REGISTER_033.csv) and [Russian Wiki overview](wiki/THEORY_GAPS_033.md).
 - [Atlas v4.0](RESEARCH_ATLAS_v4.0.md) · [Roadmap v26](ROADMAP_SEO_v26.md). Future theory R034 starts with **site identity/quality inheritance**, not additional GSC requests.
 - **R032 Phase B and real-world experiments deferred by user preference.** No private data collected or site changes in R033.
+
+
+## Research R034 — site/section identity, inherited quality and NSR scope (2026-11-03)
+
+- [Full source-forensic R034](RESEARCH_NOTE_034_SITE_SECTION_IDENTITY_INHERITANCE.md): 2026 Google quality presumption for pages, gradual independent section evaluation and differences from manual policy actions, archived NSR sitechunk hierarchy, site name and diversity scope, independent publisher observations.
+- [24 evidence records](EVIDENCE_REGISTER_034.csv) and [10 hypothesis/counterexample entries](HYPOTHESIS_MATRIX_034.csv).
+- [Wiki](wiki/SITE_SECTION_QUALITY_034.md) · [Atlas v4.1](RESEARCH_ATLAS_v4.1.md) · [Roadmap v27](ROADMAP_SEO_v27.md).
+- No new private data, webmaster access, source metrics, production changes or experiments.

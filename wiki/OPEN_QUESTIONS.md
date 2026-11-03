@@ -78,3 +78,16 @@ See [R029](../RESEARCH_NOTE_029_QUERY_CONDITIONED_SIGNAL_INTERACTIONS.md), [mode
 6. How do classic organic, PAA and AI Mode fan-out differ in candidate sourcing and metrics?
 
 [R033 theory audit](../RESEARCH_NOTE_033_THEORY_GAP_AUDIT.md) · [Roadmap v26](../ROADMAP_SEO_v26.md).
+
+
+## R034 — Site/section identity scope: unresolved theoretical questions (2026-11-03)
+
+- **Q34-01 P0:** Is 2026 non-punitive independent section classification connected to archived NSR `siteChunk` / `secondarySiteChunk`, or a wholly separate system?
+- **Q34-02 P0:** What precise site signals are subject to the documented general quality presumption for new pages? What effects are gradual vs immediate?
+- **Q34-03 P0:** Which part of a domain is treated independently under policy, and how does that differ from canonical, site-name and Site Diversity grouping?
+- **Q34-04 P0:** How does the 2026-08-30 EEA site reputation enforcement difference interact with ordinary query/GEO relevance without being misattributed?
+- **Q34-05 P1:** Is the archived NSR fallback path used online for sparse quality groups in current Google Web Search?
+- **Q34-06 P1:** Could an otherwise strong page outperform a weak sitewide prior; how to distinguish this from direct links and intent?
+- **Q34-07 P1:** What external independent observations support section-level loss of inherited quality, without falsely proving manual action or NSR values?
+
+[Research R034](../RESEARCH_NOTE_034_SITE_SECTION_IDENTITY_INHERITANCE.md) · [Roadmap v27](../ROADMAP_SEO_v27.md).
