@@ -301,3 +301,15 @@ This is documentation-only and public-source-only research. No live 2026 Google 
 - `ROADMAP_SEO_v17.md`, `RESEARCH_ATLAS_v3.1.md`: continuation and current cumulative atlas.
 
 This project update uses only public primary documents, no user-specific SEO data, no private Search Console or Ahrefs exports, no changes to working websites or simulated-engine code. Previously reported 187 unit tests not rerun.
+
+
+## Research 024 — Query Understanding, QBST, Candidate Retrieval and Canonical Identity (2026-11-03)
+
+- `RESEARCH_NOTE_024_QUERY_CANDIDATE_RETRIEVAL.md` — detailed 2024 antitrust court fact 30–31 candidate-funnel source audit and official current crawl/index/serve canonical behavior.
+- `RETRIEVAL_EVIDENCE_REGISTER_024.csv` — **47** individually graded evidence items with exact public URL and limits.
+- `RETRIEVAL_STAGE_MAP_024.csv` — **12** source-grounded process stages and unknowns.
+- `CANDIDATE_IDENTIFIABILITY_024.md` — mathematical proof by counterexample: absence from top10 is not proof of weak detailed score.
+- `QUERY_REWRITE_PATENT_024.md` — Google-owned US7840547B1 cached query rewrite concept and strict historical deployment caveat.
+- `ROADMAP_SEO_v18.md`, `RESEARCH_ATLAS_v3.2.md` — next research roadmap and updated atlas.
+
+No user-connected files/SEO data read, no real-time Google rank proxy measured, and no simulated search-engine code changed. Previously reported 187 synthetic checks not rerun.
