@@ -288,3 +288,16 @@ No actual 2026 score coefficients recovered, no user private Search Console scre
 - `ROADMAP_SEO_v16.md`, `RESEARCH_ATLAS_v3.0.md` — next structural source research.
 
 This is documentation-only and public-source-only research. No live 2026 Google weights recovered, no user metrics published, no old code changed, and historical synthetic 187 tests were not rerun.
+
+
+## Research 023 — Signal Interactions & Query-Conditioned Quality (2026-11-03)
+
+- `RESEARCH_NOTE_023_SIGNAL_INTERACTIONS.md`: independent public-source forensic analysis of ABC T*, partially online Q*, click-history/ML generalization, Final IR and post-score reordering.
+- `INTERACTION_EVIDENCE_REGISTER_023.csv`: **50** evidence-graded statements with exact public source URLs and unresolved assumptions.
+- `SIGNAL_DEPENDENCY_EDGES_023.csv`: **24** direct and proposed dependencies with source provenance.
+- `SIGNAL_DEPENDENCY_MODEL_023.md`: readable mechanism dependency diagram, not a verified Google execution DAG.
+- `INTERACTION_IDENTIFIABILITY_023.md`: why query-based ranking inversions and apparently independent SEO signals do not identify the private math.
+- `FALSIFICATION_CHECKLIST_023.md`: follow-up evaluation criteria.
+- `ROADMAP_SEO_v17.md`, `RESEARCH_ATLAS_v3.1.md`: continuation and current cumulative atlas.
+
+This project update uses only public primary documents, no user-specific SEO data, no private Search Console or Ahrefs exports, no changes to working websites or simulated-engine code. Previously reported 187 unit tests not rerun.
