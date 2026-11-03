@@ -9,7 +9,7 @@ A source-grounded research archive for reconstructing publicly described and obs
 - `RESEARCH_ATLAS_v1.2.md` — mathematical signal-pipeline registry and open questions.
 - `RESEARCH_ATLAS_v1.3.md` — archived atlas; PageRank/link graph extension.
 - `RESEARCH_ATLAS_v1.4.md` — archived atlas; canonical/redirect/link identity extension.
-- `RESEARCH_ATLAS_v1.5.md` — **current** atlas; indexing/fingerprinting extension.
+- `RESEARCH_ATLAS_v1.5.md` — archived atlas; indexing/fingerprinting extension.
 - `RESEARCH_NOTE_002_CONTENT_WAREHOUSE_NAVBOOST_GLUE.md` — internal-systems dossier.
 - `RESEARCH_NOTE_003_RANKING_SIGNAL_PIPELINE.md` — mathematical claims, limitations and detailed source citations.
 - `RESEARCH_NOTE_004_PAGERANK_LINK_GRAPH.md` — historical and 2025 PageRank, links, weighted/seeded hypothesis and model boundaries.
@@ -49,3 +49,14 @@ Keep exact filenames, history, evidence grades and primary-source URLs. Do not p
 ## Research 006 — Content fingerprints (2026-11-03)
 
 The 2007 Google-associated paper demonstrates SimHash for near-duplicate **crawling**, not Google's known 2026 indexing configuration. The local model uses an independent token feature set, heuristic text extraction, SHA-256 and 64-bit SimHash with experimental Hamming/Jaccard thresholds. It does not execute JavaScript and is **not integrated** with the canonical selection code from Research 005. See the research note for sources, test details and limitations.
+
+## Research 007 — Temporal integration
+
+- `RESEARCH_ATLAS_v1.6.md` — **current** system atlas.
+- `RESEARCH_NOTE_007_INDEXING_PIPELINE_LIFECYCLE.md` — temporal document lifecycle, integration, evidence and limitations.
+- `EVIDENCE_REGISTER_007.csv` — source register.
+- `implementations/indexing_pipeline_007.py` — synthetic stateful indexing/link-graph pipeline.
+- `tests/test_indexing_pipeline_007.py` — 14 integration tests.
+- Run all 61 tests: `python -m unittest discover -s tests -v`
+
+The code never calls Google, crawls URLs or renders JavaScript; external observations must be supplied explicitly.

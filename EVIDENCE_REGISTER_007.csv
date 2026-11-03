@@ -1,0 +1,15 @@
+id,claim,evidence_grade,source_url,scope,limitation
+IDX-007-01,Google groups duplicate or highly similar main content,A,https://developers.google.com/search/docs/crawling-indexing/canonicalization,documented external behavior,clustering algorithm unknown
+IDX-007-02,Google selects a canonical representative,A,https://developers.google.com/search/docs/crawling-indexing/canonicalization,documented external behavior,weights unknown
+IDX-007-03,Redirects and canonical hints are strong while sitemap is weaker,A,https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls,canonical preferences,not absolute ranking
+IDX-007-04,Canonical consolidation can include link signals,A,https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls,documented outcome,graph math unknown
+IDX-007-05,Google can use Chromium rendered HTML for indexing,A,https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics,crawl render index phases,exact timing unknown
+IDX-007-06,Google recrawl frequency varies,A,https://developers.google.com/crawling/docs/about-crawling,crawl behavior,internal scheduler unknown
+IDX-007-07,301 and permanent redirects do not inherently lose PageRank,A,https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes,migration behavior,not a graph algorithm
+IDX-007-08,SimHash 64-bit research on near-duplicates,B-historical,https://www2007.org/papers/paper215.pdf,2007 academic experiment,not known deployed threshold in 2026
+IDX-007-09,Complete-link cluster used locally,D-local,,our integrated prototype,not confirmed for Google
+IDX-007-10,Partial batch retains prior observations,D-local,,our ledger model,does not predict Google freshness
+IDX-007-11,Changed content can split a local duplicate cluster,D-local,,synthetic 3-date scenario,not observed Google index behavior
+IDX-007-12,Link projection policies produce different PageRank proxies,D-local,,synthetic graph,neither policy confirmed for Google
+IDX-007-13,Representative voting and sitemap/HTTPS tie breakers,E,,experimentally chosen heuristic,not learned weights
+IDX-007-14,61 local unit tests passed,D-local,,Python 3.13 local test run,not validation against real Google
