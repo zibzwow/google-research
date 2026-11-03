@@ -109,3 +109,13 @@ Next: Research 010, query-time retrieval.
 Run from root: `python -m unittest discover -s tests -v` or demo `python -m implementations.candidate_retrieval_010`.
 
 **Integrity:** retrieval scores use arbitrary documented engineering parameters, not recovered Google ranking weights. PageRank is separate diagnostic metadata, not added to retrieval scoring. No semantic search, BERT, RankBrain, or real Google SERP results. Next: Research 011 (query understanding and semantic expansion).
+
+
+## Research 011 — Query understanding analysis (2026-11-03)
+
+- RESEARCH_SCOPING_011_QUERY_UNDERSTANDING.md — sourced distinctions between RankBrain, Neural Matching, BERT, MUM and passage-ranking; staged retrieval, boundaries and next interfaces.
+- EVIDENCE_REGISTER_011.csv — claims, provenance dates, evidence grades and limitations.
+- BENCHMARK_DESIGN_011.md — multilingual/semantic candidate recall and hard-negative evaluation protocol.
+- ROADMAP_v3.md — Research 011 implementation gate and Research 012–014 work.
+
+**Status:** R011 analysis and proposed tests only; R010 remains the latest implemented retrieval module. Existing baseline: 138 unit tests. No Google proprietary weights or embedding models recovered.
