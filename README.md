@@ -341,3 +341,13 @@ A **blank-template and protocol-only** case study. Data collection and retrospec
 - `pilots/PH_001/HYPOTHESES.csv`: 7 falsifiable pilot hypotheses.
 
 **Private company GSC, Topvisor, link, conversion and migration metrics must never be committed here.** No production changes or experiments executed by creating this plan.
+
+
+## Junior SEO onboarding — Google Search explained (2026-11-03)
+
+A new **team-readable, sourced introductory guide** is available in [`training/`](./training/README.md):
+- [Full junior guide](./training/GOOGLE_SEARCH_JUNIOR_GUIDE_v1.md): 20–25 minute primer and practical diagnostic cases.
+- [One-page quick reference](./training/GOOGLE_SEARCH_JUNIOR_CHEATSHEET_v1.md): 10-minute review checklist and drop triage.
+- [Knowledge check](./training/GOOGLE_SEARCH_JUNIOR_QUIZ_v1.md): 12 theory questions + 2 mentoring cases with key.
+
+Official Google sources are linked inline; internal T*/Q*/Navboost references are explicitly labeled historical and non-measurable. No user proprietary metrics or screenshots are published. This is a training artifact and not a measured ranking experiment.
