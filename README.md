@@ -2,7 +2,7 @@
 
 A source-grounded research archive for reconstructing publicly described and observable Google Search mechanisms. **Not Google's proprietary source code or an exact reconstruction of active 2026 ranking weights.**
 
-**Current entrypoints (2026-11-03):** [Wiki](wiki/README.md) · [Atlas v3.7](RESEARCH_ATLAS_v3.7.md) · [Roadmap v23](ROADMAP_SEO_v23.md) · [R030 diagnostic system](RESEARCH_NOTE_030_UNIFIED_DIAGNOSTIC_FRAMEWORK.md). Older sections referring to a current Atlas are retained as historical release notes.
+**Current entrypoints (2026-11-03):** [Wiki](wiki/README.md) · [Atlas v3.8](RESEARCH_ATLAS_v3.8.md) · [Roadmap v24](ROADMAP_SEO_v24.md) · [R031 validation](RESEARCH_NOTE_031_DIAGNOSTIC_VALIDATION.md). Older sections referring to a current Atlas are retained as historical release notes.
 
 ## Documentation
 
@@ -393,3 +393,11 @@ No private user-owned Search Console, Ahrefs, Topvisor, conversion data or logs 
 - [Atlas v3.7](RESEARCH_ATLAS_v3.7.md) · [Roadmap v23](ROADMAP_SEO_v23.md).
 
 **Source and deployment uncertainty preserved; no new SEO website interventions or private files imported.**
+
+
+## Research 031 — synthetic validation of diagnostic abstention (2026-11-03)
+
+- [R031 report](RESEARCH_NOTE_031_DIAGNOSTIC_VALIDATION.md) · [32 synthetic cases](fixtures/triage_scenarios_031.json).
+- [Deterministic JavaScript implementation](implementations/serp_triage_031.mjs) and [Node test suite](tests/test_serp_triage_031.mjs). Run: `node --test tests/test_serp_triage_031.mjs`.
+- All 32 cases passed an in-process V8 consistency check; Node test runner includes further safety invariants. No new actual Google rank prediction or hidden scoring recovery.
+- [Atlas v3.8](RESEARCH_ATLAS_v3.8.md) · [Roadmap v24](ROADMAP_SEO_v24.md) · [R031 wiki](wiki/DIAGNOSTIC_VALIDATION_031.md).

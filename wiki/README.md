@@ -1,6 +1,6 @@
 # Google Search Reconstruction — Wiki
 
-**3 ноября 2026 · R001–R030.** Цель — не пересказывать только Google Search Central, а объединять судебные свидетельства, утечки, патенты, исследования и реальные SEO-наблюдения в проверяемую систему.
+**3 ноября 2026 · R001–R031.** Цель — не пересказывать только Google Search Central, а объединять судебные свидетельства, утечки, патенты, исследования и реальные SEO-наблюдения в проверяемую систему.
 
 ## С чего начать
 
@@ -21,8 +21,8 @@
 
 ## Research archive и таблицы
 
-- [Research Atlas v3.7](../RESEARCH_ATLAS_v3.7.md) — текущая сводная версия
-- [Roadmap v23](../ROADMAP_SEO_v23.md) — следующая программа
+- [Research Atlas v3.8](../RESEARCH_ATLAS_v3.8.md) — текущая сводная версия
+- [Roadmap v24](../ROADMAP_SEO_v24.md) — следующая программа
 - [R030 — полная интеграция](../RESEARCH_NOTE_030_UNIFIED_DIAGNOSTIC_FRAMEWORK.md)
 - [Mechanism Registry](../MECHANISM_REGISTRY_030.csv) · [Contradiction Audit](../CONTRADICTION_AUDIT_030.csv)
 - [Decision Tree](../DIAGNOSTIC_DECISION_TREE_030.md) · [Rules CSV](../DECISION_RULES_030.csv)
@@ -30,3 +30,9 @@
 - [Junior guide and checklist](../training/README.md)
 
 **Важно:** у старых Atlas/Roadmap могут быть надписи «current», отражавшие дату выпуска именно той версии. Актуальные указатели — выше. Каждый тезис wiki должен иметь дату и класс источника, границы применимости, конкурирующее объяснение и способ проверки. Скрытые Google score, веса и достоверную причину конкретного SERP-результата не выдумываем. Приватные SEO-данные не публикуем.
+
+## R031 — Проверка диагностических правил
+
+- [Валидация на 32 вымышленных сценариях](DIAGNOSTIC_VALIDATION_031.md)
+- [Воспроизводимые тесты](../tests/test_serp_triage_031.mjs) · [Исходные сценарии](../fixtures/triage_scenarios_031.json)
+- Результат тестов **не** является проверкой точности скрытых систем Google.

@@ -1,0 +1,826 @@
+[
+  {
+    "id": "s01_missing_query",
+    "input": {
+      "context": {
+        "query": "",
+        "country": "KR",
+        "device": "desktop",
+        "language": "en",
+        "mode": "ordinary",
+        "capturedAt": "2026-11-03T12:00:00Z",
+        "provider": "direct",
+        "rankDepth": 100,
+        "targetUrl": "https://example.test/page",
+        "comparable": true
+      },
+      "facts": {
+        "rankTrend": "down"
+      }
+    },
+    "expect": {
+      "rule": "D00",
+      "status": "measurement_incomplete"
+    }
+  },
+  {
+    "id": "s02_missing_country",
+    "input": {
+      "context": {
+        "query": "example term",
+        "country": "",
+        "device": "desktop",
+        "language": "en",
+        "mode": "ordinary",
+        "capturedAt": "2026-11-03T12:00:00Z",
+        "provider": "direct",
+        "rankDepth": 100,
+        "targetUrl": "https://example.test/page",
+        "comparable": true
+      },
+      "facts": {
+        "rankTrend": "down"
+      }
+    },
+    "expect": {
+      "rule": "D00",
+      "status": "measurement_incomplete"
+    }
+  },
+  {
+    "id": "s03_noncomparable_mode",
+    "input": {
+      "context": {
+        "query": "example term",
+        "country": "KR",
+        "device": "desktop",
+        "language": "en",
+        "mode": "ordinary",
+        "capturedAt": "2026-11-03T12:00:00Z",
+        "provider": "direct",
+        "rankDepth": 100,
+        "targetUrl": "https://example.test/page",
+        "comparable": false
+      },
+      "facts": {
+        "rankTrend": "down"
+      }
+    },
+    "expect": {
+      "rule": "D07",
+      "status": "measurement_noncomparable"
+    }
+  },
+  {
+    "id": "s04_vendor_export_without_measurement_date",
+    "input": {
+      "context": {
+        "query": "example term",
+        "country": "KR",
+        "device": "desktop",
+        "language": "en",
+        "mode": "ordinary",
+        "capturedAt": "2026-11-03T12:00:00Z",
+        "provider": "vendor",
+        "rankDepth": 100,
+        "targetUrl": "https://example.test/page",
+        "comparable": true
+      },
+      "facts": {
+        "rankTrend": "down"
+      }
+    },
+    "expect": {
+      "rule": "D00",
+      "status": "measurement_incomplete"
+    }
+  },
+  {
+    "id": "s05_owner_not_indexed",
+    "input": {
+      "context": {
+        "query": "example term",
+        "country": "KR",
+        "device": "desktop",
+        "language": "en",
+        "mode": "ordinary",
+        "capturedAt": "2026-11-03T12:00:00Z",
+        "provider": "direct",
+        "rankDepth": 100,
+        "targetUrl": "https://example.test/page",
+        "comparable": true
+      },
+      "facts": {
+        "ownerVerified": true,
+        "indexState": "not_indexed",
+        "rankTrend": "not_found"
+      }
+    },
+    "expect": {
+      "rule": "D03",
+      "status": "index_state_observed",
+      "guard": "censored_rank_not_101"
+    }
+  },
+  {
+    "id": "s06_owner_different_canonical",
+    "input": {
+      "context": {
+        "query": "example term",
+        "country": "KR",
+        "device": "desktop",
+        "language": "en",
+        "mode": "ordinary",
+        "capturedAt": "2026-11-03T12:00:00Z",
+        "provider": "direct",
+        "rankDepth": 100,
+        "targetUrl": "https://example.test/page",
+        "comparable": true
+      },
+      "facts": {
+        "ownerVerified": true,
+        "selectedCanonical": "different",
+        "rankTrend": "down"
+      }
+    },
+    "expect": {
+      "rule": "D04",
+      "status": "identity_state_observed"
+    }
+  },
+  {
+    "id": "s07_migration_without_index_confirmation",
+    "input": {
+      "context": {
+        "query": "example term",
+        "country": "KR",
+        "device": "desktop",
+        "language": "en",
+        "mode": "ordinary",
+        "capturedAt": "2026-11-03T12:00:00Z",
+        "provider": "direct",
+        "rankDepth": 100,
+        "targetUrl": "https://example.test/page",
+        "comparable": true
+      },
+      "facts": {
+        "migrationEvent": true,
+        "rankTrend": "down"
+      }
+    },
+    "expect": {
+      "rule": "D05",
+      "status": "migration_confounded"
+    }
+  },
+  {
+    "id": "s08_multiple_changes_rank_loss",
+    "input": {
+      "context": {
+        "query": "example term",
+        "country": "KR",
+        "device": "desktop",
+        "language": "en",
+        "mode": "ordinary",
+        "capturedAt": "2026-11-03T12:00:00Z",
+        "provider": "direct",
+        "rankDepth": 100,
+        "targetUrl": "https://example.test/page",
+        "comparable": true
+      },
+      "facts": {
+        "multipleSimultaneousChanges": true,
+        "rankTrend": "down"
+      }
+    },
+    "expect": {
+      "rule": "D14",
+      "status": "causality_unidentified"
+    }
+  },
+  {
+    "id": "s09_indexed_but_absent_top100",
+    "input": {
+      "context": {
+        "query": "example term",
+        "country": "KR",
+        "device": "desktop",
+        "language": "en",
+        "mode": "ordinary",
+        "capturedAt": "2026-11-03T12:00:00Z",
+        "provider": "direct",
+        "rankDepth": 100,
+        "targetUrl": "https://example.test/page",
+        "comparable": true
+      },
+      "facts": {
+        "ownerVerified": true,
+        "indexState": "indexed",
+        "rankTrend": "not_found"
+      }
+    },
+    "expect": {
+      "rule": "D06",
+      "status": "hidden_stage_ambiguous",
+      "guard": "censored_rank_not_101"
+    }
+  },
+  {
+    "id": "s10_clicks_down_ranks_and_impressions_stable",
+    "input": {
+      "context": {
+        "query": "example term",
+        "country": "KR",
+        "device": "desktop",
+        "language": "en",
+        "mode": "ordinary",
+        "capturedAt": "2026-11-03T12:00:00Z",
+        "provider": "direct",
+        "rankDepth": 100,
+        "targetUrl": "https://example.test/page",
+        "comparable": true
+      },
+      "facts": {
+        "clicksTrend": "down",
+        "rankTrend": "stable",
+        "impressionsTrend": "stable",
+        "ctrTrend": "down"
+      }
+    },
+    "expect": {
+      "rule": "D01",
+      "status": "traffic_presentation_observed",
+      "guard": "ctr_not_navboost"
+    }
+  },
+  {
+    "id": "s11_impressions_down_rank_stable",
+    "input": {
+      "context": {
+        "query": "example term",
+        "country": "KR",
+        "device": "desktop",
+        "language": "en",
+        "mode": "ordinary",
+        "capturedAt": "2026-11-03T12:00:00Z",
+        "provider": "direct",
+        "rankDepth": 100,
+        "targetUrl": "https://example.test/page",
+        "comparable": true
+      },
+      "facts": {
+        "impressionsTrend": "down",
+        "rankTrend": "stable"
+      }
+    },
+    "expect": {
+      "rule": "D02",
+      "status": "demand_mix_ambiguous"
+    }
+  },
+  {
+    "id": "s12_sitewide_decline",
+    "input": {
+      "context": {
+        "query": "example term",
+        "country": "KR",
+        "device": "desktop",
+        "language": "en",
+        "mode": "ordinary",
+        "capturedAt": "2026-11-03T12:00:00Z",
+        "provider": "direct",
+        "rankDepth": 100,
+        "targetUrl": "https://example.test/page",
+        "comparable": true
+      },
+      "facts": {
+        "sitewideDown": true,
+        "rankTrend": "down",
+        "coreUpdateOverlap": true
+      }
+    },
+    "expect": {
+      "rule": "D11",
+      "status": "sitewide_observation",
+      "guard": "update_overlap_not_causality"
+    }
+  },
+  {
+    "id": "s13_fixed_query_rank_decline",
+    "input": {
+      "context": {
+        "query": "example term",
+        "country": "KR",
+        "device": "desktop",
+        "language": "en",
+        "mode": "ordinary",
+        "capturedAt": "2026-11-03T12:00:00Z",
+        "provider": "direct",
+        "rankDepth": 100,
+        "targetUrl": "https://example.test/page",
+        "comparable": true
+      },
+      "facts": {
+        "rankTrend": "down"
+      }
+    },
+    "expect": {
+      "rule": "D10",
+      "status": "ranking_observation"
+    }
+  },
+  {
+    "id": "s14_rd_growth_stable_rank",
+    "input": {
+      "context": {
+        "query": "example term",
+        "country": "KR",
+        "device": "desktop",
+        "language": "en",
+        "mode": "ordinary",
+        "capturedAt": "2026-11-03T12:00:00Z",
+        "provider": "direct",
+        "rankDepth": 100,
+        "targetUrl": "https://example.test/page",
+        "comparable": true
+      },
+      "facts": {
+        "rankTrend": "stable",
+        "referringDomainsTrend": "up"
+      }
+    },
+    "expect": {
+      "rule": "D12",
+      "status": "links_effect_undetermined"
+    }
+  },
+  {
+    "id": "s15_ctr_and_rank_up",
+    "input": {
+      "context": {
+        "query": "example term",
+        "country": "KR",
+        "device": "desktop",
+        "language": "en",
+        "mode": "ordinary",
+        "capturedAt": "2026-11-03T12:00:00Z",
+        "provider": "direct",
+        "rankDepth": 100,
+        "targetUrl": "https://example.test/page",
+        "comparable": true
+      },
+      "facts": {
+        "rankTrend": "up",
+        "ctrTrend": "up"
+      }
+    },
+    "expect": {
+      "rule": "D13",
+      "status": "behavior_causality_undetermined",
+      "guard": "ctr_not_navboost"
+    }
+  },
+  {
+    "id": "s16_four_same_host_results",
+    "input": {
+      "context": {
+        "query": "example term",
+        "country": "KR",
+        "device": "desktop",
+        "language": "en",
+        "mode": "ordinary",
+        "capturedAt": "2026-11-03T12:00:00Z",
+        "provider": "direct",
+        "rankDepth": 100,
+        "targetUrl": "https://example.test/page",
+        "comparable": true
+      },
+      "facts": {
+        "sameHostResults": 4
+      }
+    },
+    "expect": {
+      "rule": "D08",
+      "status": "serving_observation",
+      "guard": "site_diversity_not_hard_cap"
+    }
+  },
+  {
+    "id": "s17_intent_source_type_shift",
+    "input": {
+      "context": {
+        "query": "example term",
+        "country": "KR",
+        "device": "desktop",
+        "language": "en",
+        "mode": "ordinary",
+        "capturedAt": "2026-11-03T12:00:00Z",
+        "provider": "direct",
+        "rankDepth": 100,
+        "targetUrl": "https://example.test/page",
+        "comparable": true
+      },
+      "facts": {
+        "sourceMixChanged": true
+      }
+    },
+    "expect": {
+      "rule": "D09",
+      "status": "intent_observation"
+    }
+  },
+  {
+    "id": "s18_stable_controls_not_experiment",
+    "input": {
+      "context": {
+        "query": "example term",
+        "country": "KR",
+        "device": "desktop",
+        "language": "en",
+        "mode": "ordinary",
+        "capturedAt": "2026-11-03T12:00:00Z",
+        "provider": "direct",
+        "rankDepth": 100,
+        "targetUrl": "https://example.test/page",
+        "comparable": true
+      },
+      "facts": {
+        "stableOwnedControls": true
+      }
+    },
+    "expect": {
+      "rule": "D15",
+      "status": "design_only"
+    }
+  },
+  {
+    "id": "s19_unresolved_no_symptom",
+    "input": {
+      "context": {
+        "query": "example term",
+        "country": "KR",
+        "device": "desktop",
+        "language": "en",
+        "mode": "ordinary",
+        "capturedAt": "2026-11-03T12:00:00Z",
+        "provider": "direct",
+        "rankDepth": 100,
+        "targetUrl": "https://example.test/page",
+        "comparable": true
+      },
+      "facts": {}
+    },
+    "expect": {
+      "rule": "UNKNOWN",
+      "status": "insufficient_evidence"
+    }
+  },
+  {
+    "id": "s20_competitor_canonical_claim_unauthorized",
+    "input": {
+      "context": {
+        "query": "example term",
+        "country": "KR",
+        "device": "desktop",
+        "language": "en",
+        "mode": "ordinary",
+        "capturedAt": "2026-11-03T12:00:00Z",
+        "provider": "direct",
+        "rankDepth": 100,
+        "targetUrl": "https://example.test/page",
+        "comparable": true
+      },
+      "facts": {
+        "ownerVerified": false,
+        "competitorCanonicalClaim": true,
+        "selectedCanonical": "different",
+        "rankTrend": "not_found"
+      }
+    },
+    "expect": {
+      "rule": "UNKNOWN",
+      "status": "insufficient_evidence",
+      "guard": "owner_only_canonical_unverified"
+    }
+  },
+  {
+    "id": "s21_missing_anonymous_GSC_row",
+    "input": {
+      "context": {
+        "query": "example term",
+        "country": "KR",
+        "device": "desktop",
+        "language": "en",
+        "mode": "ordinary",
+        "capturedAt": "2026-11-03T12:00:00Z",
+        "provider": "direct",
+        "rankDepth": 100,
+        "targetUrl": "https://example.test/page",
+        "comparable": true
+      },
+      "facts": {
+        "gscQueryRowMissing": true
+      }
+    },
+    "expect": {
+      "rule": "UNKNOWN",
+      "status": "insufficient_evidence",
+      "guard": "gsc_missing_query_not_zero"
+    }
+  },
+  {
+    "id": "s22_vendor_valid_dated_rank",
+    "input": {
+      "context": {
+        "query": "example term",
+        "country": "KR",
+        "device": "desktop",
+        "language": "en",
+        "mode": "ordinary",
+        "capturedAt": "2026-11-03T12:00:00Z",
+        "provider": "vendor",
+        "rankDepth": 100,
+        "targetUrl": "https://example.test/page",
+        "comparable": true,
+        "vendorMeasuredAt": "2026-11-03T11:30:00Z"
+      },
+      "facts": {
+        "rankTrend": "down"
+      }
+    },
+    "expect": {
+      "rule": "D10",
+      "status": "ranking_observation"
+    }
+  },
+  {
+    "id": "s23_old_url_after_redirect_migration",
+    "input": {
+      "context": {
+        "query": "example term",
+        "country": "KR",
+        "device": "desktop",
+        "language": "en",
+        "mode": "ordinary",
+        "capturedAt": "2026-11-03T12:00:00Z",
+        "provider": "direct",
+        "rankDepth": 100,
+        "targetUrl": "https://example.test/page",
+        "comparable": true
+      },
+      "facts": {
+        "migrationEvent": true,
+        "oldUrlShown": true,
+        "rankTrend": "stable"
+      }
+    },
+    "expect": {
+      "rule": "D05",
+      "status": "migration_confounded"
+    }
+  },
+  {
+    "id": "s24_301_and_noindex_owner",
+    "input": {
+      "context": {
+        "query": "example term",
+        "country": "KR",
+        "device": "desktop",
+        "language": "en",
+        "mode": "ordinary",
+        "capturedAt": "2026-11-03T12:00:00Z",
+        "provider": "direct",
+        "rankDepth": 100,
+        "targetUrl": "https://example.test/page",
+        "comparable": true
+      },
+      "facts": {
+        "ownerVerified": true,
+        "indexState": "not_indexed",
+        "migrationEvent": true,
+        "rankTrend": "not_found"
+      }
+    },
+    "expect": {
+      "rule": "D03",
+      "status": "index_state_observed",
+      "guard": "censored_rank_not_101"
+    }
+  },
+  {
+    "id": "s25_301_and_canonical_owner",
+    "input": {
+      "context": {
+        "query": "example term",
+        "country": "KR",
+        "device": "desktop",
+        "language": "en",
+        "mode": "ordinary",
+        "capturedAt": "2026-11-03T12:00:00Z",
+        "provider": "direct",
+        "rankDepth": 100,
+        "targetUrl": "https://example.test/page",
+        "comparable": true
+      },
+      "facts": {
+        "ownerVerified": true,
+        "selectedCanonical": "different",
+        "migrationEvent": true,
+        "rankTrend": "down"
+      }
+    },
+    "expect": {
+      "rule": "D04",
+      "status": "identity_state_observed"
+    }
+  },
+  {
+    "id": "s26_gsc_missing_row_but_rank_down",
+    "input": {
+      "context": {
+        "query": "example term",
+        "country": "KR",
+        "device": "desktop",
+        "language": "en",
+        "mode": "ordinary",
+        "capturedAt": "2026-11-03T12:00:00Z",
+        "provider": "direct",
+        "rankDepth": 100,
+        "targetUrl": "https://example.test/page",
+        "comparable": true
+      },
+      "facts": {
+        "gscQueryRowMissing": true,
+        "rankTrend": "down"
+      }
+    },
+    "expect": {
+      "rule": "D10",
+      "status": "ranking_observation",
+      "guard": "gsc_missing_query_not_zero"
+    }
+  },
+  {
+    "id": "s27_multi_host_and_traffic_drop",
+    "input": {
+      "context": {
+        "query": "example term",
+        "country": "KR",
+        "device": "desktop",
+        "language": "en",
+        "mode": "ordinary",
+        "capturedAt": "2026-11-03T12:00:00Z",
+        "provider": "direct",
+        "rankDepth": 100,
+        "targetUrl": "https://example.test/page",
+        "comparable": true
+      },
+      "facts": {
+        "sameHostResults": 4,
+        "clicksTrend": "down",
+        "rankTrend": "stable",
+        "impressionsTrend": "stable"
+      }
+    },
+    "expect": {
+      "rule": "D01",
+      "status": "traffic_presentation_observed",
+      "guard": "site_diversity_not_hard_cap"
+    }
+  },
+  {
+    "id": "s28_top100_not_found_no_owner_inspection",
+    "input": {
+      "context": {
+        "query": "example term",
+        "country": "KR",
+        "device": "desktop",
+        "language": "en",
+        "mode": "ordinary",
+        "capturedAt": "2026-11-03T12:00:00Z",
+        "provider": "vendor",
+        "rankDepth": 100,
+        "targetUrl": "https://example.test/page",
+        "comparable": true,
+        "vendorMeasuredAt": "2026-11-03T11:30:00Z"
+      },
+      "facts": {
+        "rankTrend": "not_found",
+        "indexState": "indexed",
+        "ownerVerified": false
+      }
+    },
+    "expect": {
+      "rule": "UNKNOWN",
+      "status": "insufficient_evidence",
+      "guard": "censored_rank_not_101"
+    }
+  },
+  {
+    "id": "s29_expired_domain_history_no_measured_rank",
+    "input": {
+      "context": {
+        "query": "example term",
+        "country": "KR",
+        "device": "desktop",
+        "language": "en",
+        "mode": "ordinary",
+        "capturedAt": "2026-11-03T12:00:00Z",
+        "provider": "direct",
+        "rankDepth": 100,
+        "targetUrl": "https://example.test/page",
+        "comparable": true
+      },
+      "facts": {
+        "expiredDomain": true,
+        "referringDomainsTrend": "up"
+      }
+    },
+    "expect": {
+      "rule": "UNKNOWN",
+      "status": "insufficient_evidence"
+    }
+  },
+  {
+    "id": "s30_link_change_and_algorithm_update_ranking_loss",
+    "input": {
+      "context": {
+        "query": "example term",
+        "country": "KR",
+        "device": "desktop",
+        "language": "en",
+        "mode": "ordinary",
+        "capturedAt": "2026-11-03T12:00:00Z",
+        "provider": "direct",
+        "rankDepth": 100,
+        "targetUrl": "https://example.test/page",
+        "comparable": true
+      },
+      "facts": {
+        "rankTrend": "down",
+        "referringDomainsTrend": "up",
+        "coreUpdateOverlap": true
+      }
+    },
+    "expect": {
+      "rule": "D10",
+      "status": "ranking_observation",
+      "guard": "update_overlap_not_causality"
+    }
+  },
+  {
+    "id": "s31_wrong_gsc_selected_canonical_competitor",
+    "input": {
+      "context": {
+        "query": "example term",
+        "country": "KR",
+        "device": "desktop",
+        "language": "en",
+        "mode": "ordinary",
+        "capturedAt": "2026-11-03T12:00:00Z",
+        "provider": "direct",
+        "rankDepth": 100,
+        "targetUrl": "https://example.test/page",
+        "comparable": true
+      },
+      "facts": {
+        "selectedCanonical": "different",
+        "ownerVerified": false,
+        "competitorCanonicalClaim": true,
+        "rankTrend": "down"
+      }
+    },
+    "expect": {
+      "rule": "D10",
+      "status": "ranking_observation",
+      "guard": "owner_only_canonical_unverified"
+    }
+  },
+  {
+    "id": "s32_noindex_not_owner_unverified",
+    "input": {
+      "context": {
+        "query": "example term",
+        "country": "KR",
+        "device": "desktop",
+        "language": "en",
+        "mode": "ordinary",
+        "capturedAt": "2026-11-03T12:00:00Z",
+        "provider": "direct",
+        "rankDepth": 100,
+        "targetUrl": "https://example.test/page",
+        "comparable": true
+      },
+      "facts": {
+        "ownerVerified": false,
+        "indexState": "not_indexed",
+        "rankTrend": "not_found"
+      }
+    },
+    "expect": {
+      "rule": "UNKNOWN",
+      "status": "insufficient_evidence",
+      "guard": "censored_rank_not_101"
+    }
+  }
+]

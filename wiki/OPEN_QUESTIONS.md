@@ -44,3 +44,14 @@ See [R029](../RESEARCH_NOTE_029_QUERY_CONDITIONED_SIGNAL_INTERACTIONS.md), [mode
 - Are all future wiki pages source-graded, dated, product-scoped and reviewed against conflicting evidence?
 
 [Tree](../DIAGNOSTIC_DECISION_TREE_030.md) · [Rules](../DECISION_RULES_030.csv) · [Roadmap v23](../ROADMAP_SEO_v23.md).
+
+
+## R031 open validation issues (2026-11-03)
+
+1. Multiple simultaneous observed findings need a multi-label result; single primary branch may hide relevant secondary facts.
+2. Ingest actual dated series and validate trend assertions instead of trusting user-provided `rankTrend` labels.
+3. Test public and private measurements on an independently adjudicated corpus, without publishing owner-only data.
+4. Distinguish missing GSC query row, censored vendor ranks, and rank itself, using unit-safe input types.
+5. Assess rule robustness and calibrated abstention under noisy or contradictory evidence.
+
+[Research R031](../RESEARCH_NOTE_031_DIAGNOSTIC_VALIDATION.md) · [Roadmap v24](../ROADMAP_SEO_v24.md).
