@@ -74,3 +74,11 @@ Run from repository root: python -m unittest discover -s tests -v
 Run example: python -m implementations.crawl_render_008
 
 IMPORTANT: fixtures only; no actual HTTP or JavaScript, no claim to reproduce Google's unpublished scheduling formula.
+
+## Research 009 scoping — no implementation yet (2026-11-03)
+
+- `RESEARCH_SCOPING_009_GOOGLEBOT_WRS.md`: documented Googlebot/robots/cache/rendering behavior, current R008 gaps and acceptance test matrix.
+- `EVIDENCE_REGISTER_009.csv`: source-level claims and limitations.
+- `ROADMAP_v2.md`: R009 then serving-side R010–R014 priorities.
+
+Research 008 remains the latest implemented/tested module (78 unit tests). No R009 tests or code are claimed complete.
