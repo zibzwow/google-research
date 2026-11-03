@@ -200,3 +200,16 @@ This is a document-only audit. No private Google scoring weights, any client's d
 - `RESEARCH_ATLAS_v2.4.md` — updated atlas with R015 evidence boundaries.
 
 This update is analytical only. No current live Google scoring coefficients or NSR values recovered; no code changed or tests rerun. Previous 187-test figure is historical.
+
+
+## Research 016 — Public 2025–2026 Core/Spam Update Evidence (2026-11-03)
+
+- `RESEARCH_NOTE_016_PUBLIC_UPDATE_NATURAL_EXPERIMENTS.md` — verified public dataset comparison, selection bias, measurement reliability and SEO factor hypotheses.
+- `OFFICIAL_UPDATE_WINDOWS_016.csv` — ten exact Google incident-date ranges and proposed non-rollout evaluation weeks.
+- `PUBLIC_STUDY_EVIDENCE_016.csv` — six original datasets/provider disclosures including sample and method constraints.
+- `PUBLIC_OBSERVATIONS_016.csv` — **16** numeric published observations; unit, time window, sample and source preserved.
+- `SOURCE_QUALITY_GATES_016.md` — quality/causality checks before accepting update effects.
+- `ROADMAP_SEO_v10.md` — next public-evidence hypothesis replication.
+- `RESEARCH_ATLAS_v2.5.md` — current atlas with Research 016 addendum.
+
+**Research 016 is an analytical public-source synthesis.** It adds no simulated Google ranking code, no scraped independent SERP panel or SEO interventions. The historic 187-unit-test baseline was not rerun. Exact Google signal contributions remain undisclosed.
