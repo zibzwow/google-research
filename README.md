@@ -164,3 +164,16 @@ R012 introduces no new code. The earlier R011 baseline remains **187 previously 
 - `ROADMAP_SEO_v6.md`: дальнейшая программа углублённого анализа ссылок и экспериментальной проверки.
 
 Research 013A — исследовательский, а не программный этап. Веса T*, Q*, Navboost и PageRank не восстановлены. Предыдущие 187 локальных unit tests относятся к завершённой программной части и не повторялись в этом обновлении.
+
+
+## Research 013B — Links, Anchors, PageRank & Neutralization (2026-11-03)
+
+Evidence-first SEO research, not a new Google ranking implementation:
+- `RESEARCH_NOTE_013B_LINK_SIGNALS_NEUTRALIZATION.md` — detailed forensic study with direct 2025 court notes, Search Central behavior, policy risks and falsifiable SEO hypotheses.
+- `LINK_EVIDENCE_REGISTER_013B.csv` — **40 claims** with original sources, dates/pages, confidence, constraints and observable proxies.
+- `EXPERIMENT_BLUEPRINT_013B_LINKS.md` — authorized, low-risk internal-link controls, natural inbound citation observation and legitimate canonical/migration audits.
+- `LINK_OBSERVATION_TEMPLATE_013B.csv` — blank schema, no user/customer/site-specific data.
+- `ROADMAP_SEO_v7.md` — pivot from toy simulations to causal field validation.
+- `RESEARCH_ATLAS_v2.2.md` — current high-level atlas with 013B correction appendix.
+
+Research 013B performed **no Google ranking-weight estimation, no field experiment, no link purchase and no changes to legacy Python code**. The previous count of **187 passing tests** is historical; tests were not rerun for this documentation-only update.
