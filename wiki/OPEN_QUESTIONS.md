@@ -91,3 +91,16 @@ See [R029](../RESEARCH_NOTE_029_QUERY_CONDITIONED_SIGNAL_INTERACTIONS.md), [mode
 - **Q34-07 P1:** What external independent observations support section-level loss of inherited quality, without falsely proving manual action or NSR values?
 
 [Research R034](../RESEARCH_NOTE_034_SITE_SECTION_IDENTITY_INHERITANCE.md) · [Roadmap v27](../ROADMAP_SEO_v27.md).
+
+
+## R035 — Link neutralization vs anti-spam enforcement (2026-11-03)
+
+- **Q35-01 P0:** Can any authentic Google production evidence map anti-spam nullification to per-edge/per-source/per-target site outcomes? None recovered yet.
+- **Q35-02 P0:** Which spam procedures are manual and owner-observable vs entirely automated, and which documented appeal paths are applicable?
+- **Q35-03 P0:** Are roles of a single link (discovery/anchor relevance/PageRank/canonical forwarding) independently eligible or neutralized together? No current source specifies exact role map.
+- **Q35-04 P0:** How are claimed link-spam recoveries contaminated by simultaneous helpful/core updates, domain moves and SERP instrument changes?
+- **Q35-05 P1:** Can a controlled voluntary disavow study distinguish link weight from CTR/query demand without unsafe/irreversible harm?
+- **Q35-06 P1:** Which publisher section quality vs link credit-loss scenarios can be distinguished from a domain-level vendor visibility chart?
+- **Q35-07 P1:** Why does a historical 2016 Penguin per-page granularity statement not map directly to all 2026 SpamBrain and manual action cases?
+
+[Research R035](../RESEARCH_NOTE_035_LINK_NEUTRALIZATION_ENFORCEMENT.md) · [Roadmap v28](../ROADMAP_SEO_v28.md).

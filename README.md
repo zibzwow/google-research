@@ -2,7 +2,7 @@
 
 A source-grounded research archive for reconstructing publicly described and observable Google Search mechanisms. **Not Google's proprietary source code or an exact reconstruction of active 2026 ranking weights.**
 
-**Current entrypoints (2026-11-03):** [Wiki](wiki/README.md) · [Atlas v4.1](RESEARCH_ATLAS_v4.1.md) · [Roadmap v27](ROADMAP_SEO_v27.md) · [R034 site/section quality](RESEARCH_NOTE_034_SITE_SECTION_IDENTITY_INHERITANCE.md). Older sections referring to a current Atlas are retained as historical release notes.
+**Current entrypoints (2026-11-03):** [Wiki](wiki/README.md) · [Atlas v4.2](RESEARCH_ATLAS_v4.2.md) · [Roadmap v28](ROADMAP_SEO_v28.md) · [R035 link neutralization](RESEARCH_NOTE_035_LINK_NEUTRALIZATION_ENFORCEMENT.md). Older sections referring to a current Atlas are retained as historical release notes.
 
 ## Documentation
 
@@ -426,3 +426,11 @@ No private user-owned Search Console, Ahrefs, Topvisor, conversion data or logs 
 - [24 evidence records](EVIDENCE_REGISTER_034.csv) and [10 hypothesis/counterexample entries](HYPOTHESIS_MATRIX_034.csv).
 - [Wiki](wiki/SITE_SECTION_QUALITY_034.md) · [Atlas v4.1](RESEARCH_ATLAS_v4.1.md) · [Roadmap v27](ROADMAP_SEO_v27.md).
 - No new private data, webmaster access, source metrics, production changes or experiments.
+
+
+## R035 — link credit neutralization vs sanctions and quality loss (2026-11-03)
+
+- [Detailed theory R035](RESEARCH_NOTE_035_LINK_NEUTRALIZATION_ENFORCEMENT.md): distinguishes SpamBrain credit nullification, automatic spam assessment, GSC manual actions, core quality, independent site sections, URL history.
+- [32 graded claims](EVIDENCE_REGISTER_035.csv) and [12 hypotheses](HYPOTHESIS_MATRIX_035.csv): historical Google Penguin 2016, 2022 link spam source/target detection, disavow precautions, 2024 API link metadata, independent Ahrefs and SISTRIX limitations.
+- [Russian Wiki](wiki/LINK_NEUTRALIZATION_PENALTIES_035.md) · [Atlas v4.2](RESEARCH_ATLAS_v4.2.md) · [Roadmap v28](ROADMAP_SEO_v28.md).
+- No private data or user production SEO changes.
