@@ -153,3 +153,14 @@ python -m implementations.semantic_retrieval_011
 - `ROADMAP_SEO_v5.md`: revised evidence-first SEO research program.
 
 R012 introduces no new code. The earlier R011 baseline remains **187 previously reported local tests**, not measurements of real Google factors. Research priority P0/P1/P2 is NOT a Google ranking weight.
+
+
+## Research 013A — T* vs Q*: primary-source decomposition (2026-11-03)
+
+- `RESEARCH_NOTE_013_TOPICALITY_QUALITY.md`: подробный разбор Anchors/Body/Clicks, динамического vs статического качества, PageRank и различий с Navboost, скрытых переменных и SEO-гипотез.
+- `TQ_EVIDENCE_REGISTER_013.csv`: **30** утверждений, с источником, страницей, уровнем доказательности и ограничениями.
+- `EXPERIMENT_BLUEPRINT_013_TQ.md`: предрегистрация T* и Q*-ориентированных полевых наблюдений; контролируемые изменения и тесты опровержения.
+- `TQ_DIAGNOSTIC_MATRIX_013.csv`: **16** сценариев SEO-диагностики с альтернативными объяснениями.
+- `ROADMAP_SEO_v6.md`: дальнейшая программа углублённого анализа ссылок и экспериментальной проверки.
+
+Research 013A — исследовательский, а не программный этап. Веса T*, Q*, Navboost и PageRank не восстановлены. Предыдущие 187 локальных unit tests относятся к завершённой программной части и не повторялись в этом обновлении.
