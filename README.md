@@ -250,3 +250,15 @@ Original licensed raw Ahrefs exports are not committed. Search-device ratios in 
 - `RESEARCH_ATLAS_v2.7.md`: current source-evidence atlas.
 
 No production site changes, Google coefficients or new proprietary data; previous 187 local tests were not rerun.
+
+
+## Research 020 — Korea Screenshot, Intent and Ahrefs Exact URL Audit (2026-11-03)
+
+- RESEARCH_NOTE_020_KR_SCREENSHOT_AHREFS.md — full scope/mode/intent comparison, private-data boundaries and falsifiable conclusions.
+- KR_SCREENSHOT_SERP_020.csv — **29** visible organic result slots from four user screenshots (private original images not published).
+- EXACT_ROOT_KR_KEYWORDS_020.csv — **3** exact-root KR keyword positions with real last-observed row dates (Aug/Oct).
+- EXACT_ROOT_HISTORY_MONTHLY_020.csv — **11** monthly summaries derived from **1,827** exact-root daily counts (no country field in original history).
+- SERP_CONTEXT_PROTOCOL_020.md — controlled same-mode RU/KO comparison and safety/privacy protocol.
+- ROADMAP_SEO_v14.md and RESEARCH_ATLAS_v2.8.md — evidence-first continuation.
+
+Private GSC owner-only performance metrics and raw licensed Ahrefs CSVs were NOT published to GitHub. No new tests of original code or SEO site interventions.
