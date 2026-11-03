@@ -1,23 +1,22 @@
-<PARSED TEXT FOR SHEET: 1 / 1 TABS
-TAB NAME: EVIDENCE_REGISTER_002.csv>index,id,name,claim,evidence_grade,source_id,page_or_section,source_date,url,limitation
-0,SIG-001,Raw signals,>100 raw signals; top-level aggregates,B,DOJ-PXR0357,p1,2025-01-31,https://www.justice.gov/atr/media/1398866/dl,unknown exact count in 2026
-1,SIG-002,Top-level signal aggregation,linear combination of log raw signals (as summarized),B,DOJ-PXR0357,p2,2025-01-31,https://www.justice.gov/atr/media/1398866/dl,no coefficients
-2,SIG-003,Final IR,debugger shows signal scores and overall score,B,DOJ-PXR0357,p1,2025-01-31,https://www.justice.gov/atr/media/1398866/dl,not final SERP composition
-3,SIG-004,ABC,Anchors Body Clicks are core raw family,B,DOJ-PXR0356,p1,2025-02-18,https://www.justice.gov/atr/media/1398871/dl,no weights
-4,SIG-005,T* Topicality,relevance combines at least ABC,B,DOJ-PXR0356,p1,2025-02-18,https://www.justice.gov/atr/media/1398871/dl,formula redacted
-5,SIG-006,Q* Quality,page quality often query-independent,B,DOJ-PXR0356,pp2-3,2025-02-18,https://www.justice.gov/atr/media/1398871/dl,multigranularity uncertain
-6,SIG-007,PageRank,signal feeds quality score,B,DOJ-PXR0356,p3,2025-02-18,https://www.justice.gov/atr/media/1398871/dl,not public PageRank equation
-7,SIG-008,Navboost,QD click/query interactions; 13 month window,B,DOJ-PXR0357,"pp1,3",2025-01-31,https://www.justice.gov/atr/media/1398866/dl,not a direct CTR equation
-8,SIG-009,Glue,broader SERP query and interaction records,B,COURT-REMEDY-2025,printed p153,2025-09-02,https://www.courthousenews.com/wp-content/uploads/2025/09/judge-amit-mehta-google-search-monopoly-remedy-ruling.pdf,model distinct from dataset
-9,SIG-010,Twiddlers,rerank selected results,B,DOJ-PXR0357,p1,2025-01-31,https://www.justice.gov/atr/media/1398866/dl,unknown variants
-10,SIG-011,RankEmbed,dual encoder dot-product matching,B,DOJ-PXR0357,p2,2025-01-31,https://www.justice.gov/atr/media/1398866/dl,unknown 2026 model
-11,SIG-012,eDeepRank,decomposition of ML-based signals,B,DOJ-PXR0356,p3,2025-02-18,https://www.justice.gov/atr/media/1398871/dl,exact design unknown
-12,SIG-013,Tangram,system for feature arrangement,B,DOJ-PXR0356,p4,2025-02-18,https://www.justice.gov/atr/media/1398871/dl,runtime unknown
-13,CW-001,siteAuthority,reported applied in Qstar,C-secondary,LEAK-IPULLRANK-2024,on-page field screenshot,2024-05-27,https://ipullrank.com/google-algo-leak,original schema not independently hashed
-14,CW-002,hostAge,reported sandbox fresh spam field,C-secondary,LEAK-SEL-2024,HostAge section,2024-05,https://searchengineland.com/unpacking-googles-massive-search-documentation-leak-442716,no generic domain age bonus proven
-15,CW-003,goodClicks,reported Navboost ClickSignals field,C-secondary,LEAK-EXPLORER,signal table,2024 schema viewed 2026,https://missingintent.com/signal-explorer?q=navboost,operational meaning not established
-16,CW-004,badClicks,reported Navboost ClickSignals field,C-secondary,LEAK-EXPLORER,signal table,2024 schema viewed 2026,https://missingintent.com/signal-explorer?q=navboost,operational meaning not established
-17,CW-005,lastLongestClicks,reported Navboost ClickSignals field,C-secondary,LEAK-EXPLORER,signal table,2024 schema viewed 2026,https://missingintent.com/signal-explorer?q=navboost,operational meaning not established
-18,CW-006,homepagePagerankNs,homepage PR field,C-secondary,LEAK-EXPLORER,signal table,2024 schema viewed 2026,https://missingintent.com/signal-explorer?q=navboost,unknown rank use
-19,CW-007,unauthoritativeScore,quality signal field,C-secondary,LEAK-EXPLORER,signal table,2024 schema viewed 2026,https://missingintent.com/signal-explorer?q=navboost,unknown calibration
-20,CW-008,smallPersonalSite,reported site promotion field,C-secondary,LEAK-EXPLORER,signal table,2024 schema viewed 2026,https://missingintent.com/signal-explorer?q=navboost,unknown enablement
+﻿id,name,claim,evidence_grade,source_id,page_or_section,source_date,url,limitation
+SIG-001,Raw signals,>100 raw signals; top-level aggregates,B,DOJ-PXR0357,p1,2025-01-31,https://www.justice.gov/atr/media/1398866/dl,unknown exact count in 2026
+SIG-002,Top-level signal aggregation,linear combination of log raw signals (as summarized),B,DOJ-PXR0357,p2,2025-01-31,https://www.justice.gov/atr/media/1398866/dl,no coefficients
+SIG-003,Final IR,debugger shows signal scores and overall score,B,DOJ-PXR0357,p1,2025-01-31,https://www.justice.gov/atr/media/1398866/dl,not final SERP composition
+SIG-004,ABC,Anchors Body Clicks are core raw family,B,DOJ-PXR0356,p1,2025-02-18,https://www.justice.gov/atr/media/1398871/dl,no weights
+SIG-005,T* Topicality,relevance combines at least ABC,B,DOJ-PXR0356,p1,2025-02-18,https://www.justice.gov/atr/media/1398871/dl,formula redacted
+SIG-006,Q* Quality,page quality often query-independent,B,DOJ-PXR0356,pp2-3,2025-02-18,https://www.justice.gov/atr/media/1398871/dl,multigranularity uncertain
+SIG-007,PageRank,signal feeds quality score,B,DOJ-PXR0356,p3,2025-02-18,https://www.justice.gov/atr/media/1398871/dl,not public PageRank equation
+SIG-008,Navboost,QD click/query interactions; 13 month window,B,DOJ-PXR0357,"pp1,3",2025-01-31,https://www.justice.gov/atr/media/1398866/dl,not a direct CTR equation
+SIG-009,Glue,broader SERP query and interaction records,B,COURT-REMEDY-2025,printed p153,2025-09-02,https://www.courthousenews.com/wp-content/uploads/2025/09/judge-amit-mehta-google-search-monopoly-remedy-ruling.pdf,model distinct from dataset
+SIG-010,Twiddlers,rerank selected results,B,DOJ-PXR0357,p1,2025-01-31,https://www.justice.gov/atr/media/1398866/dl,unknown variants
+SIG-011,RankEmbed,dual encoder dot-product matching,B,DOJ-PXR0357,p2,2025-01-31,https://www.justice.gov/atr/media/1398866/dl,unknown 2026 model
+SIG-012,eDeepRank,decomposition of ML-based signals,B,DOJ-PXR0356,p3,2025-02-18,https://www.justice.gov/atr/media/1398871/dl,exact design unknown
+SIG-013,Tangram,system for feature arrangement,B,DOJ-PXR0356,p4,2025-02-18,https://www.justice.gov/atr/media/1398871/dl,runtime unknown
+CW-001,siteAuthority,reported applied in Qstar,C-secondary,LEAK-IPULLRANK-2024,on-page field screenshot,2024-05-27,https://ipullrank.com/google-algo-leak,original schema not independently hashed
+CW-002,hostAge,reported sandbox fresh spam field,C-secondary,LEAK-SEL-2024,HostAge section,2024-05,https://searchengineland.com/unpacking-googles-massive-search-documentation-leak-442716,no generic domain age bonus proven
+CW-003,goodClicks,reported Navboost ClickSignals field,C-secondary,LEAK-EXPLORER,signal table,2024 schema viewed 2026,https://missingintent.com/signal-explorer?q=navboost,operational meaning not established
+CW-004,badClicks,reported Navboost ClickSignals field,C-secondary,LEAK-EXPLORER,signal table,2024 schema viewed 2026,https://missingintent.com/signal-explorer?q=navboost,operational meaning not established
+CW-005,lastLongestClicks,reported Navboost ClickSignals field,C-secondary,LEAK-EXPLORER,signal table,2024 schema viewed 2026,https://missingintent.com/signal-explorer?q=navboost,operational meaning not established
+CW-006,homepagePagerankNs,homepage PR field,C-secondary,LEAK-EXPLORER,signal table,2024 schema viewed 2026,https://missingintent.com/signal-explorer?q=navboost,unknown rank use
+CW-007,unauthoritativeScore,quality signal field,C-secondary,LEAK-EXPLORER,signal table,2024 schema viewed 2026,https://missingintent.com/signal-explorer?q=navboost,unknown calibration
+CW-008,smallPersonalSite,reported site promotion field,C-secondary,LEAK-EXPLORER,signal table,2024 schema viewed 2026,https://missingintent.com/signal-explorer?q=navboost,unknown enablement
