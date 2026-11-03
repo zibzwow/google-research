@@ -127,7 +127,7 @@ No user site changes were executed. `1win.kr` and `1winko.co.kr` live observatio
 
 - `RESEARCH_NOTE_019_KR_ID_COMPETITORS.md` — full analysis.
 - `KR_ID_RANKING_COMPARISON_019.csv` — 20 rank rows derived directly from R018, annotated with current extraction access and no hidden guesses.
-- `KR_ID_PUBLIC_SITE_AUDIT_019.csv` — 16 independently classified page/URL check records, including redirects **without fabricated HTTP status codes**.
+- `KR_ID_PUBLIC_SITE_AUDIT_019.csv` — 17 independently classified page/URL check records, including redirects **without fabricated HTTP status codes**.
 - `RANKING_HYPOTHESES_019.csv` — 9 falsifiable candidate explanations with needed discriminants.
 - `ROADMAP_SEO_v13.md` — next research decisions.
 - `RESEARCH_ATLAS_v2.7.md` — evidence atlas appendix.
