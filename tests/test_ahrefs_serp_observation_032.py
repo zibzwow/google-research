@@ -3,7 +3,7 @@ import tempfile
 import unittest
 from pathlib import Path
 import sys
-sys.path.insert(0, str(Path(__file__).parents[1] / 'r032_impl'))
+sys.path.insert(0, str(Path(__file__).parents[1] / 'implementations'))
 from ahrefs_serp_observation_032 import summarize_file, read_rows
 
 FIELDS=['Keyword','URL','Country','Last Update','Position','Type','Title']
