@@ -189,3 +189,14 @@ Research 013B performed **no Google ranking-weight estimation, no field experime
 - `RESEARCH_ATLAS_v2.3.md`: current systems atlas with R014 appendix.
 
 This is a document-only audit. No private Google scoring weights, any client's data or site changes were obtained; earlier 187 unit tests were not rerun.
+
+
+## Research 015 — Site Quality, NSR, Q* & Demotions (2026-11-03)
+
+- `RESEARCH_NOTE_015_SITE_QUALITY_NSR_DEMOTIONS.md` — primary-source decomposition of siteChunk, secondarySiteChunk, NSR uncertainty, subchunk adjustments, quality and demotion fields.
+- `QUALITY_EVIDENCE_REGISTER_015.csv` — **48** source-graded claims with exact source links, limits and SEO research priorities.
+- `QUALITY_DIAGNOSTIC_MATRIX_015.md` — diagnostic hypotheses to separate site, URL, index, policy and SERP confounders.
+- `ROADMAP_SEO_v9.md` — next focus on 2025–2026 public update natural experiments.
+- `RESEARCH_ATLAS_v2.4.md` — updated atlas with R015 evidence boundaries.
+
+This update is analytical only. No current live Google scoring coefficients or NSR values recovered; no code changed or tests rerun. Previous 187-test figure is historical.
