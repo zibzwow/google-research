@@ -118,3 +118,16 @@ See [R029](../RESEARCH_NOTE_029_QUERY_CONDITIONED_SIGNAL_INTERACTIONS.md), [mode
 - **Q36-08 (P0)** What distinguishes a country brand request from requests for brand service in that country, language and regulatory context (to be researched R037)?
 
 [R036 full theory](../RESEARCH_NOTE_036_BRAND_NAVIGATIONAL_SITE_IDENTITY.md) · [Roadmap v29](../ROADMAP_SEO_v29.md).
+
+
+## R037 — multilingual GEO unknowns (2026-11-03)
+
+- When does a contextual English result better satisfy a Korean head-brand query than a full Korean text? No generalized Google-language weight available.
+- Does a selected canonical/alternate vary by query locale, device and same-language regional duplicate grouping? Owner GSC would be required, intentionally paused.
+- What Google Web production retriever provides cross-lingual candidates, and does first-stage recall differ by scripts? Papers prove only general IR possibility.
+- How frequently does Translated Results change apparent SERP language without changing indexed original or organic position?
+- What is the actual treatment of conflicting canonical and hreflang annotations for fully translated content?
+- Which user-location and language signals outweigh nominal ccTLD targeting for specific intents? No published threshold or weight.
+- Can content served via IP-based adaptation hide local pages from Googlebot despite geo-distributed crawling? Supported risk but not known individual effect.
+
+[R037](../RESEARCH_NOTE_037_MULTILINGUAL_GEO_SERVING.md) · [Roadmap v30](../ROADMAP_SEO_v30.md).

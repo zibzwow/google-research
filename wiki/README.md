@@ -1,6 +1,6 @@
 # Google Search Reconstruction — Wiki
 
-**3 ноября 2026 · R001–R036, продолжаем теорию.** Цель — не пересказывать только Google Search Central, а объединять судебные свидетельства, утечки, патенты, исследования и реальные SEO-наблюдения в проверяемую систему.
+**3 ноября 2026 · R001–R037, продолжаем теорию.** Цель — не пересказывать только Google Search Central, а объединять судебные свидетельства, утечки, патенты, исследования и реальные SEO-наблюдения в проверяемую систему.
 
 ## С чего начать
 
@@ -21,8 +21,8 @@
 
 ## Research archive и таблицы
 
-- [Research Atlas v4.3](../RESEARCH_ATLAS_v4.3.md) — текущая сводная версия
-- [Roadmap v29](../ROADMAP_SEO_v29.md) — следующая программа
+- [Research Atlas v4.4](../RESEARCH_ATLAS_v4.4.md) — текущая сводная версия
+- [Roadmap v30](../ROADMAP_SEO_v30.md) — следующая программа
 - [R030 — полная интеграция](../RESEARCH_NOTE_030_UNIFIED_DIAGNOSTIC_FRAMEWORK.md)
 - [Mechanism Registry](../MECHANISM_REGISTRY_030.csv) · [Contradiction Audit](../CONTRADICTION_AUDIT_030.csv)
 - [Decision Tree](../DIAGNOSTIC_DECISION_TREE_030.md) · [Rules CSV](../DECISION_RULES_030.csv)
@@ -71,3 +71,10 @@
 - [Как Google различает бренд, сайт, задачу и тип источника](BRAND_NAVIGATIONAL_INTENT_036.md)
 - [R036 полный разбор](../RESEARCH_NOTE_036_BRAND_NAVIGATIONAL_SITE_IDENTITY.md) · [35 доказательств](../EVIDENCE_REGISTER_036.csv) · [матрица 10 классов запросов](../QUERY_INTENT_SOURCE_MATRIX_036.csv)
 - Следующий R037: язык, регион и URL-идентичность. Новые фактические данные не запрашиваем.
+
+
+## R037 — международное ранжирование Google
+
+- [Как Google соотносит язык, GEO, canonical и перевод результатов](LANGUAGE_GEO_SEARCH_037.md)
+- [R037 полная теория](../RESEARCH_NOTE_037_MULTILINGUAL_GEO_SERVING.md) · [коды 14 GEO](../ASIA_LOCALE_CODE_MATRIX_037.csv) · [32 утверждения](../EVIDENCE_REGISTER_037.csv)
+- Следующее исследование R038: **оригинальность и полезность контента**. Новые рабочие данные не запрашиваем.

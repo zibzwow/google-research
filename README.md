@@ -2,7 +2,7 @@
 
 A source-grounded research archive for reconstructing publicly described and observable Google Search mechanisms. **Not Google's proprietary source code or an exact reconstruction of active 2026 ranking weights.**
 
-**Current entrypoints (2026-11-03):** [Wiki](wiki/README.md) · [Atlas v4.3](RESEARCH_ATLAS_v4.3.md) · [Roadmap v29](ROADMAP_SEO_v29.md) · [R036 brand/navigation](RESEARCH_NOTE_036_BRAND_NAVIGATIONAL_SITE_IDENTITY.md). Older sections referring to a current Atlas are retained as historical release notes.
+**Current entrypoints (2026-11-03):** [Wiki](wiki/README.md) · [Atlas v4.4](RESEARCH_ATLAS_v4.4.md) · [Roadmap v30](ROADMAP_SEO_v30.md) · [R037 international/language](RESEARCH_NOTE_037_MULTILINGUAL_GEO_SERVING.md). Older sections referring to a current Atlas are retained as historical release notes.
 
 ## Documentation
 
@@ -442,3 +442,10 @@ No private user-owned Search Console, Ahrefs, Topvisor, conversion data or logs 
 - [Evidence register: 35 claims](EVIDENCE_REGISTER_036.csv) · [10 query-intent classes](QUERY_INTENT_SOURCE_MATRIX_036.csv) · [14 hypotheses](HYPOTHESIS_MATRIX_036.csv).
 - [Russian wiki](wiki/BRAND_NAVIGATIONAL_INTENT_036.md) · [Atlas v4.3](RESEARCH_ATLAS_v4.3.md) · [Roadmap v29](ROADMAP_SEO_v29.md).
 - No new private data acquired, no actual SERP 2026 ranking formula or website changed.
+
+
+## R037 — language and regional ranking context (2026-11-03)
+
+- [Research R037](RESEARCH_NOTE_037_MULTILINGUAL_GEO_SERVING.md): content-language detection, hreflang, canonical, ccTLD/gTLD, Googlebot regional crawling, machine-translated Search results and independent MLIR evidence.
+- [32 evidence records](EVIDENCE_REGISTER_037.csv), [14 Asia GEO code examples](ASIA_LOCALE_CODE_MATRIX_037.csv), [12 scenarios](LANGUAGE_GEO_SCENARIO_MATRIX_037.csv), [12 hypotheses](HYPOTHESIS_MATRIX_037.csv).
+- [Wiki](wiki/LANGUAGE_GEO_SEARCH_037.md) · [Atlas v4.4](RESEARCH_ATLAS_v4.4.md) · [Roadmap v30](ROADMAP_SEO_v30.md). No new private data or site modifications.
