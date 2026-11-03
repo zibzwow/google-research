@@ -2,7 +2,7 @@
 
 A source-grounded research archive for reconstructing publicly described and observable Google Search mechanisms. **Not Google's proprietary source code or an exact reconstruction of active 2026 ranking weights.**
 
-**Current entrypoints (2026-11-03):** [Wiki](wiki/README.md) · [Atlas v3.9](RESEARCH_ATLAS_v3.9.md) · [Roadmap v25](ROADMAP_SEO_v25.md) · [R032 observational audit](RESEARCH_NOTE_032_VENDOR_OBSERVATIONAL_AUDIT.md). Older sections referring to a current Atlas are retained as historical release notes.
+**Current entrypoints (2026-11-03):** [Wiki](wiki/README.md) · [Atlas v4.0](RESEARCH_ATLAS_v4.0.md) · [Roadmap v26](ROADMAP_SEO_v26.md) · [R033 theory gap audit](RESEARCH_NOTE_033_THEORY_GAP_AUDIT.md). Older sections referring to a current Atlas are retained as historical release notes.
 
 ## Documentation
 
@@ -410,3 +410,11 @@ No private user-owned Search Console, Ahrefs, Topvisor, conversion data or logs 
 - [10 unit tests](tests/test_ahrefs_serp_observation_032.py) **passed locally**, source and test included in repo.
 - [Wiki findings](wiki/REAL_SERP_OBSERVATIONS_032.md) · [Atlas v3.9](RESEARCH_ATLAS_v3.9.md) · [Roadmap v25](ROADMAP_SEO_v25.md).
 - Strict phase B remains open: 4/4 snapshots lack controlled device/language/search mode and owned-site GSC ground truth. This phase validates ingestion and abstention only, **not Google ranking causes**.
+
+
+## R033 — Google theory gaps, no new private data requested (2026-11-03)
+
+- [R033 source-graded theoretical audit](RESEARCH_NOTE_033_THEORY_GAP_AUDIT.md): 10 under-investigated questions, specifically site/section quality inheritance, link neutralization vs penalties, branded entity intent, multilingual markets, originality, review systems and future AI SERP.
+- [Gap backlog CSV](THEORY_GAP_REGISTER_033.csv) and [Russian Wiki overview](wiki/THEORY_GAPS_033.md).
+- [Atlas v4.0](RESEARCH_ATLAS_v4.0.md) · [Roadmap v26](ROADMAP_SEO_v26.md). Future theory R034 starts with **site identity/quality inheritance**, not additional GSC requests.
+- **R032 Phase B and real-world experiments deferred by user preference.** No private data collected or site changes in R033.

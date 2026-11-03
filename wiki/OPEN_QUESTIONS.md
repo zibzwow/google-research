@@ -66,3 +66,15 @@ See [R029](../RESEARCH_NOTE_029_QUERY_CONDITIONED_SIGNAL_INTERACTIONS.md), [mode
 - What is the observed false-positive and abstention rate on independently labeled real incidents? **Not yet measured**.
 
 [R032 Phase A report](../RESEARCH_NOTE_032_VENDOR_OBSERVATIONAL_AUDIT.md).
+
+
+## R033 — Pure theory backlog while private data is paused
+
+1. What site/entity grouping controls page quality inheritance; when do sections get independently evaluated (not necessarily demoted)?
+2. How do link-credit nullification, manual action, algorithmic quality reassessment and relevance loss differ, including recovery implications?
+3. Why do mixed navigational brand queries select first-party, apps, affiliates, social, knowledge and language variants?
+4. How do detected content language, hreflang/ccTLD, translated snippets and serving alternate names interact without implying a language penalty?
+5. Which distinct systems evaluate originality, scaled content, thin affiliation and review specificity?
+6. How do classic organic, PAA and AI Mode fan-out differ in candidate sourcing and metrics?
+
+[R033 theory audit](../RESEARCH_NOTE_033_THEORY_GAP_AUDIT.md) · [Roadmap v26](../ROADMAP_SEO_v26.md).
