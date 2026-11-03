@@ -1,0 +1,6 @@
+Research 008: local unittest validation
+Command: python -m unittest discover -s tests -v
+Ran 78 tests in 0.045s
+OK
+New Research 008 tests: 17; previously existing: 61.
+Tests validate only this synthetic prototype. Run the CI workflow for remote confirmation.

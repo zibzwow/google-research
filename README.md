@@ -52,7 +52,7 @@ The 2007 Google-associated paper demonstrates SimHash for near-duplicate **crawl
 
 ## Research 007 — Temporal integration
 
-- `RESEARCH_ATLAS_v1.6.md` — **current** system atlas.
+- `RESEARCH_ATLAS_v1.6.md` — archived system atlas.
 - `RESEARCH_NOTE_007_INDEXING_PIPELINE_LIFECYCLE.md` — temporal document lifecycle, integration, evidence and limitations.
 - `EVIDENCE_REGISTER_007.csv` — source register.
 - `implementations/indexing_pipeline_007.py` — synthetic stateful indexing/link-graph pipeline.
@@ -60,3 +60,17 @@ The 2007 Google-associated paper demonstrates SimHash for near-duplicate **crawl
 - Run all 61 tests: `python -m unittest discover -s tests -v`
 
 The code never calls Google, crawls URLs or renders JavaScript; external observations must be supplied explicitly.
+
+## Research 008 — Crawling, Rendering & Index Freshness
+
+- RESEARCH_ATLAS_v1.7.md — CURRENT atlas.
+- RESEARCH_NOTE_008_CRAWLING_RENDERING_FRESHNESS.md — primary sources, architecture and limitations.
+- EVIDENCE_REGISTER_008.csv — 14 evidence/hypothesis records.
+- implementations/crawl_render_008.py — deterministic offline crawl + render queue feeding R007.
+- tests/test_crawl_render_008.py — 17 new tests; 78 across the project.
+- TEST_RESULTS_008.txt — local test summary.
+
+Run from repository root: python -m unittest discover -s tests -v
+Run example: python -m implementations.crawl_render_008
+
+IMPORTANT: fixtures only; no actual HTTP or JavaScript, no claim to reproduce Google's unpublished scheduling formula.

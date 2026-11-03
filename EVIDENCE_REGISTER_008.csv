@@ -1,0 +1,15 @@
+id,mechanism,claim,evidence_grade,accessed,source,limitation
+CRAWL-008-01,Pipeline,Discovery crawl index serve phases,A,2026-11-03,https://developers.google.com/search/docs/fundamentals/how-search-works,Conceptual not service topology
+CRAWL-008-02,Crawl budget,Host capacity and demand constrain requests,A,2026-11-03,https://developers.google.com/crawling/docs/crawl-budget,No numeric coefficients
+CRAWL-008-03,Crawl demand,Popularity staleness and site properties matter,A,2026-11-03,https://developers.google.com/crawling/docs/crawl-budget,Toy priority model
+CRAWL-008-04,Rendering,Crawl render queues distinct; 200 normally render queued,A,2026-11-03,https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics,No delays disclosed
+CRAWL-008-05,Rendering,Rendered HTML can expose more links,A,2026-11-03,https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics,No JS execution in prototype
+CRAWL-008-06,304,Reuse prior content,A,2026-11-03,https://developers.google.com/crawling/docs/troubleshooting/http-status-codes,Signals may be recalculated
+CRAWL-008-07,503,Server overload may slow crawling,A,2026-11-03,https://developers.google.com/search/docs/crawling-indexing/troubleshoot-crawling-errors,2x backoff invented
+CRAWL-008-08,Robots,Disallow blocks fetch but not URL-only appearance,A,2026-11-03,https://developers.google.com/search/docs/crawling-indexing/robots/intro,No robots cache model
+CRAWL-008-09,Noindex,Directive needs fetch to be discovered,A,2026-11-03,https://developers.google.com/search/docs/crawling-indexing/block-indexing,Unknown removal timing
+CRAWL-008-10,Recrawl,Request does not guarantee prompt indexing,A,2026-11-03,https://developers.google.com/search/docs/crawling-indexing/ask-google-to-recrawl,No real GSC validation
+CRAWL-008-11,Clocks,Fetch render index times independent,D-local,2026-11-03,local:implementations/crawl_render_008.py,Unit tests only
+CRAWL-008-12,Priority,Per-host and demand toy model,E,2026-11-03,local:implementations/crawl_render_008.py,Not Google formula
+CRAWL-008-13,Integration,Processed docs to R007,D-local,2026-11-03,local:tests/test_crawl_render_008.py,Not external validation
+CRAWL-008-14,Generation,Stale render results discarded,E,2026-11-03,local:implementations/crawl_render_008.py,Google unknown
