@@ -226,3 +226,15 @@ This update is analytical only. No current live Google scoring coefficients or N
 - `RESEARCH_ATLAS_v2.6.md` — updated evidence atlas.
 
 R017 added no executable ranking code, did not access private site/search data, and did not collect first-hand Google-localized top10 for branded queries. Previous 187-test figure is historical and was not rerun.
+
+## Research 018 — First real cross-GEO Ahrefs Desktop SERP baseline (2026-11-03)
+
+Four user-supplied October 2026 Ahrefs desktop SERP Overview exports of the head query 1win in KR, ID, PH and BD. Ten organic URL results per GEO; four PH People Also Ask question records are NOT organic ranks. This is not a live or mobile Google SERP fetch.
+
+- RESEARCH_NOTE_018_DESKTOP_BRAND_SERP.md — analytical findings and limitations.
+- SERP_RESULTS_018.csv — forty URL observations with original Ahrefs SERP rank, ordinal organic slot, page metrics and tentative source type.
+- SERP_GEO_SUMMARY_018.csv — cross-country keyword metrics and group counts.
+- SERP_HOST_OVERLAP_018.csv; SERP_URL_OVERLAP_018.csv — source repeats.
+- ROADMAP_SEO_v12.md — controlled follow-up study.
+
+Original licensed raw Ahrefs exports are not committed. Search-device ratios in exported metadata represent keyword search shares, **not device rank**. Owner and source authenticity remain unverified. No current Google ranking factor weights or code changes are claimed; legacy 187 test count historical.

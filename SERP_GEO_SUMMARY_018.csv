@@ -1,0 +1,5 @@
+geo,keyword,volume_estimate,keyword_difficulty,mobile_search_share_pct,desktop_search_share_pct,snapshot,total_export_rows,organic_results,other_features,top1_url,top1_dr,top1_ur,top1_url_rd,ahrefs_first_seen_keyword,count_brand_thematic,count_social,count_encyclopedia,count_app_download,count_independent_brand_content,count_unrelated_entity,count_other,unique_hosts,top3_groups,max_dr,num_dr100,num_brand_in_top3,num_social_in_top3,num_brand_rank_below_social
+KR,1win,34000,68,89,11,2026-10-28 10:44:36,10,10,0,https://www.instagram.com/1win/,100,4,1296,2018-11-10,7,2,1,0,0,0,0,6,social / encyclopedia / social,100,2,0,2,7
+ID,1win,87000,60,96,4,2026-10-31 00:09:44,10,10,0,https://1win.fyi/indonesia/,51,5,1528,2018-12-13,5,1,0,3,1,0,0,10,brand_thematic / brand_thematic / social,100,2,2,1,0
+PH,1win,16000,52,82,18,2026-10-29 12:42:52,14,10,4,https://1win-bet.ph/ph/,13,4,86,2020-01-29,1,2,1,3,2,1,0,9,brand_thematic / app_download / social,100,4,1,1,0
+BD,1win,30000,63,93,7,2026-10-26 08:15:46,10,10,0,https://1win.ng/,53,7,2398,2020-02-25,4,2,1,2,1,0,0,9,brand_thematic / social / brand_thematic,100,3,2,1,0
