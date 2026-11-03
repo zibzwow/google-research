@@ -1,0 +1,51 @@
+# Google Search Reconstruction
+
+A source-grounded research archive for reconstructing publicly described and observable Google Search mechanisms. **Not Google's proprietary source code or an exact reconstruction of active 2026 ranking weights.**
+
+## Documentation
+
+- `RESEARCH_ATLAS_v1.md` — initial atlas, preserved.
+- `RESEARCH_ATLAS_v1.1.md` — expanded systems map with primary 2025 court exhibits.
+- `RESEARCH_ATLAS_v1.2.md` — mathematical signal-pipeline registry and open questions.
+- `RESEARCH_ATLAS_v1.3.md` — archived atlas; PageRank/link graph extension.
+- `RESEARCH_ATLAS_v1.4.md` — archived atlas; canonical/redirect/link identity extension.
+- `RESEARCH_ATLAS_v1.5.md` — **current** atlas; indexing/fingerprinting extension.
+- `RESEARCH_NOTE_002_CONTENT_WAREHOUSE_NAVBOOST_GLUE.md` — internal-systems dossier.
+- `RESEARCH_NOTE_003_RANKING_SIGNAL_PIPELINE.md` — mathematical claims, limitations and detailed source citations.
+- `RESEARCH_NOTE_004_PAGERANK_LINK_GRAPH.md` — historical and 2025 PageRank, links, weighted/seeded hypothesis and model boundaries.
+- `RESEARCH_NOTE_005_CANONICAL_REDIRECT_LINK_IDENTITY.md` — canonical clusters, redirect semantics, link signal consolidation and synthetic identity transformations.
+- `RESEARCH_NOTE_006_INDEXING_DOCUMENT_FINGERPRINTING.md` — rendering inputs, 2007 SimHash publication, exact and near duplicates, clustering, version history.
+- `EVIDENCE_REGISTER_002.csv`, `EVIDENCE_REGISTER_003.csv`, `EVIDENCE_REGISTER_004.csv`, `EVIDENCE_REGISTER_005.csv` and `EVIDENCE_REGISTER_006.csv` — machine-readable claim/source crosswalks.
+- `EXPERIMENT_TEMPLATE_005.csv`, `EXPERIMENT_TEMPLATE_006.csv` — blank controlled-observation templates (contain no real GSC data).
+
+## Demonstration only (not Google formula)
+
+- `implementations/trace_003.py` — transparent signal transformations, synthetic T*/Q*/Navboost, Final IR and independent reranking.
+- `tests/test_trace_003.py` — five unit tests.
+- `implementations/link_graph_004.py` — runnable Classic PageRank, Weighted Surfer, Seeded PageRank (hypothesis).
+- `tests/test_link_graph_004.py` — eight numerical and validation unit tests.
+- `implementations/canonical_graph_005.py` — duplicate grouping, redirect identity, two competing graph projections and PageRank adapter.
+- `tests/test_canonical_graph_005.py` — 13 tests.
+- `implementations/fingerprinting_006.py` — primary text extraction, exact SHA-256 digest, near-duplicate SimHash, versioning and local complete-link clusters.
+- `tests/test_fingerprinting_006.py` — 21 tests. **Total: 47.**
+
+Run:
+
+```bash
+python3 -m unittest discover -s tests -v
+python3 implementations/trace_003.py
+python3 implementations/link_graph_004.py
+python3 -m implementations.canonical_graph_005
+python3 -m implementations.fingerprinting_006
+```
+
+**Rules:** source date is not current deployment; API attributes are not confirmed ranking signals; numerical toy models are never presented as Google calculations; redactions remain unknown. Keep observations, assertions and hypotheses separately versioned.
+
+## GitHub migration
+
+Keep exact filenames, history, evidence grades and primary-source URLs. Do not publish private search interaction data or proprietary company data.
+
+
+## Research 006 — Content fingerprints (2026-11-03)
+
+The 2007 Google-associated paper demonstrates SimHash for near-duplicate **crawling**, not Google's known 2026 indexing configuration. The local model uses an independent token feature set, heuristic text extraction, SHA-256 and 64-bit SimHash with experimental Hamming/Jaccard thresholds. It does not execute JavaScript and is **not integrated** with the canonical selection code from Research 005. See the research note for sources, test details and limitations.
