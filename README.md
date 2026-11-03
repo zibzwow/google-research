@@ -94,3 +94,18 @@ Research 008 remains the latest implemented/tested module (78 unit tests). No R0
 
 The code does **not** perform HTTP, JavaScript/Chromium execution, live DNS, or reconstruct Google's undisclosed crawl scheduling. 107 local tests passed (78 previous + 29 new). Run `python -m unittest discover -s tests -v`.
 Next: Research 010, query-time retrieval.
+
+
+## Research 010 — Canonical Document Retrieval (2026-11-03)
+
+- `RESEARCH_ATLAS_v1.9.md` — **current** Research Atlas; earlier versions retained as historical.
+- `RESEARCH_NOTE_010_INDEX_RETRIEVAL.md` — source-graded document indexing and retrieval analysis.
+- `EVIDENCE_REGISTER_010.csv` — claim/source/limits crosswalk.
+- `implementations/candidate_retrieval_010.py` — canonical-only positional inverted index, OR/AND/phrase and BM25-like lexical candidates.
+- `tests/test_candidate_retrieval_010.py` — 31 new unit/integration tests (138 total).
+- `EXPERIMENT_TEMPLATE_010.csv` — blank relevance-judgment template.
+- `TEST_RESULTS_010.txt` — local 138-test run.
+
+Run from root: `python -m unittest discover -s tests -v` or demo `python -m implementations.candidate_retrieval_010`.
+
+**Integrity:** retrieval scores use arbitrary documented engineering parameters, not recovered Google ranking weights. PageRank is separate diagnostic metadata, not added to retrieval scoring. No semantic search, BERT, RankBrain, or real Google SERP results. Next: Research 011 (query understanding and semantic expansion).

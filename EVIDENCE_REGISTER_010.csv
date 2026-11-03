@@ -1,0 +1,13 @@
+id,claim,evidence_grade,source_url,limitations
+RET-010-01,"Google indexes processed page information and serves matching pages",A,https://developers.google.com/search/docs/fundamentals/how-search-works,"Not a specific postings architecture"
+RET-010-02,"Historical Google prototype used inverted wordID-to-docID index with occurrences",B-historical,https://research.google.com/pubs/archive/334.pdf,"1998 not current 2026 architecture"
+RET-010-03,"Historical Google prototype propagated incoming anchor text to target documents",B-historical,https://research.google.com/pubs/archive/334.pdf,"No current anchor weighting disclosed"
+RET-010-04,"Google matches query words to page text and uses related meaning",A,https://www.google.com/search/howsearchworks/how-search-works/ranking-results/,"No weights or implementation details"
+RET-010-05,"Anchor text of inbound links may explain search result matching",A,https://support.google.com/websearch/answer/134479,"No present-day numeric weight"
+RET-010-06,"Google names BERT RankBrain neural matching as ranking systems",A,https://developers.google.com/search/docs/appearance/ranking-systems-guide,"Does not describe their current candidate-stage implementation"
+RET-010-07,"BM25 is a published probabilistic retrieval baseline",B-academic,https://doi.org/10.1561/1500000019,"Not evidence Google's current candidate generator uses BM25"
+RET-010-08,"Our retrieval index includes only R007 graph-node canonical 200 documents",D-local,https://github.com/zibzwow/google-research/blob/main/implementations/indexing_pipeline_007.py,"Research code architecture not Google's"
+RET-010-09,"Local scoring is field-wise BM25-like title body and anchor weighted sum",E-engineering-choice,https://github.com/zibzwow/google-research/blob/main/implementations/candidate_retrieval_010.py,"Toy k1 b field weights; will be committed in this research"
+RET-010-10,"Our R010 PageRank proxy does not influence lexical retrieval score",D-local,https://github.com/zibzwow/google-research/blob/main/implementations/candidate_retrieval_010.py,"Not a claim about Google ranking"
+RET-010-11,"Our local R008 rendering delay can delay retrieval candidate availability",D-local,https://github.com/zibzwow/google-research/blob/main/implementations/crawl_render_008.py,"Synthetic tick not actual Google crawl timing"
+RET-010-12,"138 local automated tests pass including 31 R010 tests",D-local,https://github.com/zibzwow/google-research/blob/main/tests/test_candidate_retrieval_010.py,"Internal consistency only; no Google calibration"
