@@ -1,0 +1,55 @@
+Google Search Reconstruction Research 006 | 2026-11-03
+Executed: python -m unittest discover -s tests -v
+
+test_bad_input_validation (test_canonical_graph_005.CanonicalGraph005Tests.test_bad_input_validation) ... ok
+test_cross_language_identical_body_not_auto_clustering (test_canonical_graph_005.CanonicalGraph005Tests.test_cross_language_identical_body_not_auto_clustering) ... ok
+test_empty_content_no_false_duplicate (test_canonical_graph_005.CanonicalGraph005Tests.test_empty_content_no_false_duplicate) ... ok
+test_incoming_links_to_old_and_duplicate_map_to_canonical (test_canonical_graph_005.CanonicalGraph005Tests.test_incoming_links_to_old_and_duplicate_map_to_canonical) ... ok
+test_incoming_only_and_both_endpoints_differ_on_duplicate_outlinks (test_canonical_graph_005.CanonicalGraph005Tests.test_incoming_only_and_both_endpoints_differ_on_duplicate_outlinks) ... ok
+test_near_duplicate_clusters_and_canonical_hint (test_canonical_graph_005.CanonicalGraph005Tests.test_near_duplicate_clusters_and_canonical_hint) ... ok
+test_no_fixed_penalty_for_301_hops_in_projection (test_canonical_graph_005.CanonicalGraph005Tests.test_no_fixed_penalty_for_301_hops_in_projection) ... ok
+test_permanent_redirect_alias (test_canonical_graph_005.CanonicalGraph005Tests.test_permanent_redirect_alias) ... ok
+test_redirect_chain (test_canonical_graph_005.CanonicalGraph005Tests.test_redirect_chain) ... ok
+test_redirect_cycle_not_merged (test_canonical_graph_005.CanonicalGraph005Tests.test_redirect_cycle_not_merged) ... ok
+test_same_language_same_body_can_cluster_across_hosts (test_canonical_graph_005.CanonicalGraph005Tests.test_same_language_same_body_can_cluster_across_hosts) ... ok
+test_temporary_redirect_not_automatically_aliased (test_canonical_graph_005.CanonicalGraph005Tests.test_temporary_redirect_not_automatically_aliased) ... ok
+test_unrelated_canonical_does_not_merge (test_canonical_graph_005.CanonicalGraph005Tests.test_unrelated_canonical_does_not_merge) ... ok
+test_body_fallback (test_fingerprinting_006.Fingerprinting006Tests.test_body_fallback) ... ok
+test_boilerplate_removed (test_fingerprinting_006.Fingerprinting006Tests.test_boilerplate_removed) ... ok
+test_complete_link_no_chaining (test_fingerprinting_006.Fingerprinting006Tests.test_complete_link_no_chaining) ... ok
+test_cross_language_exact_content_match (test_fingerprinting_006.Fingerprinting006Tests.test_cross_language_exact_content_match) ... ok
+test_cross_language_near_match_gate (test_fingerprinting_006.Fingerprinting006Tests.test_cross_language_near_match_gate) ... ok
+test_distinct_content_not_match (test_fingerprinting_006.Fingerprinting006Tests.test_distinct_content_not_match) ... ok
+test_duplicates_and_singletons (test_fingerprinting_006.Fingerprinting006Tests.test_duplicates_and_singletons) ... ok
+test_empty_not_duplicate (test_fingerprinting_006.Fingerprinting006Tests.test_empty_not_duplicate) ... ok
+test_exact_primary_content (test_fingerprinting_006.Fingerprinting006Tests.test_exact_primary_content) ... ok
+test_hamming (test_fingerprinting_006.Fingerprinting006Tests.test_hamming) ... ok
+test_hash_deterministic (test_fingerprinting_006.Fingerprinting006Tests.test_hash_deterministic) ... ok
+test_ignored_script_and_style (test_fingerprinting_006.Fingerprinting006Tests.test_ignored_script_and_style) ... ok
+test_invalid_inputs (test_fingerprinting_006.Fingerprinting006Tests.test_invalid_inputs) ... ok
+test_main_preferred_to_body (test_fingerprinting_006.Fingerprinting006Tests.test_main_preferred_to_body) ... ok
+test_near_candidate_with_toy_threshold (test_fingerprinting_006.Fingerprinting006Tests.test_near_candidate_with_toy_threshold) ... ok
+test_non200_unavailable (test_fingerprinting_006.Fingerprinting006Tests.test_non200_unavailable) ... ok
+test_rendered_html_takes_precedence (test_fingerprinting_006.Fingerprinting006Tests.test_rendered_html_takes_precedence) ... ok
+test_shingles_metrics (test_fingerprinting_006.Fingerprinting006Tests.test_shingles_metrics) ... ok
+test_unicode_normalization (test_fingerprinting_006.Fingerprinting006Tests.test_unicode_normalization) ... ok
+test_version_changed_when_main_changed (test_fingerprinting_006.Fingerprinting006Tests.test_version_changed_when_main_changed) ... ok
+test_version_unchanged_when_header_changed (test_fingerprinting_006.Fingerprinting006Tests.test_version_unchanged_when_header_changed) ... ok
+test_convergence_and_permutation_invariance (test_link_graph_004.LinkGraph004Tests.test_convergence_and_permutation_invariance) ... ok
+test_dangling_conserves_mass (test_link_graph_004.LinkGraph004Tests.test_dangling_conserves_mass) ... ok
+test_duplicate_unweighted_edges_do_not_multiply (test_link_graph_004.LinkGraph004Tests.test_duplicate_unweighted_edges_do_not_multiply) ... ok
+test_invalid_edges_and_weights (test_link_graph_004.LinkGraph004Tests.test_invalid_edges_and_weights) ... ok
+test_nofollow_is_metadata_not_guessed_weight (test_link_graph_004.LinkGraph004Tests.test_nofollow_is_metadata_not_guessed_weight) ... ok
+test_seeded_teleport_on_all_dangling (test_link_graph_004.LinkGraph004Tests.test_seeded_teleport_on_all_dangling) ... ok
+test_symmetric_cycle_uniform (test_link_graph_004.LinkGraph004Tests.test_symmetric_cycle_uniform) ... ok
+test_weighted_transitions_alter_rank (test_link_graph_004.LinkGraph004Tests.test_weighted_transitions_alter_rank) ... ok
+test_deterministic (test_trace_003.TestSyntheticTrace.test_deterministic) ... ok
+test_invalid_missing_or_negative (test_trace_003.TestSyntheticTrace.test_invalid_missing_or_negative) ... ok
+test_monotonic_body_when_others_fixed (test_trace_003.TestSyntheticTrace.test_monotonic_body_when_others_fixed) ... ok
+test_postrank_is_separate (test_trace_003.TestSyntheticTrace.test_postrank_is_separate) ... ok
+test_score_bounds (test_trace_003.TestSyntheticTrace.test_score_bounds) ... ok
+
+----------------------------------------------------------------------
+Ran 47 tests in 0.016s
+
+OK
