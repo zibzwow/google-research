@@ -276,3 +276,15 @@ Private GSC owner-only performance metrics and raw licensed Ahrefs CSVs were NOT
 - `ROADMAP_SEO_v15.md`, `RESEARCH_ATLAS_v2.9.md`: updated source-first research atlas.
 
 No actual 2026 score coefficients recovered, no user private Search Console screenshots/publication, no code modifications and no rerunning of the earlier synthetic 187 tests.
+
+
+## Research 022 — Calibrated Signal Curves, Thresholds & Actual Google Patent Equations (2026-11-03)
+
+- `RESEARCH_NOTE_022_SIGNAL_TRANSFORMS_THRESHOLDS.md` — firsthand 2025 DOJ sigmoid/threshold/regression notes plus Google-owned historical score formulas; strict deployment boundaries.
+- `TRANSFORM_EVIDENCE_REGISTER_022.csv` — **46** source-graded engineering/patent/research/mathematical/negative claims.
+- `PATENT_PROVENANCE_022.csv` — **9** patent ownership and product-scope records, including three explicit non-Google false positives.
+- `TRANSFORM_MATHEMATICS_022.md` — verified example formulas for site-seeking ratio, freshness multiplier, local sigmoid demotion, robust engagement and sensitivity.
+- `PATENT_SCOPE_EXCLUSIONS_022.md` — catalog-hostname vs ownership, patent vs deployment, web vs video/YouTube/personal/ads.
+- `ROADMAP_SEO_v16.md`, `RESEARCH_ATLAS_v3.0.md` — next structural source research.
+
+This is documentation-only and public-source-only research. No live 2026 Google weights recovered, no user metrics published, no old code changed, and historical synthetic 187 tests were not rerun.
