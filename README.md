@@ -213,3 +213,16 @@ This update is analytical only. No current live Google scoring coefficients or N
 - `RESEARCH_ATLAS_v2.5.md` — current atlas with Research 016 addendum.
 
 **Research 016 is an analytical public-source synthesis.** It adds no simulated Google ranking code, no scraped independent SERP panel or SEO interventions. The historic 187-unit-test baseline was not rerun. Exact Google signal contributions remain undisclosed.
+
+
+## Research 017 — Brand Authority vs Search Intent & Source Type (2026-11-03)
+
+- `RESEARCH_NOTE_017_BRAND_INTENT_SOURCE_TYPE.md` — primary and original public-vendor evidence on branded-vs-Website intent, independent source types and SERP surfaces.
+- `SOURCE_TYPE_BY_NICHE_017.csv` — full 20-niche Reddit top3 organic share panel from SE Ranking May 2026 public report, March→May.
+- `BRAND_INTENT_EVIDENCE_REGISTER_017.csv` — **26** source-graded primary/vendor/analytical statements.
+- `ILLUSTRATIVE_ASIA_INTENT_QUERIES_017.csv` — **24** hypothesis-only illustrative brand query types KR/ID/PH/VN, **NOT measured Google SERPs**.
+- `SERP_SOURCE_TYPE_STUDY_PROTOCOL_017.md` — independent ownership, editorial-type, intent and SERP-feature coding standards.
+- `ROADMAP_SEO_v11.md` — next step contingent on verifiable independent SERP data.
+- `RESEARCH_ATLAS_v2.6.md` — updated evidence atlas.
+
+R017 added no executable ranking code, did not access private site/search data, and did not collect first-hand Google-localized top10 for branded queries. Previous 187-test figure is historical and was not rerun.
