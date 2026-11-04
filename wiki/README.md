@@ -1,8 +1,10 @@
 # Google Search Reconstruction — Wiki
 
-**4 ноября 2026 · R001–R041 и R043–R045; R042 (AI Search) отложен по решению пользователя.** Цель — не пересказывать только Google Search Central, а объединять судебные свидетельства, утечки, патенты, исследования и реальные SEO-наблюдения в проверяемую систему.
+**4 ноября 2026 · R001–R041 и R043–R046; R042 (AI Search) отложен по решению пользователя.** Цель — не пересказывать только Google Search Central, а объединять судебные свидетельства, утечки, патенты, исследования и реальные SEO-наблюдения в проверяемую систему.
 
 ## С чего начать
+
+**Middle+/Senior: [R046 — Внедряемые SEO-схемы и эксперименты](SENIOR_SEO_PLAYBOOK_046.md)** — 14 сценариев с точными условиями, действиями, метриками и stop-критериями.
 
 0. **[Новый учебник R045: Google SEO от джуна до мидла](SEO_JUNIOR_MIDDLE_HANDBOOK_045.md)** — 16 глав, 7 кейсов, 24 проверочных вопроса и рабочий чек-лист.
 1. [Почему URL не в ТОПе — диагностическое дерево](DIAGNOSE_NO_TOP.md)
@@ -22,8 +24,8 @@
 
 ## Research archive и таблицы
 
-- [Research Atlas v5.1](../RESEARCH_ATLAS_v5.1.md) — текущая сводная версия
-- [Roadmap v37](../ROADMAP_SEO_v37.md) — следующая программа
+- [Research Atlas v5.2](../RESEARCH_ATLAS_v5.2.md) — текущая сводная версия
+- [Roadmap v38](../ROADMAP_SEO_v38.md) — следующая программа
 - [R030 — полная интеграция](../RESEARCH_NOTE_030_UNIFIED_DIAGNOSTIC_FRAMEWORK.md)
 - [Mechanism Registry](../MECHANISM_REGISTRY_030.csv) · [Contradiction Audit](../CONTRADICTION_AUDIT_030.csv)
 - [Decision Tree](../DIAGNOSTIC_DECISION_TREE_030.md) · [Rules CSV](../DECISION_RULES_030.csv)
@@ -135,3 +137,11 @@
 - [Готовый шаблон расследования](../SEO_CASE_TEMPLATE_045.md) · [24 вопроса и ответы](../SEO_TRAINING_QUIZ_045.md) · [16-занятий программа](../LEARNING_PATH_045.csv).
 - [26 доказательство/действие](../EVIDENCE_TO_ACTION_045.csv) · [10-минутная памятка](../SEO_HANDOUT_045.md) · [Методика R045](../RESEARCH_NOTE_045_TRAINING_SYNTHESIS.md).
 - R042 AI Search **отложен**; R032 Phase B **по-прежнему на паузе**.
+
+
+## R046 — Практические Senior SEO-схемы
+
+- [Senior SEO Playbook](SENIOR_SEO_PLAYBOOK_046.md): 14 внедряемых механик, приёмка и rollback; не инструкция по манипулятивным PBN/клоакингу.
+- [14 карточек схем](../SCHEME_REGISTER_046.csv) · [14 карточек экспериментов](../EXPERIMENT_BACKLOG_046.csv) · [12 границ риска](../SCHEME_RISK_REGISTER_046.csv).
+- [R046 методика и источники](../RESEARCH_NOTE_046_IMPLEMENTABLE_SEO_SCHEMES.md) · [Atlas v5.2](../RESEARCH_ATLAS_v5.2.md) · [Roadmap v38](../ROADMAP_SEO_v38.md).
+- Не запускалось на реальных сайтах в рамках этого исследования; R042 AI Search отложен.

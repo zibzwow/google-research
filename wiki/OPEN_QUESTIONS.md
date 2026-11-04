@@ -236,3 +236,8 @@ The **current prioritized gaps** are now the machine-readable [R044 unresolved r
 ## R045 — Educational release, not a newly validated ranking model (2026-11-04)
 
 [Russian junior/middle handbook](../HANDBOOK_045_GOOGLE_SEARCH_SEO_RU.md) consolidates R044 without claiming newly discovered hidden ranking weights or private Google data. [24 answered quiz questions](../SEO_TRAINING_QUIZ_045.md) and [16 training lessons](../LEARNING_PATH_045.csv) are **pedagogical artifacts**, not independently validated learning-effectiveness measures. The 17 active classic Web unknowns in [R044 gaps](../UNRESOLVED_GAPS_044.csv) remain open. R042 AI Search deferred by user, R032 Phase B paused until user changes requirements.
+
+
+## R046 — Applied Senior SEO experiments are designs, not verified ranking changes (2026-11-04)
+
+The [14 scheme implementation playbook](SENIOR_SEO_PLAYBOOK_046.md) and [experiment backlog](../EXPERIMENT_BACKLOG_046.csv) translate prior Google source classes into candidate local controlled tests. No user-owned data or production changes were used. The biggest open empirical questions remain whether **a correctly indexed URL gains measurable visibility because of a specific intervention** after adjusting for query/GEO/device/feature mix and rival/update changes. The actual accepted Google link credit and 2026 Q*/T*/Navboost values remain unknowable from these designs. **R032 Phase B paused**, R042 AI Search deferred.

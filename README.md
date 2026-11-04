@@ -2,7 +2,7 @@
 
 A source-grounded research archive for reconstructing publicly described and observable Google Search mechanisms. **Not Google's proprietary source code or an exact reconstruction of active 2026 ranking weights.**
 
-**Current entrypoints (2026-11-04):** [Russian SEO Handbook R045](HANDBOOK_045_GOOGLE_SEARCH_SEO_RU.md) · [Wiki](wiki/README.md) · [Atlas v5.1](RESEARCH_ATLAS_v5.1.md) · [Roadmap v37](ROADMAP_SEO_v37.md) · [R044 evidence audit](RESEARCH_NOTE_044_GLOBAL_EVIDENCE_AUDIT.md). **R042 AI Search explicitly deferred** by user; not complete and not part of current research plan. Older sections referring to a current Atlas are retained as historical release notes.
+**Current entrypoints (2026-11-04):** [Senior SEO Playbook R046](wiki/SENIOR_SEO_PLAYBOOK_046.md) · [Junior/Middle Handbook R045](HANDBOOK_045_GOOGLE_SEARCH_SEO_RU.md) · [Wiki](wiki/README.md) · [Atlas v5.2](RESEARCH_ATLAS_v5.2.md) · [Roadmap v38](ROADMAP_SEO_v38.md) · [R044 evidence audit](RESEARCH_NOTE_044_GLOBAL_EVIDENCE_AUDIT.md). **R042 AI Search explicitly deferred** by user; not complete and not part of current research plan. Older sections referring to a current Atlas are retained as historical release notes.
 
 ## Documentation
 
@@ -506,3 +506,11 @@ No private user-owned Search Console, Ahrefs, Topvisor, conversion data or logs 
 - [24 answered questions](SEO_TRAINING_QUIZ_045.md), [16-session curriculum](LEARNING_PATH_045.csv), [26 evidence-to-action examples](EVIDENCE_TO_ACTION_045.csv).
 - [R045 teaching note](RESEARCH_NOTE_045_TRAINING_SYNTHESIS.md) · [Wiki entrypoint](wiki/SEO_JUNIOR_MIDDLE_HANDBOOK_045.md) · [Roadmap v37](ROADMAP_SEO_v37.md).
 - This is **training on documented classical Google Web**, **not** Google live rank prediction. **R042 AI Search deferred** and no new private empirical data.
+
+
+## R046 — Implementation-first Senior SEO playbook (2026-11-04)
+
+- [Senior SEO Playbook](wiki/SENIOR_SEO_PLAYBOOK_046.md): fourteen reproducible interventions for indexing identity, query intent, canonical/migration, internal graph, original evidence, localization, SERP appearance, transparent source identity, legitimate editorial citations, safe portfolio management and controlled tests.
+- [14 scheme cards](SCHEME_REGISTER_046.csv) · [14 prospective experiments](EXPERIMENT_BACKLOG_046.csv) · [12 risk gates](SCHEME_RISK_REGISTER_046.csv).
+- [R046 source and scope](RESEARCH_NOTE_046_IMPLEMENTABLE_SEO_SCHEMES.md) · [Atlas v5.2](RESEARCH_ATLAS_v5.2.md) · [Roadmap v38](ROADMAP_SEO_v38.md).
+- Designed for Middle+/Senior without false formulas, manipulative PBN or false official identity. **No live interventions or new private datasets**; R042 remains deferred.
