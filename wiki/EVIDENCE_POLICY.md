@@ -43,3 +43,14 @@ Assign *separately*: (1) quality of the source, (2) product scope, (3) date/curr
 5. **Uncertainty** — strongest alternative explanation and falsifying observation.
 
 A vendor-reported SEO test is not automatically independently replicated evidence. An authentic Google patent is not evidence of 2026 deployment. A Search Central rule can be correct about user-facing behavior without exposing the scoring equation. See [R030 audit](../CONTRADICTION_AUDIT_030.csv).
+
+
+## R044 addendum (2026-11-04): claim-level verdict gate
+
+Every archived claim should specify **five separate axes**: evidence type (A/B/C/P/R/D/M/E), product and locale scope, source/event date versus current deployment status, causal identifiability, and owner/third-party observability.
+
+A **court source B** may strongly support historical existence but does **not** certify 2026 active implementation. A **technical schema C** says a field existed, not that it affects rank. A **patent P** means the method was proposed, not deployed. A **vendor intervention D** may show local traffic change and still fail to identify Google score. A **synthetic test** checks only our code and authored scenarios, not Google's ranking. A **Google product doc A** confirms a stated user-facing behavior but normally not its numeric weight.
+
+When GSC/vendor observations are missing same query, GEO, device, actual vendor measurement time, language and search surface, **abstain from controlled-rank comparison**, and never infer which hidden Google stage rejected a document.
+
+[35 R044 knowledge verdicts](../KNOWLEDGE_VERDICTS_044.csv) · [28 reconciling apparent conflicts](../RECONCILIATION_LEDGER_044.csv) · [R044 full audit](../RESEARCH_NOTE_044_GLOBAL_EVIDENCE_AUDIT.md).

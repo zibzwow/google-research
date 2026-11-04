@@ -218,3 +218,16 @@ User stated that AI Search is not used in current SEO operations. **R042 (AI Ove
 - **Q43-12 P1:** Can heavy media removal experiments isolate LCP/CLS as the causal channel? SearchPilot intervention changed more than field performance.
 
 [R043 detailed](../RESEARCH_NOTE_043_PAGE_EXPERIENCE_CWV_RENDERING.md) · [Roadmap v35](../ROADMAP_SEO_v35.md).
+
+
+## R044 — cross-archive audit and active question authority (2026-11-04)
+
+The **current prioritized gaps** are now the machine-readable [R044 unresolved register](../UNRESOLVED_GAPS_044.csv): 17 unresolved items within classic Google Web and one AI Search question **deferred by explicit user choice**.
+
+**P0 conceptual impossibilities from public SERP alone:** current candidate membership, live T*/Q*/PageRank/Navboost weights, accepted link edge contributions, site/section scoring group assignments, exact source-type quota/arbitration if any, and timestamps of internal ranking effects. Data from external SEO vendors cannot be relabeled as Google score evidence.
+
+**P0 empirical evaluation deferred:** [R032 Phase B](../RESEARCH_NOTE_032_VENDOR_OBSERVATIONAL_AUDIT.md) requires owner-verified GSC indexed/canonical/query/device/time and independent labels when the user chooses to provide them. R031 synthetic fixtures and R032 Phase A vendor structural analysis **do not validate causal diagnostics**.
+
+**Research discipline:** refrain from adding new factor claims without new authenticated source or a genuinely discriminating research design. R045 is a potential **junior/middle handbook consolidation** stage; not a secret Google formula stage.
+
+[R044 full audit](../RESEARCH_NOTE_044_GLOBAL_EVIDENCE_AUDIT.md) · [Roadmap v36](../ROADMAP_SEO_v36.md).

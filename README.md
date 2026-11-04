@@ -2,7 +2,7 @@
 
 A source-grounded research archive for reconstructing publicly described and observable Google Search mechanisms. **Not Google's proprietary source code or an exact reconstruction of active 2026 ranking weights.**
 
-**Current entrypoints (2026-11-04):** [Wiki](wiki/README.md) · [Atlas v4.9](RESEARCH_ATLAS_v4.9.md) · [Roadmap v35](ROADMAP_SEO_v35.md) · [R043 page experience](RESEARCH_NOTE_043_PAGE_EXPERIENCE_CWV_RENDERING.md). **R042 AI Search explicitly deferred** by user; not complete and not part of current research plan. Older sections referring to a current Atlas are retained as historical release notes.
+**Current entrypoints (2026-11-04):** [Wiki](wiki/README.md) · [Atlas v5.0](RESEARCH_ATLAS_v5.0.md) · [Roadmap v36](ROADMAP_SEO_v36.md) · [R044 evidence audit](RESEARCH_NOTE_044_GLOBAL_EVIDENCE_AUDIT.md). **R042 AI Search explicitly deferred** by user; not complete and not part of current research plan. Older sections referring to a current Atlas are retained as historical release notes.
 
 ## Documentation
 
@@ -489,3 +489,11 @@ No private user-owned Search Console, Ahrefs, Topvisor, conversion data or logs 
 - [43 evidence items](EVIDENCE_REGISTER_043.csv) · [7 CWV/reporting units](CWV_MEASUREMENT_MATRIX_043.csv) · [20 illustrative cases](MOBILE_RENDERING_CASES_043.csv) · [13 severity-ranked technical areas](SEO_TECHNICAL_PRIORITY_043.csv) · [20 hypotheses](HYPOTHESIS_MATRIX_043.csv).
 - [Russian wiki](wiki/PAGE_EXPERIENCE_RENDERING_043.md) · [Atlas v4.9](RESEARCH_ATLAS_v4.9.md) · [Roadmap v35](ROADMAP_SEO_v35.md).
 - **R042 AI Overviews/Mode postponed** by explicit user request; no new private data and no SEO site changed.
+
+
+## R044 — global theory audit (2026-11-04)
+
+- [Full R044 evidence audit](RESEARCH_NOTE_044_GLOBAL_EVIDENCE_AUDIT.md) across core source types, 2024/2025 historical court mechanisms, 2026 Google public docs, previous synthetic tests and vendor observation limits.
+- [35 knowledge verdicts](KNOWLEDGE_VERDICTS_044.csv) · [25 mechanism coverage rows](MECHANISM_COVERAGE_044.csv) · [28 reconciliations](RECONCILIATION_LEDGER_044.csv) · [17 live Web unresolved questions + 1 deferred AI](UNRESOLVED_GAPS_044.csv) · [10 R033 prior gap statuses](R033_GAP_RESOLUTION_044.csv).
+- [Russian wiki summary](wiki/GLOBAL_THEORY_AUDIT_044.md) · [Atlas v5.0](RESEARCH_ATLAS_v5.0.md) · [Roadmap v36](ROADMAP_SEO_v36.md).
+- We have **not** recovered active 2026 Google ranking weights; none of our synthetic tests validate Google. No new private site data accessed; R032 Phase B paused.

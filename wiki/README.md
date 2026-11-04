@@ -1,6 +1,6 @@
 # Google Search Reconstruction — Wiki
 
-**4 ноября 2026 · R001–R041 и R043; R042 (AI Search) отложен по решению пользователя.** Цель — не пересказывать только Google Search Central, а объединять судебные свидетельства, утечки, патенты, исследования и реальные SEO-наблюдения в проверяемую систему.
+**4 ноября 2026 · R001–R041 и R043–R044; R042 (AI Search) отложен по решению пользователя.** Цель — не пересказывать только Google Search Central, а объединять судебные свидетельства, утечки, патенты, исследования и реальные SEO-наблюдения в проверяемую систему.
 
 ## С чего начать
 
@@ -21,8 +21,8 @@
 
 ## Research archive и таблицы
 
-- [Research Atlas v4.9](../RESEARCH_ATLAS_v4.9.md) — текущая сводная версия
-- [Roadmap v35](../ROADMAP_SEO_v35.md) — следующая программа
+- [Research Atlas v5.0](../RESEARCH_ATLAS_v5.0.md) — текущая сводная версия
+- [Roadmap v36](../ROADMAP_SEO_v36.md) — следующая программа
 - [R030 — полная интеграция](../RESEARCH_NOTE_030_UNIFIED_DIAGNOSTIC_FRAMEWORK.md)
 - [Mechanism Registry](../MECHANISM_REGISTRY_030.csv) · [Contradiction Audit](../CONTRADICTION_AUDIT_030.csv)
 - [Decision Tree](../DIAGNOSTIC_DECISION_TREE_030.md) · [Rules CSV](../DECISION_RULES_030.csv)
@@ -118,3 +118,11 @@
 - [R043 полное исследование](../RESEARCH_NOTE_043_PAGE_EXPERIENCE_CWV_RENDERING.md) · [43 источниковых утверждения](../EVIDENCE_REGISTER_043.csv) · [CWV и измерения](../CWV_MEASUREMENT_MATRIX_043.csv).
 - [20 технических сценариев](../MOBILE_RENDERING_CASES_043.csv) · [13 приоритетов](../SEO_TECHNICAL_PRIORITY_043.csv) · [20 гипотез](../HYPOTHESIS_MATRIX_043.csv).
 - R042 (AI Overviews/Mode) **перенесён в отложенные, не выполнен**. Следующий R044 — полный аудит теории классического Web Search.
+
+
+## R044 — Глобальная ревизия всей теории
+
+- [Что мы реально знаем о механизмах Google, а что остаётся гипотезой](GLOBAL_THEORY_AUDIT_044.md).
+- [Полное исследование](../RESEARCH_NOTE_044_GLOBAL_EVIDENCE_AUDIT.md) · [35 выводов](../KNOWLEDGE_VERDICTS_044.csv) · [25 механизмов](../MECHANISM_COVERAGE_044.csv).
+- [28 разрешённых кажущихся противоречий](../RECONCILIATION_LEDGER_044.csv) · [17 текущих неразрешённых вопросов](../UNRESOLVED_GAPS_044.csv) · [статус 10 пробелов R033](../R033_GAP_RESOLUTION_044.csv).
+- Следующий при желании R045 — единый методический SEO-гайд для джунов/мидлов. **R042 остаётся отложенным**, R032 Phase B — на паузе.
