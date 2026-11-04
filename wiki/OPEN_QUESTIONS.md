@@ -231,3 +231,8 @@ The **current prioritized gaps** are now the machine-readable [R044 unresolved r
 **Research discipline:** refrain from adding new factor claims without new authenticated source or a genuinely discriminating research design. R045 is a potential **junior/middle handbook consolidation** stage; not a secret Google formula stage.
 
 [R044 full audit](../RESEARCH_NOTE_044_GLOBAL_EVIDENCE_AUDIT.md) · [Roadmap v36](../ROADMAP_SEO_v36.md).
+
+
+## R045 — Educational release, not a newly validated ranking model (2026-11-04)
+
+[Russian junior/middle handbook](../HANDBOOK_045_GOOGLE_SEARCH_SEO_RU.md) consolidates R044 without claiming newly discovered hidden ranking weights or private Google data. [24 answered quiz questions](../SEO_TRAINING_QUIZ_045.md) and [16 training lessons](../LEARNING_PATH_045.csv) are **pedagogical artifacts**, not independently validated learning-effectiveness measures. The 17 active classic Web unknowns in [R044 gaps](../UNRESOLVED_GAPS_044.csv) remain open. R042 AI Search deferred by user, R032 Phase B paused until user changes requirements.

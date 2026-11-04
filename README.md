@@ -2,7 +2,7 @@
 
 A source-grounded research archive for reconstructing publicly described and observable Google Search mechanisms. **Not Google's proprietary source code or an exact reconstruction of active 2026 ranking weights.**
 
-**Current entrypoints (2026-11-04):** [Wiki](wiki/README.md) · [Atlas v5.0](RESEARCH_ATLAS_v5.0.md) · [Roadmap v36](ROADMAP_SEO_v36.md) · [R044 evidence audit](RESEARCH_NOTE_044_GLOBAL_EVIDENCE_AUDIT.md). **R042 AI Search explicitly deferred** by user; not complete and not part of current research plan. Older sections referring to a current Atlas are retained as historical release notes.
+**Current entrypoints (2026-11-04):** [Russian SEO Handbook R045](HANDBOOK_045_GOOGLE_SEARCH_SEO_RU.md) · [Wiki](wiki/README.md) · [Atlas v5.1](RESEARCH_ATLAS_v5.1.md) · [Roadmap v37](ROADMAP_SEO_v37.md) · [R044 evidence audit](RESEARCH_NOTE_044_GLOBAL_EVIDENCE_AUDIT.md). **R042 AI Search explicitly deferred** by user; not complete and not part of current research plan. Older sections referring to a current Atlas are retained as historical release notes.
 
 ## Documentation
 
@@ -497,3 +497,12 @@ No private user-owned Search Console, Ahrefs, Topvisor, conversion data or logs 
 - [35 knowledge verdicts](KNOWLEDGE_VERDICTS_044.csv) · [25 mechanism coverage rows](MECHANISM_COVERAGE_044.csv) · [28 reconciliations](RECONCILIATION_LEDGER_044.csv) · [17 live Web unresolved questions + 1 deferred AI](UNRESOLVED_GAPS_044.csv) · [10 R033 prior gap statuses](R033_GAP_RESOLUTION_044.csv).
 - [Russian wiki summary](wiki/GLOBAL_THEORY_AUDIT_044.md) · [Atlas v5.0](RESEARCH_ATLAS_v5.0.md) · [Roadmap v36](ROADMAP_SEO_v36.md).
 - We have **not** recovered active 2026 Google ranking weights; none of our synthetic tests validate Google. No new private site data accessed; R032 Phase B paused.
+
+
+## R045 — Handbook for Junior and Middle Google Web SEO (2026-11-04)
+
+- [16-chapter Russian practical guide](HANDBOOK_045_GOOGLE_SEARCH_SEO_RU.md) based on R044, with seven invented examples and clear source, rank and metric limitations.
+- [Case study report template](SEO_CASE_TEMPLATE_045.md) · [One-page checklist](SEO_DIAGNOSTIC_CHECKLIST_045.md) · [10-minute study sheet](SEO_HANDOUT_045.md).
+- [24 answered questions](SEO_TRAINING_QUIZ_045.md), [16-session curriculum](LEARNING_PATH_045.csv), [26 evidence-to-action examples](EVIDENCE_TO_ACTION_045.csv).
+- [R045 teaching note](RESEARCH_NOTE_045_TRAINING_SYNTHESIS.md) · [Wiki entrypoint](wiki/SEO_JUNIOR_MIDDLE_HANDBOOK_045.md) · [Roadmap v37](ROADMAP_SEO_v37.md).
+- This is **training on documented classical Google Web**, **not** Google live rank prediction. **R042 AI Search deferred** and no new private empirical data.

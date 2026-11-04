@@ -1,9 +1,10 @@
 # Google Search Reconstruction — Wiki
 
-**4 ноября 2026 · R001–R041 и R043–R044; R042 (AI Search) отложен по решению пользователя.** Цель — не пересказывать только Google Search Central, а объединять судебные свидетельства, утечки, патенты, исследования и реальные SEO-наблюдения в проверяемую систему.
+**4 ноября 2026 · R001–R041 и R043–R045; R042 (AI Search) отложен по решению пользователя.** Цель — не пересказывать только Google Search Central, а объединять судебные свидетельства, утечки, патенты, исследования и реальные SEO-наблюдения в проверяемую систему.
 
 ## С чего начать
 
+0. **[Новый учебник R045: Google SEO от джуна до мидла](SEO_JUNIOR_MIDDLE_HANDBOOK_045.md)** — 16 глав, 7 кейсов, 24 проверочных вопроса и рабочий чек-лист.
 1. [Почему URL не в ТОПе — диагностическое дерево](DIAGNOSE_NO_TOP.md)
 2. [Ошибки GSC, Ahrefs и SERP-измерений](METRICS_AND_GSC_LIMITS.md)
 3. [25 механизмов Google и степень наблюдаемости](MECHANISMS_INDEX.md)
@@ -21,8 +22,8 @@
 
 ## Research archive и таблицы
 
-- [Research Atlas v5.0](../RESEARCH_ATLAS_v5.0.md) — текущая сводная версия
-- [Roadmap v36](../ROADMAP_SEO_v36.md) — следующая программа
+- [Research Atlas v5.1](../RESEARCH_ATLAS_v5.1.md) — текущая сводная версия
+- [Roadmap v37](../ROADMAP_SEO_v37.md) — следующая программа
 - [R030 — полная интеграция](../RESEARCH_NOTE_030_UNIFIED_DIAGNOSTIC_FRAMEWORK.md)
 - [Mechanism Registry](../MECHANISM_REGISTRY_030.csv) · [Contradiction Audit](../CONTRADICTION_AUDIT_030.csv)
 - [Decision Tree](../DIAGNOSTIC_DECISION_TREE_030.md) · [Rules CSV](../DECISION_RULES_030.csv)
@@ -126,3 +127,11 @@
 - [Полное исследование](../RESEARCH_NOTE_044_GLOBAL_EVIDENCE_AUDIT.md) · [35 выводов](../KNOWLEDGE_VERDICTS_044.csv) · [25 механизмов](../MECHANISM_COVERAGE_044.csv).
 - [28 разрешённых кажущихся противоречий](../RECONCILIATION_LEDGER_044.csv) · [17 текущих неразрешённых вопросов](../UNRESOLVED_GAPS_044.csv) · [статус 10 пробелов R033](../R033_GAP_RESOLUTION_044.csv).
 - Следующий при желании R045 — единый методический SEO-гайд для джунов/мидлов. **R042 остаётся отложенным**, R032 Phase B — на паузе.
+
+
+## R045 — Практическое обучение специалистов
+
+- [Руководство для джуна и мидла](SEO_JUNIOR_MIDDLE_HANDBOOK_045.md) · [Полный учебник](../HANDBOOK_045_GOOGLE_SEARCH_SEO_RU.md) · [чек-лист](../SEO_DIAGNOSTIC_CHECKLIST_045.md).
+- [Готовый шаблон расследования](../SEO_CASE_TEMPLATE_045.md) · [24 вопроса и ответы](../SEO_TRAINING_QUIZ_045.md) · [16-занятий программа](../LEARNING_PATH_045.csv).
+- [26 доказательство/действие](../EVIDENCE_TO_ACTION_045.csv) · [10-минутная памятка](../SEO_HANDOUT_045.md) · [Методика R045](../RESEARCH_NOTE_045_TRAINING_SYNTHESIS.md).
+- R042 AI Search **отложен**; R032 Phase B **по-прежнему на паузе**.
