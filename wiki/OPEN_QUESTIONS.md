@@ -196,3 +196,25 @@ See [R029](../RESEARCH_NOTE_029_QUERY_CONDITIONED_SIGNAL_INTERACTIONS.md), [mode
 - **Q41-10:** Can any 2026 current rank traces identify a Reviews System quality weight or recovery schedule? No private/Google instrumentation available now.
 
 [R041](../RESEARCH_NOTE_041_REVIEWS_SYSTEM_SCOPE_AND_RICH_RESULTS.md) · [Roadmap v34](../ROADMAP_SEO_v34.md).
+
+
+## Scope correction (2026-11-04): R042 AI Search deferred
+
+User stated that AI Search is not used in current SEO operations. **R042 (AI Overviews/AI Mode) is NOT completed and NOT in active work.** R043 completed next. R044 should audit all actual completed phases with R042 skipped. Do not generate AI traffic advice unless user changes scope.
+
+## R043 — Page Experience / Mobile / JS / CWV unknowns
+
+- **Q43-01 P0:** How much influence do current real-user LCP/INP/CLS features have on Web rank conditional on content relevance, accepted links and other factors? No disclosed coefficients.
+- **Q43-02 P0:** Which performance units does Google use: URL, origin, section or device/country? GSC CWV grouping and CrUX do not prove internal ranking aggregation.
+- **Q43-03 P0:** Can a page lose organic visibility because mobile primary content is absent while Lighthouse looks fast? Mobile-first docs support, real case attribution requires owner indexed DOM.
+- **Q43-04 P0:** What fetch/render failure patterns occur after WRS statelessness, blocked JS, aggressive cache and onclick-only navigation? Need dated GSC/mobile-render checks when user provides data.
+- **Q43-05 P0:** Does 2026 standard Googlebot 2MB URL fetch cutoff truncate essential metadata/content on any page? Only actual response-byte traces answer, not theoretical.
+- **Q43-06 P0:** How to separate content access from Page Experience rank signal: an explicit diagnosis class in R030 would help; this theory provides the distinction, no production diagnosis applied.
+- **Q43-07 P1:** Does the mandatory age gate preserve lawful visitor checks and still allow search content accessibility? Official doc describes examples, actual legal jurisdiction unknown.
+- **Q43-08 P1:** What rank effects vs conversion effects would survive an isolated field CWV intervention, without removing content/feature usefulness at same time?
+- **Q43-09 P1:** How to distinguish field CrUX 28-day reporting lag from Google core technical ranking update clock and GSC group metrics?
+- **Q43-10 P1:** Are there Google historical implementations of a sitewide performance score? Current Page Experience FAQ says no single signal; do not invent one.
+- **Q43-11 P1:** How to prioritize genuinely broken mobile indexing ahead of cosmetic 100/100 Lighthouse chasing in real projects? P0/P1/P2 engineering methodology, not Google internal cascade.
+- **Q43-12 P1:** Can heavy media removal experiments isolate LCP/CLS as the causal channel? SearchPilot intervention changed more than field performance.
+
+[R043 detailed](../RESEARCH_NOTE_043_PAGE_EXPERIENCE_CWV_RENDERING.md) · [Roadmap v35](../ROADMAP_SEO_v35.md).

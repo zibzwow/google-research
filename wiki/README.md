@@ -1,6 +1,6 @@
 # Google Search Reconstruction — Wiki
 
-**3 ноября 2026 · R001–R041, продолжаем теорию.** Цель — не пересказывать только Google Search Central, а объединять судебные свидетельства, утечки, патенты, исследования и реальные SEO-наблюдения в проверяемую систему.
+**4 ноября 2026 · R001–R041 и R043; R042 (AI Search) отложен по решению пользователя.** Цель — не пересказывать только Google Search Central, а объединять судебные свидетельства, утечки, патенты, исследования и реальные SEO-наблюдения в проверяемую систему.
 
 ## С чего начать
 
@@ -21,8 +21,8 @@
 
 ## Research archive и таблицы
 
-- [Research Atlas v4.8](../RESEARCH_ATLAS_v4.8.md) — текущая сводная версия
-- [Roadmap v34](../ROADMAP_SEO_v34.md) — следующая программа
+- [Research Atlas v4.9](../RESEARCH_ATLAS_v4.9.md) — текущая сводная версия
+- [Roadmap v35](../ROADMAP_SEO_v35.md) — следующая программа
 - [R030 — полная интеграция](../RESEARCH_NOTE_030_UNIFIED_DIAGNOSTIC_FRAMEWORK.md)
 - [Mechanism Registry](../MECHANISM_REGISTRY_030.csv) · [Contradiction Audit](../CONTRADICTION_AUDIT_030.csv)
 - [Decision Tree](../DIAGNOSTIC_DECISION_TREE_030.md) · [Rules CSV](../DECISION_RULES_030.csv)
@@ -110,3 +110,11 @@
 - [Полное исследование](../RESEARCH_NOTE_041_REVIEWS_SYSTEM_SCOPE_AND_RICH_RESULTS.md) · [34 доказательства](../EVIDENCE_REGISTER_041.csv) · [14 GEO-языков](../ASIA_REVIEWS_LANGUAGE_SCOPE_041.csv).
 - [12 классов контента](../REVIEW_SYSTEM_BOUNDARY_041.csv) · [18 ситуаций](../REVIEW_CASE_MATRIX_041.csv) · [16 гипотез](../HYPOTHESIS_MATRIX_041.csv).
 - Следующий R042: AI Overviews/AI Mode. Новые приватные данные не требуются.
+
+
+## R043 — Page Experience, Core Web Vitals, мобильный Googlebot и JS
+
+- [Что действительно влияет на доступность контента и удобство](PAGE_EXPERIENCE_RENDERING_043.md).
+- [R043 полное исследование](../RESEARCH_NOTE_043_PAGE_EXPERIENCE_CWV_RENDERING.md) · [43 источниковых утверждения](../EVIDENCE_REGISTER_043.csv) · [CWV и измерения](../CWV_MEASUREMENT_MATRIX_043.csv).
+- [20 технических сценариев](../MOBILE_RENDERING_CASES_043.csv) · [13 приоритетов](../SEO_TECHNICAL_PRIORITY_043.csv) · [20 гипотез](../HYPOTHESIS_MATRIX_043.csv).
+- R042 (AI Overviews/Mode) **перенесён в отложенные, не выполнен**. Следующий R044 — полный аудит теории классического Web Search.

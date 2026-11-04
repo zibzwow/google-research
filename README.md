@@ -2,7 +2,7 @@
 
 A source-grounded research archive for reconstructing publicly described and observable Google Search mechanisms. **Not Google's proprietary source code or an exact reconstruction of active 2026 ranking weights.**
 
-**Current entrypoints (2026-11-03):** [Wiki](wiki/README.md) · [Atlas v4.8](RESEARCH_ATLAS_v4.8.md) · [Roadmap v34](ROADMAP_SEO_v34.md) · [R041 reviews](RESEARCH_NOTE_041_REVIEWS_SYSTEM_SCOPE_AND_RICH_RESULTS.md). Older sections referring to a current Atlas are retained as historical release notes.
+**Current entrypoints (2026-11-04):** [Wiki](wiki/README.md) · [Atlas v4.9](RESEARCH_ATLAS_v4.9.md) · [Roadmap v35](ROADMAP_SEO_v35.md) · [R043 page experience](RESEARCH_NOTE_043_PAGE_EXPERIENCE_CWV_RENDERING.md). **R042 AI Search explicitly deferred** by user; not complete and not part of current research plan. Older sections referring to a current Atlas are retained as historical release notes.
 
 ## Documentation
 
@@ -481,3 +481,11 @@ No private user-owned Search Console, Ahrefs, Topvisor, conversion data or logs 
 - [R041 source analysis](RESEARCH_NOTE_041_REVIEWS_SYSTEM_SCOPE_AND_RICH_RESULTS.md): editorial standalone vs third-party UGC, 11 supported languages, mostly URL-level review assessment with possible broader site scope.
 - [34 evidence items](EVIDENCE_REGISTER_041.csv) · [14 Asia language rows](ASIA_REVIEWS_LANGUAGE_SCOPE_041.csv) · [12 content classes](REVIEW_SYSTEM_BOUNDARY_041.csv) · [18 cases](REVIEW_CASE_MATRIX_041.csv) · [16 hypotheses](HYPOTHESIS_MATRIX_041.csv).
 - [Wiki R041](wiki/REVIEWS_SYSTEM_041.md) · [Atlas v4.8](RESEARCH_ATLAS_v4.8.md) · [Roadmap v34](ROADMAP_SEO_v34.md). No new private data.
+
+
+## R043 — Classic Google Web: Page Experience, CWV, mobile-first, WRS (2026-11-04)
+
+- [Full R043 theory](RESEARCH_NOTE_043_PAGE_EXPERIENCE_CWV_RENDERING.md): CWV uses field p75 but no guarantee of rank; independent crawl/index access and mobile content parity; WRS cache/cookies/JS, crawlable links; 2026 Googlebot 2MB per-URL fetch cap; mandatory age gate nuance.
+- [43 evidence items](EVIDENCE_REGISTER_043.csv) · [7 CWV/reporting units](CWV_MEASUREMENT_MATRIX_043.csv) · [20 illustrative cases](MOBILE_RENDERING_CASES_043.csv) · [13 severity-ranked technical areas](SEO_TECHNICAL_PRIORITY_043.csv) · [20 hypotheses](HYPOTHESIS_MATRIX_043.csv).
+- [Russian wiki](wiki/PAGE_EXPERIENCE_RENDERING_043.md) · [Atlas v4.9](RESEARCH_ATLAS_v4.9.md) · [Roadmap v35](ROADMAP_SEO_v35.md).
+- **R042 AI Overviews/Mode postponed** by explicit user request; no new private data and no SEO site changed.

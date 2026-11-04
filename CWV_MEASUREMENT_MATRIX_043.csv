@@ -1,0 +1,8 @@
+"metric","name","what_it_measures","good","needs_improvement","poor","statistical_unit","instrument","critical_boundary"
+"LCP","Largest Contentful Paint","Loading of largest visible content","<=2.5s","2.5s-4.0s",">4.0s","75th percentile","CrUX field by URL/origin and mobile/desktop","Lighthouse one trace not field trend"
+"INP","Interaction to Next Paint","Response latency of user interactions","<=200ms","200-500ms",">500ms","75th percentile","CrUX field; live interactions","Replaced FID 2024-03-12; no interaction may mean insufficient data"
+"CLS","Cumulative Layout Shift","Unexpected movement of visible elements","<=0.1","0.1-0.25",">0.25","75th percentile","CrUX field; ad/embed/font/image shifts","Not how many pixels scroll"
+"FID","First Input Delay","Old first input delay","deprecated","deprecated","deprecated","not used as CWV since 2024-03-12","Historical only","Do not optimize as current third CWV"
+"Lighthouse","Performance score 0-100","Synthetic configured lab audit","no ranking threshold","n/a","n/a","single lab run","Lighthouse via PSI","100/100 is not Google search ranking score"
+"PSI CrUX","CrUX metrics in PageSpeed Insights","Real user 28-day data page or origin","CWV thresholds","CWV","CWV","rolling 28 days","PageSpeed field section","Not current minute and not country-specific by default"
+"GSC group","Core Web Vitals report status","Groups of similar indexed URLs by device","good if all available good","other states","poor if worst metric poor","p75 group real-user","Search Console CWV","Not canonical URL metric, missing data not 0"
