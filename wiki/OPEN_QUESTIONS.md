@@ -241,3 +241,14 @@ The **current prioritized gaps** are now the machine-readable [R044 unresolved r
 ## R046 — Applied Senior SEO experiments are designs, not verified ranking changes (2026-11-04)
 
 The [14 scheme implementation playbook](SENIOR_SEO_PLAYBOOK_046.md) and [experiment backlog](../EXPERIMENT_BACKLOG_046.csv) translate prior Google source classes into candidate local controlled tests. No user-owned data or production changes were used. The biggest open empirical questions remain whether **a correctly indexed URL gains measurable visibility because of a specific intervention** after adjusting for query/GEO/device/feature mix and rival/update changes. The actual accepted Google link credit and 2026 Q*/T*/Navboost values remain unknowable from these designs. **R032 Phase B paused**, R042 AI Search deferred.
+
+
+## R048 — Mapping interventions to mechanism classes, not known weights (2026-11-04)
+
+[The R048 18-direction map](DIRECTION_SIGNAL_MAP_048.md) enumerates **96 mechanisms-to-direction relationships**, most of which are documented mechanism existence, hypothetical accepted input, serving/measurement change or policy risk rather than proven rank changes.
+
+Still unresolved: exact Google accepted link credit for any network or expired domain; live T*, Q*, Navboost values/weights; historical domain-age contribution; whether an official-looking site is truly owned or merely displayed with a generated name; the genuine causal ranking effect of any specific intervention; the conditionals for section/site grouping.
+
+**No original R047 competitor examples were converted to factual cases**; R048's 15 cross-mechanism cases are labeled synthetic, and no company-owned SEO material was newly accessed. The previously deferred empirical R032 Phase B and AI Search R042 remain paused/deferred.
+
+[96 entries](../DIRECTION_MECHANISM_EDGES_048.csv) · [false-claim corrections](../FALSE_FACTOR_CLAIMS_048.csv) · [Roadmap v40](../ROADMAP_SEO_v40.md).

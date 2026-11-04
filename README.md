@@ -2,7 +2,7 @@
 
 A source-grounded research archive for reconstructing publicly described and observable Google Search mechanisms. **Not Google's proprietary source code or an exact reconstruction of active 2026 ranking weights.**
 
-**Current entrypoints (2026-11-04):** [Senior SEO Playbook R046](wiki/SENIOR_SEO_PLAYBOOK_046.md) · [Junior/Middle Handbook R045](HANDBOOK_045_GOOGLE_SEARCH_SEO_RU.md) · [Wiki](wiki/README.md) · [Atlas v5.2](RESEARCH_ATLAS_v5.2.md) · [Roadmap v39](ROADMAP_SEO_v39.md) · [R044 evidence audit](RESEARCH_NOTE_044_GLOBAL_EVIDENCE_AUDIT.md). **R042 AI Search explicitly deferred** by user; not complete and not part of current research plan. Older sections referring to a current Atlas are retained as historical release notes.
+**Current entrypoints (2026-11-04):** [R048 SEO Direction / Mechanism Map](wiki/DIRECTION_SIGNAL_MAP_048.md) · [Senior SEO Playbook R046](wiki/SENIOR_SEO_PLAYBOOK_046.md) · [Junior/Middle Handbook R045](HANDBOOK_045_GOOGLE_SEARCH_SEO_RU.md) · [Wiki](wiki/README.md) · [Atlas v5.3](RESEARCH_ATLAS_v5.3.md) · [Roadmap v40](ROADMAP_SEO_v40.md) · [R044 evidence audit](RESEARCH_NOTE_044_GLOBAL_EVIDENCE_AUDIT.md). **R042 AI Search explicitly deferred** by user; not complete and not part of current research plan. Older sections referring to a current Atlas are retained as historical release notes.
 
 ## Documentation
 
@@ -521,3 +521,11 @@ No private user-owned Search Console, Ahrefs, Topvisor, conversion data or logs 
 - [R047 competitor-intelligence playbook](wiki/COMPETITOR_ADVERSARIAL_SEO_047.md) for observed PBN/link networks, expired domain repurposing, suspicious engagement and official identity claims, with source and legal gates.
 - [Four observation row templates](COMPETITOR_TACTIC_EVIDENCE_047.csv): explicitly **TEMPLATE_NOT_OBSERVED**, no fake data.
 - [Roadmap v39](ROADMAP_SEO_v39.md). No deployed click bots, domain redirections, spoofed identity or production SEO modifications; R042 AI Search still deferred.
+
+
+## R048 — SEO directions and factor relationship map (2026-11-04)
+
+- [Middle+/Senior 18-direction causal-channel map](wiki/DIRECTION_SIGNAL_MAP_048.md): PBN, expired domains, clicks, official identity plus 14 further technical, editorial, geo, links, SERP, site/section, measurement and real user directions.
+- [96 mechanism edges with evidence grades](DIRECTION_MECHANISM_EDGES_048.csv) · [18-direction portfolio](DIRECTION_PORTFOLIO_048.csv) · [25 false factor claims rejected](FALSE_FACTOR_CLAIMS_048.csv) · [15 synthetic interacting cases](CROSS_MECHANISM_CASES_048.csv).
+- [R048 findings](RESEARCH_NOTE_048_DIRECTION_SIGNAL_MAPPING.md) · [Atlas v5.3](RESEARCH_ATLAS_v5.3.md) · [Roadmap v40](ROADMAP_SEO_v40.md).
+- **No current Google 2026 ranking weights, private metrics or live manipulative experiments. R042 AI Search deferred.**

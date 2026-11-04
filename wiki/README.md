@@ -1,8 +1,10 @@
 # Google Search Reconstruction — Wiki
 
-**4 ноября 2026 · R001–R041 и R043–R046; R042 (AI Search) отложен по решению пользователя.** Цель — не пересказывать только Google Search Central, а объединять судебные свидетельства, утечки, патенты, исследования и реальные SEO-наблюдения в проверяемую систему.
+**4 ноября 2026 · R001–R041 и R043–R048; R042 (AI Search) отложен по решению пользователя.** Цель — не пересказывать только Google Search Central, а объединять судебные свидетельства, утечки, патенты, исследования и реальные SEO-наблюдения в проверяемую систему.
 
 ## С чего начать
+
+**Middle+/Senior: [R048 — Карта 18 SEO-направлений и 96 связей с механизмами Google](DIRECTION_SIGNAL_MAP_048.md)** — точные ID и границы доказательности.
 
 **Middle+/Senior: [R046 — Внедряемые SEO-схемы и эксперименты](SENIOR_SEO_PLAYBOOK_046.md)** — 14 сценариев с точными условиями, действиями, метриками и stop-критериями.
 
@@ -24,8 +26,8 @@
 
 ## Research archive и таблицы
 
-- [Research Atlas v5.2](../RESEARCH_ATLAS_v5.2.md) — текущая сводная версия
-- [Roadmap v39](../ROADMAP_SEO_v39.md) — следующая программа
+- [Research Atlas v5.3](../RESEARCH_ATLAS_v5.3.md) — текущая сводная версия
+- [Roadmap v40](../ROADMAP_SEO_v40.md) — следующая программа
 - [R030 — полная интеграция](../RESEARCH_NOTE_030_UNIFIED_DIAGNOSTIC_FRAMEWORK.md)
 - [Mechanism Registry](../MECHANISM_REGISTRY_030.csv) · [Contradiction Audit](../CONTRADICTION_AUDIT_030.csv)
 - [Decision Tree](../DIAGNOSTIC_DECISION_TREE_030.md) · [Rules CSV](../DECISION_RULES_030.csv)
@@ -152,3 +154,12 @@
 - [PBN, дропы, искусственные клики и официальность: как изучать конкурентные схемы без ложной причинности](COMPETITOR_ADVERSARIAL_SEO_047.md).
 - [Шаблон реестра наблюдений](../COMPETITOR_TACTIC_EVIDENCE_047.csv) · [Roadmap v39](../ROADMAP_SEO_v39.md).
 - Фактические кейсы конкурентов в R047 **не собраны**; все четыре строки CSV — шаблоны, не наблюдения. Никто не запускал манипулятивный трафик или поддельную принадлежность к бренду.
+
+
+## R048 — Как разные SEO-схемы связаны с факторами и механизмами
+
+- [18 направлений: PBN, дропы, клики, официальность и ещё 14](DIRECTION_SIGNAL_MAP_048.md), с конкретными механизмами, уровнями доказательности и ограничениями причинного вывода.
+- [Все 96 связей с источниками](../DIRECTION_MECHANISM_EDGES_048.csv) · [18 направлений](../DIRECTION_PORTFOLIO_048.csv).
+- [25 неверных формул и заявлений](../FALSE_FACTOR_CLAIMS_048.csv) · [15 ситуаций сочетания механизмов](../CROSS_MECHANISM_CASES_048.csv).
+- [R048 исследовательская записка](../RESEARCH_NOTE_048_DIRECTION_SIGNAL_MAPPING.md) · [Atlas v5.3](../RESEARCH_ATLAS_v5.3.md) · [Roadmap v40](../ROADMAP_SEO_v40.md).
+- Утверждения о скрытых Q*/T*/Navboost/PageRank не переводятся в выдуманные численные коэффициенты. Новые данные и живые сайты не затронуты.
