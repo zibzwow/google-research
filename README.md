@@ -2,7 +2,7 @@
 
 A source-grounded research archive for reconstructing publicly described and observable Google Search mechanisms. **Not Google's proprietary source code or an exact reconstruction of active 2026 ranking weights.**
 
-**Current entrypoints (2026-11-04):** [Senior SEO Playbook R046](wiki/SENIOR_SEO_PLAYBOOK_046.md) · [Junior/Middle Handbook R045](HANDBOOK_045_GOOGLE_SEARCH_SEO_RU.md) · [Wiki](wiki/README.md) · [Atlas v5.2](RESEARCH_ATLAS_v5.2.md) · [Roadmap v38](ROADMAP_SEO_v38.md) · [R044 evidence audit](RESEARCH_NOTE_044_GLOBAL_EVIDENCE_AUDIT.md). **R042 AI Search explicitly deferred** by user; not complete and not part of current research plan. Older sections referring to a current Atlas are retained as historical release notes.
+**Current entrypoints (2026-11-04):** [Senior SEO Playbook R046](wiki/SENIOR_SEO_PLAYBOOK_046.md) · [Junior/Middle Handbook R045](HANDBOOK_045_GOOGLE_SEARCH_SEO_RU.md) · [Wiki](wiki/README.md) · [Atlas v5.2](RESEARCH_ATLAS_v5.2.md) · [Roadmap v39](ROADMAP_SEO_v39.md) · [R044 evidence audit](RESEARCH_NOTE_044_GLOBAL_EVIDENCE_AUDIT.md). **R042 AI Search explicitly deferred** by user; not complete and not part of current research plan. Older sections referring to a current Atlas are retained as historical release notes.
 
 ## Documentation
 
@@ -514,3 +514,10 @@ No private user-owned Search Console, Ahrefs, Topvisor, conversion data or logs 
 - [14 scheme cards](SCHEME_REGISTER_046.csv) · [14 prospective experiments](EXPERIMENT_BACKLOG_046.csv) · [12 risk gates](SCHEME_RISK_REGISTER_046.csv).
 - [R046 source and scope](RESEARCH_NOTE_046_IMPLEMENTABLE_SEO_SCHEMES.md) · [Atlas v5.2](RESEARCH_ATLAS_v5.2.md) · [Roadmap v38](ROADMAP_SEO_v38.md).
 - Designed for Middle+/Senior without false formulas, manipulative PBN or false official identity. **No live interventions or new private datasets**; R042 remains deferred.
+
+
+## R047 — Adversarial SEO competitor research (2026-11-04)
+
+- [R047 competitor-intelligence playbook](wiki/COMPETITOR_ADVERSARIAL_SEO_047.md) for observed PBN/link networks, expired domain repurposing, suspicious engagement and official identity claims, with source and legal gates.
+- [Four observation row templates](COMPETITOR_TACTIC_EVIDENCE_047.csv): explicitly **TEMPLATE_NOT_OBSERVED**, no fake data.
+- [Roadmap v39](ROADMAP_SEO_v39.md). No deployed click bots, domain redirections, spoofed identity or production SEO modifications; R042 AI Search still deferred.

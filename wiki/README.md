@@ -25,7 +25,7 @@
 ## Research archive и таблицы
 
 - [Research Atlas v5.2](../RESEARCH_ATLAS_v5.2.md) — текущая сводная версия
-- [Roadmap v38](../ROADMAP_SEO_v38.md) — следующая программа
+- [Roadmap v39](../ROADMAP_SEO_v39.md) — следующая программа
 - [R030 — полная интеграция](../RESEARCH_NOTE_030_UNIFIED_DIAGNOSTIC_FRAMEWORK.md)
 - [Mechanism Registry](../MECHANISM_REGISTRY_030.csv) · [Contradiction Audit](../CONTRADICTION_AUDIT_030.csv)
 - [Decision Tree](../DIAGNOSTIC_DECISION_TREE_030.md) · [Rules CSV](../DECISION_RULES_030.csv)
@@ -145,3 +145,10 @@
 - [14 карточек схем](../SCHEME_REGISTER_046.csv) · [14 карточек экспериментов](../EXPERIMENT_BACKLOG_046.csv) · [12 границ риска](../SCHEME_RISK_REGISTER_046.csv).
 - [R046 методика и источники](../RESEARCH_NOTE_046_IMPLEMENTABLE_SEO_SCHEMES.md) · [Atlas v5.2](../RESEARCH_ATLAS_v5.2.md) · [Roadmap v38](../ROADMAP_SEO_v38.md).
 - Не запускалось на реальных сайтах в рамках этого исследования; R042 AI Search отложен.
+
+
+## R047 — Конкурентная разведка серых SEO-механик
+
+- [PBN, дропы, искусственные клики и официальность: как изучать конкурентные схемы без ложной причинности](COMPETITOR_ADVERSARIAL_SEO_047.md).
+- [Шаблон реестра наблюдений](../COMPETITOR_TACTIC_EVIDENCE_047.csv) · [Roadmap v39](../ROADMAP_SEO_v39.md).
+- Фактические кейсы конкурентов в R047 **не собраны**; все четыре строки CSV — шаблоны, не наблюдения. Никто не запускал манипулятивный трафик или поддельную принадлежность к бренду.
