@@ -1,6 +1,6 @@
 # Тематическая карта знаний Google Search
 
-[← Главная](../README.md) · [Диагностика по симптомам](diagnostics/README.md) · [SEO-стратегии](strategies/README.md) · [Кейсы и конкуренты](cases/README.md) · [Стандарт статьи](ARTICLE_STANDARD.md) · [Политика доказательств](../wiki/EVIDENCE_POLICY.md)
+[← Главная](../README.md) · [Обучение Junior → Senior](../training/README.md) · [Диагностика по симптомам](diagnostics/README.md) · [SEO-стратегии](strategies/README.md) · [Кейсы и конкуренты](cases/README.md) · [Стандарт статьи](ARTICLE_STANDARD.md) · [Политика доказательств](../wiki/EVIDENCE_POLICY.md)
 
 **Для кого:** Junior, Middle, Senior и Team Lead. **Зачем:** найти нужное знание по задаче или механизму, перейти к проверке, действию и источникам. Карта не дублирует исследования — она связывает существующие первичные материалы.
 
@@ -23,12 +23,21 @@
 
 ## 2. Обучение SEO
 
-| Уровень | Основные материалы | Результат |
+**Главный вход:** [SEO Academy — пять грейдов, задания и аттестация учебных навыков](../training/README.md). Программа связана с механизмами M001–M025, десятью диагностиками, 14 S-стратегиями и кейсами наблюдений.
+
+| Трек | Что освоить | Обязательные задания |
 |---|---|---|
-| **Junior** | [Вводный маршрут](../training/README.md), [короткий гайд](../training/GOOGLE_SEARCH_JUNIOR_GUIDE_v1.md), [шпаргалка](../training/GOOGLE_SEARCH_JUNIOR_CHEATSHEET_v1.md), [вопросы](../training/GOOGLE_SEARCH_JUNIOR_QUIZ_v1.md) | Различать crawl/index/rank, делать первичную проверку |
-| **Junior → Middle** | [Полный учебник R045](../HANDBOOK_045_GOOGLE_SEARCH_SEO_RU.md), [чек-лист](../SEO_DIAGNOSTIC_CHECKLIST_045.md), [шаблон разбора](../SEO_CASE_TEMPLATE_045.md) | Самостоятельно строить SEO-диагностику |
-| **Middle+ / Senior** | [Практические схемы R046](../wiki/SENIOR_SEO_PLAYBOOK_046.md), [18 направлений R048](../wiki/DIRECTION_SIGNAL_MAP_048.md) | Формировать проверяемые стратегии и ограничения |
-| **Team Lead / исследователь** | [Atlas v5.3](../RESEARCH_ATLAS_v5.3.md), [Evidence Policy](../wiki/EVIDENCE_POLICY.md), [глобальный аудит R044](../wiki/GLOBAL_THEORY_AUDIT_044.md) | Проверять основания утверждений и управлять исследовательской программой |
+| [Junior](../training/paths/JUNIOR.md) | Crawl/index/canonical, GSC и корректные наблюдения | T01–T03 |
+| [Junior+](../training/paths/JUNIOR_PLUS.md) | Самостоятельная ограниченная диагностика, canonical/redirect, GEO | T03–T05 |
+| [Middle](../training/paths/MIDDLE.md) | Конкуренты, поисковый интент, гипотезы и базовый дизайн эксперимента | T06–T08 |
+| [Middle+](../training/paths/MIDDLE_PLUS.md) | Контроль пилотов, приоритеты нескольких GEO и качество чужой работы | T08–T10 |
+| [Senior](../training/paths/SENIOR.md) | Стратегия исследований, доказательность, риски и менторинг | T09–T11 |
+
+**Как учиться и проверять:** [11 заданий](../training/EXERCISES.md) · [рубрика компетенций A–G](../training/ASSESSMENT.md) · [обзор наставнику и 1:1](../training/MENTOR_GUIDE.md) · [матрица CSV](../training/LEARNING_MATRIX.csv).
+
+**Первичные материалы не потеряны:** [вводный гайд Junior](../training/GOOGLE_SEARCH_JUNIOR_GUIDE_v1.md), [шпаргалка](../training/GOOGLE_SEARCH_JUNIOR_CHEATSHEET_v1.md), [вопросы](../training/GOOGLE_SEARCH_JUNIOR_QUIZ_v1.md), [полный учебник R045](../HANDBOOK_045_GOOGLE_SEARCH_SEO_RU.md), [предложенный график 16 занятий](../LEARNING_PATH_045.csv).
+
+> Шкала обучения — способ проверять практику, **не** автоматическая аттестация персонала и не обещание повышения грейда. Заполненные персональные оценки не публиковать в репозитории.
 
 ## 3. Как работает Google: карта механизмов
 
