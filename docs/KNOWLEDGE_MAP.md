@@ -32,6 +32,9 @@
 **Хотите проверить новую SEO-схему?**  
 Сначала прочитайте [как доказательно проверить изменение](strategies/S14-controlled-experiment.md).
 
+**Нужно поставить задачу или принять работу?**  
+[Рабочие SEO-шаблоны](workflows/README.md) → [ТЗ исполнителю](workflows/TASK_TEMPLATE.md) → [проверка выполнения](workflows/RESULT_TEMPLATE.md). [Пример уже заполнен](workflows/FILLED_EXAMPLE.md).
+
 ## 2. Обучение SEO
 
 Для самостоятельного развития есть [SEO Academy](../training/README.md).
