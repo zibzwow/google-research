@@ -1,6 +1,6 @@
 # Google Ranking Research
 
-**База знаний о механизмах Google Search и практическом SEO** · [Карта всех тем](docs/KNOWLEDGE_MAP.md) · [SEO-стратегии](docs/strategies/README.md) · [Кейсы](docs/cases/README.md) · [25 механизмов Google: карточки](docs/mechanisms/README.md) · [Как оформлять материалы](docs/ARTICLE_STANDARD.md)
+**База знаний о механизмах Google Search и практическом SEO** · [Карта всех тем](docs/KNOWLEDGE_MAP.md) · [Обучение SEO](training/README.md) · [SEO-стратегии](docs/strategies/README.md) · [Кейсы](docs/cases/README.md) · [25 механизмов Google: карточки](docs/mechanisms/README.md) · [Как оформлять материалы](docs/ARTICLE_STANDARD.md)
 
 > **Миссия:** изучать и систематизировать документированные и наблюдаемые механизмы Google Search, проверять SEO-гипотезы и превращать выводы в обоснованные решения, диагностику и стратегии улучшения органической видимости.
 
@@ -10,7 +10,7 @@
 
 | Мне нужно… | Открыть | Что я получу |
 |---|---|---|
-| **Освоить SEO** | [Обучение для Junior](training/README.md) · [Учебник Junior/Middle](HANDBOOK_045_GOOGLE_SEARCH_SEO_RU.md) | Понятные объяснения, примеры и проверку знаний |
+| **Освоить SEO** | [SEO Academy: Junior → Senior](training/README.md) · [Практикум](training/EXERCISES.md) | Пять грейдов, задания, компетенции и проверяемые работы |
 | **Понять, как работает Google** | [Карта механизмов](docs/mechanisms/README.md) | Путь URL, источники сигналов и границы наших знаний |
 | **Разобраться с проблемой сайта** | [Диагностика SEO: выбрать симптом](docs/diagnostics/README.md) | 10 сценариев, причины, проверки и план действий |
 | **Разработать SEO-стратегию** | [Каталог 14 SEO-стратегий](docs/strategies/README.md) · [Все 18 направлений R048](docs/strategies/DIRECTION_INDEX.md) | Пошаговое внедрение, диагностика, механизмы, метрики и стоп-критерии |
@@ -32,9 +32,13 @@
 
 ## Маршрут по уровню
 
-- **Junior:** [Вводное обучение](training/README.md) → [Учебник](HANDBOOK_045_GOOGLE_SEARCH_SEO_RU.md) → [Чек-лист диагностики](SEO_DIAGNOSTIC_CHECKLIST_045.md).
-- **Middle:** [Карта механизмов](docs/mechanisms/README.md) → [Диагностика](docs/diagnostics/README.md) → [Шаблон кейса](SEO_CASE_TEMPLATE_045.md).
-- **Senior / Team Lead:** [Senior Playbook](wiki/SENIOR_SEO_PLAYBOOK_046.md) → [Каталог стратегий](docs/strategies/README.md) → [Открытые вопросы](wiki/OPEN_QUESTIONS.md).
+- **Junior:** [стартовый трек](training/paths/JUNIOR.md) — Google Search, URL, индексирование, GSC.
+- **Junior+:** [практическая диагностика](training/paths/JUNIOR_PLUS.md) — canonical, редиректы, GEO и ТЗ.
+- **Middle:** [самостоятельное исследование](training/paths/MIDDLE.md) — конкуренты, интент и SEO-гипотезы.
+- **Middle+:** [ведение портфеля](training/paths/MIDDLE_PLUS.md) — приоритеты GEO и контролируемые пилоты.
+- **Senior:** [стратегия и менторинг](training/paths/SENIOR.md) — доказательность, архитектура эксперимента и ревью.
+
+[Все 11 практических заданий](training/EXERCISES.md) · [Критерии A–G](training/ASSESSMENT.md) · [Гайд наставнику](training/MENTOR_GUIDE.md). Обучение не меняет рабочий грейд автоматически.
 
 ## Принципы базы
 
