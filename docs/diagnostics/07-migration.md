@@ -1,5 +1,7 @@
 # Позиции изменились после 301, переноса или смены URL
 
+> **Переход к действиям:** [S10 — протокол настоящей миграции](../strategies/S10-site-migration.md) · [S02 — canonical identity](../strategies/S02-canonical-repair.md). Выбирать после проверки причины, не автоматически по симптому.
+
 [← Все сценарии](README.md) · [Механизмы: canonical и redirects](../mechanisms/02-canonical-redirects.md)
 
 **Симптом:** падение/смена URL после перемещения на новый домен, поддомен, подпапку или после изменения canonical.  
