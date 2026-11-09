@@ -1,0 +1,5 @@
+case_id,title,case_type,status,geo,source_group,primary_research,measured_period,intervention_documented,causal_effect_established,case_path
+OBS-001,Historical vendor SERP audit across four GEO,observational,OBSERVED_LIMITED,KR_ID_PH_BD,AHREFS_R018_R032_SHARED,RESEARCH_NOTE_032_VENDOR_OBSERVATIONAL_AUDIT.md,2026-10-26_to_2026-10-31,no,no,docs/cases/OBS-001-four-geo-serp.md
+OBS-002,KR vs ID source-mix and competitor comparison,observational,OBSERVED_LIMITED,KR_ID,AHREFS_R018_R032_SHARED,RESEARCH_NOTE_019_KR_ID_COMPETITORS.md,2026-10-28_and_2026-10-31,no,no,docs/cases/OBS-002-kr-id-competitor-serp.md
+OBS-003,Korean screenshot language and search-mode comparability,observational,OBSERVED_LIMITED,KR,KR_SCREENSHOTS_R020_20261103,RESEARCH_NOTE_020_KR_SCREENSHOT_AHREFS.md,2026-11-03_analysis_no_matched_capture_timestamps,no,no,docs/cases/OBS-003-kr-screenshot-comparability.md
+PILOT-001,PH ranking change investigation plan,pilot_plan,PLANNED_DATA_COLLECTION,PH,PH_001_DATA_COLLECTION_PLAN,pilots/PH_001/README.md,2026-11-03_plan_only,no,no,docs/cases/PILOT-001-ph-ranking.md
