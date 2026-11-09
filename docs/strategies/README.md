@@ -1,6 +1,6 @@
 # SEO-стратегии — от диагноза до действия
 
-[← Главная](../../README.md) · [← Карта знаний](../KNOWLEDGE_MAP.md) · [Диагностика](../diagnostics/README.md) · [Механизмы Google](../mechanisms/README.md) · [Кейсы и конкуренты](../cases/README.md)
+[← Главная](../../README.md) · [← Карта знаний](../KNOWLEDGE_MAP.md) · [Обучение](../../training/README.md) · [Диагностика](../diagnostics/README.md) · [Механизмы Google](../mechanisms/README.md) · [Кейсы и конкуренты](../cases/README.md)
 
 **Дата навигации:** 2026-11-09 · **Аудитория:** Middle / Middle+ / Senior / Team Lead · **Основа:** [R046 Senior Playbook](../../wiki/SENIOR_SEO_PLAYBOOK_046.md) и [R048 Direction Map](../../wiki/DIRECTION_SIGNAL_MAP_048.md)
 
