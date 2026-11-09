@@ -1,6 +1,6 @@
 # Тематическая карта знаний Google Search
 
-[← Главная](../README.md) · [Стандарт статьи](ARTICLE_STANDARD.md) · [Политика доказательств](../wiki/EVIDENCE_POLICY.md)
+[← Главная](../README.md) · [Диагностика по симптомам](diagnostics/README.md) · [Стандарт статьи](ARTICLE_STANDARD.md) · [Политика доказательств](../wiki/EVIDENCE_POLICY.md)
 
 **Для кого:** Junior, Middle, Senior и Team Lead. **Зачем:** найти нужное знание по задаче или механизму, перейти к проверке, действию и источникам. Карта не дублирует исследования — она связывает существующие первичные материалы.
 
@@ -51,11 +51,17 @@
 
 ## 4. Диагностика SEO-проблем
 
-**Алгоритм:** [Почему URL не в ТОПе](../wiki/DIAGNOSE_NO_TOP.md) → [диагностическое дерево](../DIAGNOSTIC_DECISION_TREE_030.md) → [чек-лист](../SEO_DIAGNOSTIC_CHECKLIST_045.md) → [шаблон кейса](../SEO_CASE_TEMPLATE_045.md).
+**Главный вход:** [10 диагностических сценариев и дерево выбора](diagnostics/README.md). Для каждого сценария есть цепочка «симптом → возможные причины → проверка → действие → критерий результата», а также ссылки на механизмы Google.
 
-- [Валидация диагностических правил R031](../wiki/DIAGNOSTIC_VALIDATION_031.md) — проверка на сценариях; не доказанная точность против реального Google.
-- [Ошибки измерений](../wiki/METRICS_AND_GSC_LIMITS.md) — как не перепутать изменение позиций, спроса и интерфейса выдачи.
-- [Canonical и выбранный документ](../wiki/CANONICAL_AND_SERVING.md) — publisher hint и Google-selected canonical не одно и то же.
+| Симптом | Диагностика |
+|---|---|
+| Нет в индексе / Google видит не тот canonical | [Не индексируется](diagnostics/01-not-indexed.md) · [Неверный canonical](diagnostics/02-wrong-canonical.md) |
+| Падение ранга / индекс есть, но нет в топе | [Падение позиций](diagnostics/03-rank-drop.md) · [Не в топе](diagnostics/04-indexed-no-top.md) |
+| Снижение кликов или показов | [Клики/CTR](diagnostics/05-clicks-ctr.md) · [Показы/спрос](diagnostics/06-impressions.md) |
+| Переезд / GEO / sitewide | [301 и миграция](diagnostics/07-migration.md) · [GEO/язык](diagnostics/08-geo-language.md) · [Sitewide/update](diagnostics/09-sitewide-update.md) |
+| Несколько страниц по одному запросу | [Каннибализация](diagnostics/10-cannibalization.md) |
+
+**Рабочие артефакты:** [шаблон кейса](diagnostics/CASE_TEMPLATE.md) · [исходный одностраничный чек-лист R045](../SEO_DIAGNOSTIC_CHECKLIST_045.md) · [историческое дерево R030](../DIAGNOSTIC_DECISION_TREE_030.md) · [R031 синтетическая проверка методики](../wiki/DIAGNOSTIC_VALIDATION_031.md).
 
 ## 5. Стратегии и действия
 
