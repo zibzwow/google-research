@@ -1,5 +1,7 @@
 # Google выбрал неправильный canonical или показывает другой URL
 
+> **Переход к действиям:** [S02 — исправление canonical](../strategies/S02-canonical-repair.md) · [S10 — настоящий переезд](../strategies/S10-site-migration.md). Выбирать после проверки причины, не автоматически по симптому.
+
 [← Все сценарии](README.md) · [Механизмы M005–M007](../mechanisms/02-canonical-redirects.md)
 
 **Симптом:** declared canonical и Google-selected canonical различаются; отображается старый/другой URL; нужная языковая версия вытесняется.  
