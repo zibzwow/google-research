@@ -1,5 +1,7 @@
 # Google Search Reconstruction
 
+> **HISTORICAL / AS OF 2026-11-04.** Это сохранённый прежний README и хронология исследования, а не современная стартовая страница. [Откройте START_HERE](docs/START_HERE.md), [поддерживаемую карту знаний](docs/KNOWLEDGE_MAP.md) и [статусы архивных документов](docs/DOCUMENT_STATUS.md). Фраза «Current entrypoints» ниже является **исторической цитатой состояния от 4 ноября 2026**.
+
 A source-grounded research archive for reconstructing publicly described and observable Google Search mechanisms. **Not Google's proprietary source code or an exact reconstruction of active 2026 ranking weights.**
 
 **Current entrypoints (2026-11-04):** [R048 SEO Direction / Mechanism Map](wiki/DIRECTION_SIGNAL_MAP_048.md) · [Senior SEO Playbook R046](wiki/SENIOR_SEO_PLAYBOOK_046.md) · [Junior/Middle Handbook R045](HANDBOOK_045_GOOGLE_SEARCH_SEO_RU.md) · [Wiki](wiki/README.md) · [Atlas v5.3](RESEARCH_ATLAS_v5.3.md) · [Roadmap v40](ROADMAP_SEO_v40.md) · [R044 evidence audit](RESEARCH_NOTE_044_GLOBAL_EVIDENCE_AUDIT.md). **R042 AI Search explicitly deferred** by user; not complete and not part of current research plan. Older sections referring to a current Atlas are retained as historical release notes.
