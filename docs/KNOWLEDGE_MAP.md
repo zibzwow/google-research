@@ -1,25 +1,27 @@
 # Тематическая карта знаний Google Search
 
-[← Главная](../README.md) · [Обучение Junior → Senior](../training/README.md) · [Диагностика по симптомам](diagnostics/README.md) · [SEO-стратегии](strategies/README.md) · [Кейсы и конкуренты](cases/README.md) · [Стандарт статьи](ARTICLE_STANDARD.md) · [Политика доказательств](../wiki/EVIDENCE_POLICY.md)
+[← Главная](../README.md) · [Начать здесь](START_HERE.md) · [Обучение Junior → Senior](../training/README.md) · [Диагностика по симптомам](diagnostics/README.md) · [SEO-стратегии](strategies/README.md) · [Кейсы и конкуренты](cases/README.md) · [Стандарт статьи](ARTICLE_STANDARD.md) · [Политика доказательств](../wiki/EVIDENCE_POLICY.md)
 
 **Для кого:** Junior, Middle, Senior и Team Lead. **Зачем:** найти нужное знание по задаче или механизму, перейти к проверке, действию и источникам. Карта не дублирует исследования — она связывает существующие первичные материалы.
 
 ## 1. Быстрый поиск по задаче
 
+**Если вы здесь впервые:** [короткий маршрут из 5 разделов](START_HERE.md). В таблице ниже первый переход всегда ведёт в поддерживаемый практический документ, а второй — в более глубокий источник.
+
 | Ситуация | Начать с | Углубиться |
 |---|---|---|
-| Страница не появляется в индексе | [Index eligibility](../INDEX_ELIGIBILITY_DIAGNOSTIC_025.md) | [Googlebot и поисковый pipeline](../wiki/SEARCH_PIPELINE.md) |
-| Сайт или страница потеряли позиции | [Почему URL не в ТОПе](../wiki/DIAGNOSE_NO_TOP.md) | [Проблемы метрик GSC/SEO-сервисов](../wiki/METRICS_AND_GSC_LIMITS.md) |
-| Google показывает другой URL / canonical | [Canonical и serving](../wiki/CANONICAL_AND_SERVING.md) | [История 301 и идентичности](../wiki/TEMPORAL_SIGNAL_LIFECYCLE.md) |
-| Клики падают при стабильных позициях | [Диагностическое дерево](../DIAGNOSTIC_DECISION_TREE_030.md) | [Состав SERP](../wiki/SERP_SOURCE_MIX_039.md) |
-| Страницы конкурируют между собой | [Senior Playbook: S03](../wiki/SENIOR_SEO_PLAYBOOK_046.md) | [Site/section identity](../wiki/SITE_SECTION_QUALITY_034.md) |
-| Брендовый сайт не попадает в верхние позиции | [Бренд и навигационный интент](../wiki/BRAND_NAVIGATIONAL_INTENT_036.md) | [Типы источников в SERP](../wiki/SERP_SOURCE_MIX_039.md) |
-| Нужны языковые или региональные страницы | [Мультиязычный поиск](../wiki/LANGUAGE_GEO_SEARCH_037.md) | [Временные циклы сигналов](../wiki/TEMPORAL_GOOGLE_CLOCKS_040.md) |
-| Нужно разобраться во влиянии ссылок / дропов | [Ссылочная нейтрализация](../wiki/LINK_NEUTRALIZATION_PENALTIES_035.md) | [Карта SEO-направлений](../wiki/DIRECTION_SIGNAL_MAP_048.md) |
-| Нужно поставить SEO-эксперимент | [Протокол эксперимента](../EXPERIMENT_PROTOCOL_012_SEO.md) | [Backlog гипотез](../EXPERIMENT_BACKLOG_046.csv) |
-| Нужно разобрать конкурента | [Реальные SERP-наблюдения](../wiki/REAL_SERP_OBSERVATIONS_032.md) | [Шаблон отчёта](../wiki/CASE_REPORT_TEMPLATE.md) |
+| Страница не появляется в индексе | [Диагностика: нет в индексе](diagnostics/01-not-indexed.md) | [Механизмы M001–M004](mechanisms/01-crawl-index.md) |
+| Упали позиции сайта или URL | [Диагностика падения](diagnostics/03-rank-drop.md) | [GSC, CTR, позиции](mechanisms/09-measurement.md) |
+| Google показывает другой URL / canonical | [Неправильный canonical](diagnostics/02-wrong-canonical.md) | [Идентичность URL](mechanisms/02-canonical-redirects.md) |
+| Клики падают при стабильных позициях | [CTR и клики](diagnostics/05-clicks-ctr.md) | [SERP, сниппет и измерения](mechanisms/09-measurement.md) |
+| Страницы конкурируют между собой | [Каннибализация](diagnostics/10-cannibalization.md) | [S03 — стратегия](strategies/S03-cannibalization.md) |
+| Брендовый сайт не ранжируется по нужному запросу | [Indexed, но нет в топе](diagnostics/04-indexed-no-top.md) | [Интент и кандидаты](mechanisms/03-query-retrieval.md) |
+| Нужны языковые или региональные страницы | [GEO/язык](diagnostics/08-geo-language.md) | [S06 — локализация](strategies/S06-geo-localization.md) |
+| Нужно разобраться в ссылках, дропах или истории | [Ссылки и история](mechanisms/05-links-history.md) | [18 направлений и границы доказательности](strategies/DIRECTION_INDEX.md) |
+| Нужно поставить SEO-эксперимент | [Протокол теста](strategies/EXPERIMENT_PROTOCOL.md) | [S14 — контроль причинности](strategies/S14-controlled-experiment.md) |
+| Нужно разобрать конкурента | [Протокол аудита конкурента](cases/COMPETITOR_AUDIT.md) | [OBS-002 — KR/ID](cases/OBS-002-kr-id-competitor-serp.md) |
 
-**Правило диагностики:** сначала измерения и URL/индексация, затем интент и SERP, далее гипотезы о качестве, ссылках и прочих скрытых сигналах. Не называем причину установленной, пока нет различающих данных.
+**Правило:** сначала измерения, URL и индексация, затем интент и SERP, далее гипотезы о качестве, ссылках и других сигналах. Не объявляем причину установленной, пока нет различающих данных.
 
 ## 2. Обучение SEO
 
@@ -108,10 +110,12 @@
 
 ## 7. Исследования, источники и архив
 
+[Карта статусов актуальных и исторических материалов](DOCUMENT_STATUS.md) · [Аудит структуры и связности](AUDIT_2026-11-09.md).
+
 | Нужен ресурс | Ссылка |
 |---|---|
 | Сводная теория | [Atlas v5.3](../RESEARCH_ATLAS_v5.3.md) |
-| Актуальная исследовательская программа архива | [Roadmap v40](../ROADMAP_SEO_v40.md) |
+| Последняя нумерованная исследовательская программа (2026-11-04) | [Roadmap v40](../ROADMAP_SEO_v40.md) |
 | Состояние доказательности | [R044 Global Audit](../RESEARCH_NOTE_044_GLOBAL_EVIDENCE_AUDIT.md) · [Knowledge Verdicts CSV](../KNOWLEDGE_VERDICTS_044.csv) |
 | Открытые вопросы | [Open Questions](../wiki/OPEN_QUESTIONS.md) · [Theory Gaps](../wiki/THEORY_GAPS_033.md) |
 | Реестр механизмов | [Mechanism Registry CSV](../MECHANISM_REGISTRY_030.csv) |
