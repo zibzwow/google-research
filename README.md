@@ -12,19 +12,19 @@
 |---|---|---|
 | **Освоить SEO** | [Обучение для Junior](training/README.md) · [Учебник Junior/Middle](HANDBOOK_045_GOOGLE_SEARCH_SEO_RU.md) | Понятные объяснения, примеры и проверку знаний |
 | **Понять, как работает Google** | [Карта механизмов](docs/mechanisms/README.md) | Путь URL, источники сигналов и границы наших знаний |
-| **Разобраться с проблемой сайта** | [Почему URL не в ТОПе](wiki/DIAGNOSE_NO_TOP.md) | Диагностика, проверка наблюдений и конкурирующие гипотезы |
+| **Разобраться с проблемой сайта** | [Диагностика SEO: выбрать симптом](docs/diagnostics/README.md) | 10 сценариев, причины, проверки и план действий |
 | **Разработать SEO-стратегию** | [Senior Playbook](wiki/SENIOR_SEO_PLAYBOOK_046.md) · [Карта направлений](wiki/DIRECTION_SIGNAL_MAP_048.md) | Практические сценарии, возможные механизмы и проверяемые метрики |
 | **Изучить конкурентов и кейсы** | [Наблюдения SERP](wiki/REAL_SERP_OBSERVATIONS_032.md) · [Шаблон кейса](wiki/CASE_REPORT_TEMPLATE.md) | Примеры анализа и способ фиксировать результаты |
 | **Углубиться в исследования** | [Research Atlas v5.3](RESEARCH_ATLAS_v5.3.md) · [Roadmap v40](ROADMAP_SEO_v40.md) | Доказательства, неопределённости и открытые вопросы |
 
-**Полный каталог с маршрутами по конкретным вопросам:** [→ Тематическая карта знаний](docs/KNOWLEDGE_MAP.md).
+**Полный каталог с маршрутами по конкретным вопросам:** [→ Тематическая карта знаний](docs/KNOWLEDGE_MAP.md). **Быстрая диагностика:** [→ Выбрать симптом](docs/diagnostics/README.md).
 
 ## Частые вопросы
 
 | Вопрос | С чего начать |
 |---|---|
-| Почему упали позиции или клики? | [Диагностика падений и измерений](wiki/DIAGNOSE_NO_TOP.md) |
-| Почему Google выбрал другой canonical или URL? | [Canonical, дубликаты и serving](wiki/CANONICAL_AND_SERVING.md) |
+| Почему упали позиции или клики? | [Диагностика падений и измерений](docs/diagnostics/README.md) |
+| Почему Google выбрал другой canonical или URL? | [Диагностика canonical и URL](docs/diagnostics/02-wrong-canonical.md) |
 | Как влияют 301, ссылки и история домена? | [Временной жизненный цикл сигналов](wiki/TEMPORAL_SIGNAL_LIFECYCLE.md) |
 | Как работать с языками и GEO? | [Мультиязычный и региональный поиск](wiki/LANGUAGE_GEO_SEARCH_037.md) |
 | Как понять брендовый интент и состав выдачи? | [Брендовые и навигационные запросы](wiki/BRAND_NAVIGATIONAL_INTENT_036.md) |
@@ -33,7 +33,7 @@
 ## Маршрут по уровню
 
 - **Junior:** [Вводное обучение](training/README.md) → [Учебник](HANDBOOK_045_GOOGLE_SEARCH_SEO_RU.md) → [Чек-лист диагностики](SEO_DIAGNOSTIC_CHECKLIST_045.md).
-- **Middle:** [Карта механизмов](docs/mechanisms/README.md) → [Диагностика](wiki/DIAGNOSE_NO_TOP.md) → [Шаблон кейса](SEO_CASE_TEMPLATE_045.md).
+- **Middle:** [Карта механизмов](docs/mechanisms/README.md) → [Диагностика](docs/diagnostics/README.md) → [Шаблон кейса](SEO_CASE_TEMPLATE_045.md).
 - **Senior / Team Lead:** [Senior Playbook](wiki/SENIOR_SEO_PLAYBOOK_046.md) → [Связи SEO-действий с механизмами](wiki/DIRECTION_SIGNAL_MAP_048.md) → [Открытые вопросы](wiki/OPEN_QUESTIONS.md).
 
 ## Принципы базы
