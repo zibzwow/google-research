@@ -1,6 +1,6 @@
 # Тематическая карта знаний Google Search
 
-[← Главная](../README.md) · [Диагностика по симптомам](diagnostics/README.md) · [Стандарт статьи](ARTICLE_STANDARD.md) · [Политика доказательств](../wiki/EVIDENCE_POLICY.md)
+[← Главная](../README.md) · [Диагностика по симптомам](diagnostics/README.md) · [SEO-стратегии](strategies/README.md) · [Стандарт статьи](ARTICLE_STANDARD.md) · [Политика доказательств](../wiki/EVIDENCE_POLICY.md)
 
 **Для кого:** Junior, Middle, Senior и Team Lead. **Зачем:** найти нужное знание по задаче или механизму, перейти к проверке, действию и источникам. Карта не дублирует исследования — она связывает существующие первичные материалы.
 
@@ -63,15 +63,22 @@
 
 **Рабочие артефакты:** [шаблон кейса](diagnostics/CASE_TEMPLATE.md) · [исходный одностраничный чек-лист R045](../SEO_DIAGNOSTIC_CHECKLIST_045.md) · [историческое дерево R030](../DIAGNOSTIC_DECISION_TREE_030.md) · [R031 синтетическая проверка методики](../wiki/DIAGNOSTIC_VALIDATION_031.md).
 
-## 5. Стратегии и действия
+## 5. SEO-стратегии и проверка результата
 
-- [Senior SEO Playbook R046](../wiki/SENIOR_SEO_PLAYBOOK_046.md) — 14 практических сценариев с условиями запуска и критериями проверки.
-- [Карта направлений R048](../wiki/DIRECTION_SIGNAL_MAP_048.md) — связи SEO-действий с возможными механизмами и пределами выводов.
-- [Портфель направлений R048 (CSV)](../DIRECTION_PORTFOLIO_048.csv) и [матрица связей (CSV)](../DIRECTION_MECHANISM_EDGES_048.csv) — структурированные реестры.
-- [Факты → действия (CSV)](../EVIDENCE_TO_ACTION_045.csv) — навигация между наблюдениями и возможной практикой.
-- [Типичные ложные факторные выводы (CSV)](../FALSE_FACTOR_CLAIMS_048.csv) — контроль необоснованных причинных заявлений.
+**Главная точка входа:** [Каталог 14 практических схем R046](strategies/README.md). Каждая стратегия содержит триггер, шаги, механизмы Google, метрики, стоп-критерии, связь с диагностикой и первоисточники.
 
-**Ограничение:** карта показывает возможные каналы влияния, а не вычисленные коэффициенты и не доказанную эффективность каждой тактики. Не подменяем реальную принадлежность бренду внешними «сигналами официальности».
+| Цель | Что открыть |
+|---|---|
+| Исправить блокер индекса / identity | [S13 — Googlebot](strategies/S13-mobile-rendering.md) · [S02 — canonical](strategies/S02-canonical-repair.md) · [S10 — миграция](strategies/S10-site-migration.md) |
+| Улучшить соответствие запросам | [S01 — интент](strategies/S01-intent-map.md) · [S03 — каннибализация](strategies/S03-cannibalization.md) · [S05 — оригинальная информация](strategies/S05-original-value.md) |
+| Выстроить структуру и GEO | [S04 — внутренние ссылки](strategies/S04-internal-links.md) · [S06 — локализация](strategies/S06-geo-localization.md) · [S12 — URL-портфель](strategies/S12-portfolio-cleanup.md) |
+| Работать с представлением источника | [S07 — snippet](strategies/S07-snippet-ctr.md) · [S08 — издатель](strategies/S08-publisher-identity.md) · [S11 — разделы](strategies/S11-section-reputation.md) |
+| Получать независимые цитирования | [S09 — earned editorial links](strategies/S09-editorial-citations.md) |
+| Проверять влияние изменения | [S14 — эксперимент](strategies/S14-controlled-experiment.md) · [протокол](strategies/EXPERIMENT_PROTOCOL.md) |
+
+**Полная связь R048:** [18 направлений D01–D18](strategies/DIRECTION_INDEX.md), включая исследовательские и дополнительные темы, с разграничением применимости и доказательности. [Границы исследовательских направлений](strategies/RESEARCH_DIRECTIONS.md) не позволяют выдавать изучение PBN/дропов/кликов/имитации бренда за доказанное внедрение.
+
+**Первичные документы:** [R046 Senior Playbook](../wiki/SENIOR_SEO_PLAYBOOK_046.md) · [R048 map](../wiki/DIRECTION_SIGNAL_MAP_048.md) · [14 предложенных экспериментов](../EXPERIMENT_BACKLOG_046.csv) — **планы**, а не полученные экспериментальные результаты.
 
 ## 6. Конкуренты, наблюдения и кейсы
 
