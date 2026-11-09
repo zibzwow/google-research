@@ -32,18 +32,22 @@
 
 ## 3. Как работает Google: карта механизмов
 
-**Главный указатель:** [25 исследовательских групп механизмов](../wiki/MECHANISMS_INDEX.md).
+**Главный вход:** [Каталог карточек механизмов M001–M025](mechanisms/README.md) — объяснения, доказательства, наблюдаемые признаки, практические шаги и исследовательские источники.
 
-| Блок | Материалы | Ключевой вопрос |
+| Тема | Карточка | Что даёт SEO-специалисту |
 |---|---|---|
-| Обход, рендеринг, индекс | [Search pipeline](../wiki/SEARCH_PIPELINE.md) · [Mobile/Page Experience](../wiki/PAGE_EXPERIENCE_RENDERING_043.md) | Что Google способен обнаружить и обработать? |
-| Дубликаты, canonical, redirect | [Canonical and Serving](../wiki/CANONICAL_AND_SERVING.md) · [Temporal Lifecycle](../wiki/TEMPORAL_SIGNAL_LIFECYCLE.md) | Какой документ и URL Google рассматривает? |
-| Запрос, интент, подбор документов | [Query-dependent signals](../wiki/QUERY_DEPENDENT_SIGNALS.md) · [Brand intent](../wiki/BRAND_NAVIGATIONAL_INTENT_036.md) | Какие страницы соответствуют задаче пользователя? |
-| Ссылки и граф | [Link neutralization](../wiki/LINK_NEUTRALIZATION_PENALTIES_035.md) · [Temporal lifecycle](../wiki/TEMPORAL_SIGNAL_LIFECYCLE.md) | Какие наблюдаемые связи существуют и что остаётся неизвестным? |
-| Контент и качество | [Originality](../wiki/CONTENT_VALUE_ORIGINALITY_038.md) · [Site/section](../wiki/SITE_SECTION_QUALITY_034.md) · [Reviews](../wiki/REVIEWS_SYSTEM_041.md) | Как различаются качество документа, раздела и типа содержимого? |
-| Международный поиск | [Language/GEO](../wiki/LANGUAGE_GEO_SEARCH_037.md) | Как сопоставлять запрос, язык, регион и страницу? |
-| SERP / отображение | [Source mix](../wiki/SERP_SOURCE_MIX_039.md) · [Metrics](../wiki/METRICS_AND_GSC_LIMITS.md) | Почему видимая выдача не равна скрытому скорингу? |
-| Время и обновления | [Temporal Google clocks](../wiki/TEMPORAL_GOOGLE_CLOCKS_040.md) | Когда можно ожидать измеримого обновления состояния? |
+| Обход, рендеринг, индекс | [M001–M004](mechanisms/01-crawl-index.md) | Диагностика обнаружения, контента и индекса |
+| Canonical, редиректы, альтернативные URL | [M005–M007](mechanisms/02-canonical-redirects.md) | Разделение технического и отображаемого URL |
+| Запрос, семантика, кандидаты | [M008–M011](mechanisms/03-query-retrieval.md) | Анализ интента и вариантов релевантных документов |
+| Релевантность, качество и ML | [M012, M013, M016, M017](mechanisms/04-relevance-quality.md) | Доказательные границы T*, Q* и контентных изменений |
+| Ссылки и исторические данные | [M014, M018](mechanisms/05-links-history.md) | Разбор ссылочных профилей, истории и рисков |
+| Исторические click-сигналы | [M015](mechanisms/06-user-interactions.md) | Отделение Navboost от наблюдаемого CTR |
+| Дедупликация и состав SERP | [M020–M022](mechanisms/07-serp-serving.md) | Понимание URL, типов результатов и site diversity |
+| Core/spam updates | [M019, M023](mechanisms/08-spam-updates.md) | Дифференциальная диагностика падений |
+| GSC, трекеры и CTR | [M024–M025](mechanisms/09-measurement.md) | Корректное сравнение измерений |
+| Международные версии | [Языки/GEO](mechanisms/10-language-geo.md) | hreflang, региональная релевантность, локальный контент |
+
+**Уточнение:** ID M001–M025 — внутренний исследовательский словарь, не подтверждённые публичные названия сигналов Google. Для полноты и доказательности см. [старый обзор](../wiki/MECHANISMS_INDEX.md) и [реестр](../MECHANISM_REGISTRY_030.csv).
 
 ## 4. Диагностика SEO-проблем
 
