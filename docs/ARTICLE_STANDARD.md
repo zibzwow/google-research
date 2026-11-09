@@ -1,6 +1,6 @@
 # Стандарт статей и навигации
 
-[← Карта знаний](KNOWLEDGE_MAP.md) · [← Главная](../README.md) · [Evidence Policy](../wiki/EVIDENCE_POLICY.md)
+[← Карта знаний](KNOWLEDGE_MAP.md) · [Статусы документов](DOCUMENT_STATUS.md) · [Правила поддержки](../CONTRIBUTING.md) · [← Главная](../README.md) · [Evidence Policy](../wiki/EVIDENCE_POLICY.md)
 
 ## Для учебных материалов
 
