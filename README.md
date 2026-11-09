@@ -1,6 +1,6 @@
 # Google Ranking Research
 
-**База знаний о механизмах Google Search и практическом SEO** · [Карта всех тем](docs/KNOWLEDGE_MAP.md) · [25 механизмов Google: карточки](docs/mechanisms/README.md) · [Как оформлять материалы](docs/ARTICLE_STANDARD.md)
+**База знаний о механизмах Google Search и практическом SEO** · [Карта всех тем](docs/KNOWLEDGE_MAP.md) · [SEO-стратегии](docs/strategies/README.md) · [25 механизмов Google: карточки](docs/mechanisms/README.md) · [Как оформлять материалы](docs/ARTICLE_STANDARD.md)
 
 > **Миссия:** изучать и систематизировать документированные и наблюдаемые механизмы Google Search, проверять SEO-гипотезы и превращать выводы в обоснованные решения, диагностику и стратегии улучшения органической видимости.
 
@@ -13,11 +13,11 @@
 | **Освоить SEO** | [Обучение для Junior](training/README.md) · [Учебник Junior/Middle](HANDBOOK_045_GOOGLE_SEARCH_SEO_RU.md) | Понятные объяснения, примеры и проверку знаний |
 | **Понять, как работает Google** | [Карта механизмов](docs/mechanisms/README.md) | Путь URL, источники сигналов и границы наших знаний |
 | **Разобраться с проблемой сайта** | [Диагностика SEO: выбрать симптом](docs/diagnostics/README.md) | 10 сценариев, причины, проверки и план действий |
-| **Разработать SEO-стратегию** | [Senior Playbook](wiki/SENIOR_SEO_PLAYBOOK_046.md) · [Карта направлений](wiki/DIRECTION_SIGNAL_MAP_048.md) | Практические сценарии, возможные механизмы и проверяемые метрики |
+| **Разработать SEO-стратегию** | [Каталог 14 SEO-стратегий](docs/strategies/README.md) · [Все 18 направлений R048](docs/strategies/DIRECTION_INDEX.md) | Пошаговое внедрение, диагностика, механизмы, метрики и стоп-критерии |
 | **Изучить конкурентов и кейсы** | [Наблюдения SERP](wiki/REAL_SERP_OBSERVATIONS_032.md) · [Шаблон кейса](wiki/CASE_REPORT_TEMPLATE.md) | Примеры анализа и способ фиксировать результаты |
 | **Углубиться в исследования** | [Research Atlas v5.3](RESEARCH_ATLAS_v5.3.md) · [Roadmap v40](ROADMAP_SEO_v40.md) | Доказательства, неопределённости и открытые вопросы |
 
-**Полный каталог с маршрутами по конкретным вопросам:** [→ Тематическая карта знаний](docs/KNOWLEDGE_MAP.md). **Быстрая диагностика:** [→ Выбрать симптом](docs/diagnostics/README.md).
+**Полный каталог с маршрутами по конкретным вопросам:** [→ Тематическая карта знаний](docs/KNOWLEDGE_MAP.md). **Быстрая диагностика:** [→ Выбрать симптом](docs/diagnostics/README.md). **Практика:** [→ Выбрать SEO-стратегию](docs/strategies/README.md).
 
 ## Частые вопросы
 
@@ -34,7 +34,7 @@
 
 - **Junior:** [Вводное обучение](training/README.md) → [Учебник](HANDBOOK_045_GOOGLE_SEARCH_SEO_RU.md) → [Чек-лист диагностики](SEO_DIAGNOSTIC_CHECKLIST_045.md).
 - **Middle:** [Карта механизмов](docs/mechanisms/README.md) → [Диагностика](docs/diagnostics/README.md) → [Шаблон кейса](SEO_CASE_TEMPLATE_045.md).
-- **Senior / Team Lead:** [Senior Playbook](wiki/SENIOR_SEO_PLAYBOOK_046.md) → [Связи SEO-действий с механизмами](wiki/DIRECTION_SIGNAL_MAP_048.md) → [Открытые вопросы](wiki/OPEN_QUESTIONS.md).
+- **Senior / Team Lead:** [Senior Playbook](wiki/SENIOR_SEO_PLAYBOOK_046.md) → [Каталог стратегий](docs/strategies/README.md) → [Открытые вопросы](wiki/OPEN_QUESTIONS.md).
 
 ## Принципы базы
 
