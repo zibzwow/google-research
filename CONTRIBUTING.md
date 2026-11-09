@@ -47,7 +47,7 @@ python implementations/docs_link_audit.py --scope maintained
 python -m unittest discover -s tests -v
 ```
 
-Тест [`tests/test_docs_links.py`](tests/test_docs_links.py) подключается к уже существующему [GitHub Actions workflow](.github/workflows/tests.yml); **это настройка проверки, а не подтверждение её удалённого успешного выполнения**.
+Тест [`tests/test_docs_links.py`](tests/test_docs_links.py) подключается к уже существующему [GitHub Actions workflow](.github/workflows/tests.yml); выполнение подтверждено в [GitHub Actions run 42638897754](https://github.com/zibzwow/google-research/actions/runs/42638897754) для Python 3.11 и 3.13.
 
 **Границы автоматического теста:** проверяются локальные inline Markdown file-path ссылки. Он не проверяет живость внешних URL, внутренние GitHub anchors `#heading`, reference-style links и HTML links. Для изменённых ключевых страниц их следует проверить отдельно.
 
