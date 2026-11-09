@@ -1,6 +1,6 @@
 # SEO Academy — обучение Junior → Senior
 
-[← Главная проекта](../README.md) · [Карта знаний](../docs/KNOWLEDGE_MAP.md) · [Механизмы Google](../docs/mechanisms/README.md) · [Практикум](EXERCISES.md)
+[← Главная проекта](../README.md) · [Начать здесь](../docs/START_HERE.md) · [Карта знаний](../docs/KNOWLEDGE_MAP.md) · [Механизмы Google](../docs/mechanisms/README.md) · [Практикум](EXERCISES.md)
 
 **Выпуск навигации:** 2026-11-09 · **Сфера:** Google Web Search, техническое и аналитическое SEO  
 **Цель:** сотрудник не просто знает термины, а может выполнить задачу, объяснить причины и ограничения, предложить проверку и качественно сдать результат.
